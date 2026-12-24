@@ -24,6 +24,7 @@ Last reviewed: 2026-12-24.
 | [wojciech-bilicki/TetrisTutorial](https://github.com/wojciech-bilicki/TetrisTutorial) | Tetris | Godot 4.1 tutorial project. |
 | [andrew-wilkes/tetrix](https://github.com/andrew-wilkes/tetrix) | Tetris | Small Godot 3 GDScript clone with an accompanying written tutorial; MIT licensed. |
 | [KOBUGE-Games/tetrisrun](https://github.com/KOBUGE-Games/tetrisrun) | Tetris / endless runner | Work-in-progress Game Off 2017 hybrid of a side-view infinite runner and Tetris-style blocks; GPL-3.0. |
+| [drakonic/openlumi-godot](https://codeberg.org/drakonic/openlumi-godot) | Lumines-style | "OpenLumi", a free falling-block game with a sweeping timeline; Godot 4.0, hosted on Codeberg, GPL-3.0. |
 
 ## Dr. Mario, Puyo Puyo, and Variants
 

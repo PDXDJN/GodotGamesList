@@ -29,9 +29,12 @@ Last reviewed: 2026-12-24.
 | [stmSi/Ultimate-Myanmar-Typing-Wizard](https://github.com/stmSi/Ultimate-Myanmar-Typing-Wizard) | Typing trainer for Myanmar Unicode; Godot 4.6, MIT licensed. |
 | [Johngoss725/TyingOfTheGodot](https://github.com/Johngoss725/TyingOfTheGodot) | Touch-typing game in the spirit of The Typing of the Dead; Godot 4.4. |
 | [w84death/you-will-type](https://github.com/w84death/you-will-type) | Turn-based tile game where typing moves you away from snakes; uses the pre-Godot 3 project format, MIT licensed. |
+| [Wandering-Door-Games/Tedious-Typing](https://codeberg.org/Wandering-Door-Games/Tedious-Typing) | Prototype in which you steer a finger around a keyboard and press keys; Godot 4.5, hosted on Codeberg, AGPL-3.0 code. |
 
 ## Flashcards and Knowledge Review
 
 | Repository | Notes |
 |---|---|
 | [Flurry58/Flashcard](https://github.com/Flurry58/Flashcard) | Flashcard review software built with Godot Engine. |
+| [superpractica/superpractica](https://codeberg.org/superpractica/superpractica) | Unfinished game and research project for practicing arithmetic; Godot 4.6, hosted on Codeberg, AGPL-3.0. |
+| [bkf2020/gamc](https://codeberg.org/bkf2020/gamc) | RPG-style game for practicing AMC math-contest problems; Godot 3, hosted on Codeberg, Apache-2.0. |

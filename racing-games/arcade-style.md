@@ -17,3 +17,5 @@ Last reviewed: 2026-12-24.
 | [EdmarDev/Wind-Up-Racer](https://github.com/EdmarDev/Wind-Up-Racer) | Arcade racing | Jam racer in which you collect gears to keep running for three laps; Godot 3, MIT licensed. |
 | [jacob-grahn/platform-racing-4](https://github.com/jacob-grahn/platform-racing-4) | Platform Racing | Godot client and Go game server for a platform-racing game; GPL-3.0. |
 | [unfa/SNMD](https://codeberg.org/unfa/SNMD) | Marble racing | "Super Nuclear Marble Deluxe", a single-player physics-based racer; hosted on Codeberg. |
+| [LinuxUserGD/Solus-Sideway](https://codeberg.org/LinuxUserGD/Solus-Sideway) | 2.5D racing | Small 2.5D car racer with checkpoints; Godot 4.5, hosted on Codeberg, MIT licensed. |
+| [silverweed/dr1ft](https://codeberg.org/silverweed/dr1ft) | Initial D | Small driving game with traffic and a high score, made in a few hours; hosted on Codeberg. |

@@ -16,3 +16,4 @@ Last reviewed: 2026-12-24.
 | [dominik-pm/SpaceBaguettes](https://github.com/dominik-pm/SpaceBaguettes) | Bomberman | School-project Bomberman variant with items, controller support, and downloadable releases. |
 | [gotneb/Super-Bomberman-2](https://github.com/gotneb/Super-Bomberman-2) | Super Bomberman 2 | In-development learning project that copies the original; MIT licensed. |
 | [wojciech-bilicki/bombermantutorial](https://github.com/wojciech-bilicki/bombermantutorial) | Bomberman | Small Godot 4.4 tutorial project. |
+| [RANobrega/eric-and-the-floaters](https://codeberg.org/RANobrega/eric-and-the-floaters) | Eric and the Floaters | Remake of the 1983 Hudson Soft game known elsewhere as Bomber Man, with a design spec and build guide; Godot 4.8, hosted on Codeberg, MIT licensed. |

@@ -20,3 +20,4 @@ Last reviewed: 2026-12-24.
 | [ElFlujo/FlappyBird](https://github.com/ElFlujo/FlappyBird) | Simple C# clone for Godot 4.3; MIT licensed. |
 | [7sDream/pixel-bird-jump](https://github.com/7sDream/pixel-bird-jump) | Godot 3.0 learning project with a browser build; MIT licensed. |
 | [antimundo/flappy-bird-clone](https://codeberg.org/antimundo/flappy-bird-clone) | Very small Godot 4 sample project for newcomers; hosted on Codeberg, GPL-3.0. |
+| [smlxdesign/flappy-bird-clone](https://codeberg.org/smlxdesign/flappy-bird-clone) | Small Godot 4.6 clone with start, pause, and game-over menus; hosted on Codeberg. |

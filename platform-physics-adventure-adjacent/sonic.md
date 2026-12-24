@@ -18,3 +18,5 @@ Last reviewed: 2026-12-24.
 | [cheernoz/GoSonic2D-Ultimate](https://github.com/cheernoz/GoSonic2D-Ultimate) | Classic Sonic | Early-development Godot 4 framework; the README warns that it may not be stable enough for fan games. |
 | [Oplexitie/Godotnik-Land](https://github.com/Oplexitie/Godotnik-Land) | Classic Sonic | Work-in-progress 2D framework for Godot 4 based on GoSonic2D, limited to core features by design; MIT licensed. |
 | [DarkD04/Melody-Framework](https://github.com/DarkD04/Melody-Framework) | Classic Sonic | Godot 4.3 framework with 360-degree movement based on the Sonic Physics Guide; MIT licensed. |
+| [Gemini0/sonic-petal-panic](https://codeberg.org/Gemini0/sonic-petal-panic) | Sonic the Hedgehog | Team-made Sonic fangame for Godot 4.7; hosted on Codeberg, MIT licensed. |
+| [AeriaVelocity/Sonic-ReVe](https://codeberg.org/AeriaVelocity/Sonic-ReVe) | Sonic the Hedgehog | "Sonic: Renewed Velocity", a 2D fangame focused on momentum with an unusual control style; Godot 4.7, hosted on Codeberg, GPL-3.0. |

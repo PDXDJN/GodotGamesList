@@ -25,3 +25,5 @@ Last reviewed: 2026-12-24.
 | [krishyaa-dev-coder/temple-dash-3d](https://github.com/krishyaa-dev-coder/temple-dash-3d) | Temple Run | Lightweight three-lane 3D runner for Godot 4.2; MIT licensed. |
 | [krishyaa-dev-coder/Dino-Run-3D](https://github.com/krishyaa-dev-coder/Dino-Run-3D) | Chrome Dino | 3D version whose models are all built from primitive meshes in code; Godot 4.3, MIT licensed. |
 | [ttu/godot-dino-run](https://github.com/ttu/godot-dino-run) | Chrome Dino | Small Godot 3 dino runner; MIT licensed. |
+| [tendulkar/tunnel-vision](https://codeberg.org/tendulkar/tunnel-vision) | Three-lane runner | Hackathon runner controlled with hand gestures through a webcam; Godot 4.6 with a Python tracker, hosted on Codeberg, AGPL-3.0. |
+| [leonardo-ma/Ludus-Saltuum](https://codeberg.org/leonardo-ma/Ludus-Saltuum) | 3D platform runner | Low-poly, partly procedural endless runner with evolving player abilities; Godot 4.8, hosted on Codeberg. |

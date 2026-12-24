@@ -15,6 +15,7 @@ Last reviewed: 2026-12-24.
 | [SleepingColossus/rustys-mini-golf](https://github.com/SleepingColossus/rustys-mini-golf) | Archived 2D mini-golf puzzle game with 18 levels; Godot 4.1, BSD-2-Clause. |
 | [SelfMadeSystem/UniGolf-Godot](https://github.com/SelfMadeSystem/UniGolf-Godot) | One-shot golf game based on the defunct MonoGolf; Godot 4.2, GPL-3.0. |
 | [PersoSirEduard/OculusQuest-Godot-MiniGolfGame](https://github.com/PersoSirEduard/OculusQuest-Godot-MiniGolfGame) | Mini-golf for the Oculus Quest; Godot 3. |
+| [MysticJungle/mini-golf](https://codeberg.org/MysticJungle/mini-golf) | Mini-golf game playable in the browser; Godot 4.4, hosted on Codeberg, CC0-1.0. |
 
 ## Bowling
 

@@ -19,6 +19,8 @@ Last reviewed: 2026-12-24.
 | [SenArmstrong07/D3BUGGED](https://github.com/SenArmstrong07/D3BUGGED) | Deck-building bullet hell inspired by Mega Man Battle Network; Godot 4.7. |
 | [lucaleonardi/spaccanavi](https://github.com/lucaleonardi/spaccanavi) | Top-down bullet-hell shooter with endless enemy waves; Godot 3. |
 | [knightcole/niseshinden](https://codeberg.org/knightcole/niseshinden) | Early-stage Touhou fan game played as a six-degrees-of-freedom shooter; GDScript, hosted on Codeberg, AGPL-3.0. |
+| [VinnieViana_Gamedev/bullet-hell-jam-6](https://codeberg.org/VinnieViana_Gamedev/bullet-hell-jam-6) | Bullet Hell Jam 6 entry about escaping a crumbling space station, with shooting and bombs; Godot 4.4, hosted on Codeberg. |
+| [anatnaso/arrow_duck_2-foss](https://codeberg.org/anatnaso/arrow_duck_2-foss) | "Arrow Duck 2", in which a duck dodges fast, fiery, and explosive arrows; Godot 4.7, archived on Codeberg. |
 
 ## Engines and Frameworks
 

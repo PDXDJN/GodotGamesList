@@ -2,7 +2,7 @@
 
 Free and royalty-free asset sources plus practical Godot tools for building arcade-style games.
 
-Last reviewed: 2026-09-04.
+Last reviewed: 2026-12-24.
 
 Always check the license on the exact asset, track, sound, or plugin version you download. Many sites mix CC0, CC-BY, custom royalty-free terms, and paid/pro tiers.
 
@@ -137,6 +137,7 @@ For a full ranked list and security guidance, see [Godot MCP Servers](/godot-mcp
 | Resource | Best for | Notes |
 |---|---|---|
 | [GDScript Cheatsheet](https://melgibzon3d.github.io/Godot-Cheatsheet/) | Quick GDScript and Godot 4 reference. | Comprehensive single-page reference for Godot 4.6: keyboard shortcuts, variables, types, OOP, signals, scene management, input, 3D physics, raycasting, cameras, navigation, file I/O, shader examples, and ready-to-use scripts (first-person controller, pause menu, foliage/fog/rain shaders). |
+| [HexagonNico/TwentyGamesChallenge](https://codeberg.org/HexagonNico/TwentyGamesChallenge) | Studying several small classics in one Godot 4.5 project. | 20 Games Challenge project with six games so far: Flappy Bird, tic-tac-toe, a platformer, a Vampire Survivors-like, multiplayer Tetris, and a Doom-style FPS; hosted on Codeberg, MIT licensed. |
 
 ## Godot Tools: VR, XR, and Immersive Media
 
@@ -198,6 +199,8 @@ These tools are especially relevant to a scan-to-retro-level pipeline: reduce a 
 | [32kda/vehicle_sample](https://github.com/32kda/vehicle_sample) | Godot 4 vehicle sandbox with terrain and weapons. | 21★ MIT. Twisted Metal-inspired sample using `VehicleBody3D`, paths, 3D terrain plugin, particles, decals, explosions, and bullet holes. |
 | [fbcosentino/godot-simplified-flightsim](https://github.com/fbcosentino/godot-simplified-flightsim) | Aircraft and spacecraft flight controls. | 300★ MIT. Pure-GDScript addon for simplified flight simulation; main branch targets Godot 4. |
 | [37Rb/godot-overhead-car-2d](https://github.com/37Rb/godot-overhead-car-2d) | Top-down 2D car physics. | 16★ MIT, Godot 4 overhead car body with area-based friction/drag useful for rough terrain, puddles, oil slicks, and speed bumps. |
+| [cyan_c/TARS](https://codeberg.org/cyan_c/TARS) | Sim-racing car controller. | Raycast-suspension framework based on Dechode's car code, with engine, clutch, and differential models; Godot 4.7, hosted on Codeberg. |
+| [matiaslavik/GodotSimpleAirplaneController](https://codeberg.org/matiaslavik/GodotSimpleAirplaneController) | Arcade-style airplane controls in C#. | Small controller with a test scene; Godot 4.2, hosted on Codeberg, MIT licensed. |
 
 ## Godot Tools: Sprites, Pixel Art, and Animation
 

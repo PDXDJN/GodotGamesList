@@ -37,6 +37,9 @@ There is no single large-scale full remake of DOOM in Godot; the significant wor
 | [solver-orgz/project-solver](https://codeberg.org/solver-orgz/project-solver) | Counter-Strike | Tactical FPS in development for Godot; hosted on Codeberg, AGPL-3.0. |
 | [CrazyWars/CrazyWars](https://codeberg.org/CrazyWars/CrazyWars) | Multiplayer FPS | Separate client and server Godot projects with downloadable releases; hosted on Codeberg. |
 | [Liblast/liblast-framework](https://codeberg.org/Liblast/liblast-framework) | Sci-fi multiplayer FPS | Godot 4 systems for online FPS development, made for Liblast; hosted on Codeberg, MIT licensed. |
+| [Huitsi/PhantomOverload](https://codeberg.org/Huitsi/PhantomOverload) | Atmospheric FPS | Hunt phantoms in procedurally generated worlds, with four world types and three modes; Godot 4.7, hosted on Codeberg, GPL-3.0. |
+| [Power-Run/Power-Run](https://codeberg.org/Power-Run/Power-Run) | Battle royale | First-person shooter set in a generated world; Godot 4.8, hosted on Codeberg, AGPL-3.0. |
+| [Pixificial/3d-project](https://codeberg.org/Pixificial/3d-project) | Movement FPS | Godot 3 base for fast first-person movement, meant for reuse in other free games; hosted on Codeberg, GPL-3.0. |
 
 ## WAD Tools and DOOM Utilities
 

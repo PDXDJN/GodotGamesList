@@ -41,6 +41,7 @@ Design DNA: enemy formations, attack patterns, power-ups, score chasing.
 | [Janosoft/Galaga](https://github.com/Janosoft/Galaga) | Galaga | Godot 4.x Galaga project with MIT license. |
 | [DatHydroGuy/GodotGalaxians](https://github.com/DatHydroGuy/GodotGalaxians) | Galaxian | Godot recreation of the coin-op classic with assets, shaders, scenes, and scripts. |
 | [terenctbrobots/godot_galaxian](https://github.com/terenctbrobots/godot_galaxian) | Galaxian | Godot Galaxian project; playable source lives under the `galaxian` folder. |
+| [iwoithe/PlanetDefender](https://codeberg.org/iwoithe/PlanetDefender) | Meteor defense | Shoot down meteors to protect a planet; Godot 3, hosted on Codeberg, GPL-3.0. |
 
 ## 2. Scrolling Shooters / Shmups
 
@@ -65,6 +66,8 @@ Subtypes: horizontal shooter, vertical shooter, bullet hell.
 | [rrdd-repo/GodotBulletHellPrototype](https://github.com/rrdd-repo/GodotBulletHellPrototype) | Bullet hell prototype | Unfinished but runnable Godot prototype with movement, shots, resolution switching, characters, and levels. |
 | [Trece1101/Bullet-Rain](https://gitlab.com/Trece1101/Bullet-Rain) | Bullet hell / shmup | GitLab-hosted PC shmup and bullet-hell project made in Godot with GDScript. |
 | [djokavex_gamedev/mygames/yabh](https://gitlab.com/djokavex_gamedev/mygames/yabh) | Bullet hell | GitLab-hosted "Yet Another Bullet Hell" Godot project. |
+| [jaerrib/photon-frenzy](https://codeberg.org/jaerrib/photon-frenzy) | Space shooter | Wave-based shooter with bombers, saucers, and homing missiles that grew out of a beginner course project; Godot 4.4, hosted on Codeberg, AGPL-3.0 (the README says the artwork's author is unknown). |
+| [one-winged-craft/gogodotjam-growth](https://codeberg.org/one-winged-craft/gogodotjam-growth) | Shoot 'em up | "Stash'em up", a GoGodotJam 2021 entry with several weapon types and enemy loot; Godot 3, hosted on Codeberg, MIT-licensed code. |
 
 ## 3. Maze Chase Games
 
@@ -88,6 +91,7 @@ Design DNA: enemy AI personalities, route optimization, risk/reward pickups.
 | [3deric/godot-pacman-game](https://github.com/3deric/godot-pacman-game) | Pac-Man | Simple Pac-Man clone; Godot source lives under the `Pacman` folder. |
 | [rpanda0421/godot-pacman-demo](https://github.com/rpanda0421/godot-pacman-demo) | Pac-Man | Godot Pac-Man recreation with actor, ghost, map, game, and asset folders. |
 | [Oscar_Andres/pacman-godot](https://gitlab.com/Oscar_Andres/pacman-godot) | Pac-Man | GitLab-hosted Pac-Man team project; Godot source lives under the `pac-yours` folder. |
+| [iwoithe/Escape](https://codeberg.org/iwoithe/Escape) | Ghost maze | Find keys and the exit in a dungeon full of ghosts; seven levels made for Godot Wild Jam 52, hosted on Codeberg, MIT licensed. |
 
 ## 4. Platformers
 
@@ -111,6 +115,15 @@ Subtypes: single-screen platformer, scrolling platformer, action platformer.
 | [Topguy100/godot-donkey-kong](https://github.com/Topguy100/godot-donkey-kong) | Donkey Kong | Godot 4 clone of Donkey Kong with levels, sprites, interface, and project source. |
 | [Interactive-Media-Projects/Godot-BubbleBobble-Clone-Modified](https://github.com/Interactive-Media-Projects/Godot-BubbleBobble-Clone-Modified) | Bubble Bobble | Modified Godot Bubble Bobble clone with docs, scenes, and modified assets. |
 | [vnovus-jam/bag-of-bones](https://gitlab.com/vnovus-jam/bag-of-bones) | Action platformer | GitLab-hosted 2D platformer action arcade game made in Godot using C#. |
+| [annaaurora/Find-Billy](https://codeberg.org/annaaurora/Find-Billy) | Jump and run | 2D pixel-art platformer with browser, Windows, and macOS builds; Godot 4.4, hosted on Codeberg, MIT licensed. |
+| [rozworld/final-roz-game-new](https://codeberg.org/rozworld/final-roz-game-new) | Speedrun platformer | Complete 2D platformer with 17 levels, slopes, shooting, and enemies; Godot 4.3, hosted on Codeberg. |
+| [MysticJungle/jump-bear](https://codeberg.org/MysticJungle/jump-bear) | Precision platformer | Linear 2D platformer with five secrets and no upgrades; Godot 4.6, hosted on Codeberg, CC0-1.0. |
+| [NNB/septuple](https://codeberg.org/NNB/septuple) | Precision platformer | Platformer built around a piece of paper that can jump seven times; Godot 3, hosted on Codeberg, GPL-3.0. |
+| [NNB/airplane-tower](https://codeberg.org/NNB/airplane-tower) | Two-button platformer | Fly a paper airplane up a spiral tower through 25 levels; 2 Buttons Jam 2023 entry, hosted on Codeberg, GPL-3.0. |
+| [MaerchenfeeimGarten/soft-platformer-2d](https://codeberg.org/MaerchenfeeimGarten/soft-platformer-2d) | Physics platformer | Simple but challenging physics-based platformer playable in the browser; Godot 4.7, hosted on Codeberg, AGPL-3.0. |
+| [CoEck/Dinonuggys-Journey](https://codeberg.org/CoEck/Dinonuggys-Journey) | 2D platformer | School project starring a dinosaur-shaped nugget; Godot 3, browser build, hosted on Codeberg, MIT licensed. |
+| [xolatgames/godot-portfolio-project](https://codeberg.org/xolatgames/godot-portfolio-project) | 3D platformer | Simple 3D platformer for Godot 4.4; hosted on Codeberg, GPL-3.0. |
+| [LettucePie/druid](https://codeberg.org/LettucePie/druid) | 3D platformer | In-progress shapeshifting platformer inspired by the D&D druid and aimed at the Retroid Pocket handheld; hosted on Codeberg, GPL-3.0. |
 
 ## 5. Beat 'Em Ups / Brawlers
 
@@ -260,6 +273,10 @@ Design DNA: combos, chains, garbage blocks, escalating tempo.
 | [gitbrent/godot-match-3](https://github.com/gitbrent/godot-match-3) | Match-3 | GDScript gem-matching game with food and space boards; GPL-2.0. |
 | [Sparrowworks/Crystal-Dash](https://github.com/Sparrowworks/Crystal-Dash) | Match-3 | Simple match-3 game for Godot 4.7; MIT licensed. |
 | [LeanEntropy/godot_bubbleshooter](https://github.com/LeanEntropy/godot_bubbleshooter) | Bubble shooter | Basic aim-and-match example for Godot 4.5; MIT licensed. |
+| [MysticJungle/probot](https://codeberg.org/MysticJungle/probot) | Programming puzzle | Write code to move your character through 18 levels; Godot 4.4, hosted on Codeberg. |
+| [dulvui/yin-and-yang](https://codeberg.org/dulvui/yin-and-yang) | Co-op puzzle | Game-jam puzzle about contrasts for two players; Godot 4.5, hosted on Codeberg, AGPL-3.0. |
+| [Yeldham/aqua-journey](https://codeberg.org/Yeldham/aqua-journey) | State-change puzzle | Guide a drop of water to the goal by changing its state; made for GodotJam June 2018, archived on Codeberg, AGPL-3.0. |
+| [Ick/Mycelerate](https://codeberg.org/Ick/Mycelerate) | Mobile puzzle | Puzzle game made for Linux phones such as the Librem 5; Godot 3, hosted on Codeberg, GPL-3.0. |
 
 ## 11. Light-Gun Shooters
 
@@ -338,6 +355,8 @@ Direct Battlezone/After Burner-style Godot repos are uncommon. Battle City/tank 
 | [pro-vi/tanke](https://github.com/pro-vi/tanke) | Battle City | Godot 4.6 implementation that extends Battle City with depots, mortars, and biomes; MIT licensed. |
 | [b0realis/Skoda305](https://github.com/b0realis/Skoda305) | Scorched Earth | Minimal artillery duel on the WWI Isonzo Front; Godot 4.7, MIT licensed. |
 | [BogDaine/tanked](https://github.com/BogDaine/tanked) | Scorched Earth | Godot 4.3 artillery clone project. |
+| [Wandering-Door-Games/Drain-Duels](https://codeberg.org/Wandering-Door-Games/Drain-Duels) | Bumper boats | Knock the rival boat into a giant drain before your battery runs out; Kenney Jam 2025 entry, hosted on Codeberg, AGPL-3.0 code. |
+| [matiaslavik/ToyHavoc](https://codeberg.org/matiaslavik/ToyHavoc) | Airfix Dogfighter | Work-in-progress toy-plane combat in C#; Godot 4.2, hosted on Codeberg, GPL-3.0 code. |
 
 ## 14. Rhythm and Music Games
 
@@ -397,6 +416,10 @@ Design DNA: simple rules that create deep tactical pressure.
 | [Tartelati/Jousting](https://github.com/Tartelati/Jousting) | Joust | GDScript remake made as a hobby learning project; MIT licensed. |
 | [pgleghorn/godot-joust](https://github.com/pgleghorn/godot-joust) | Joust | Simple Godot 3 Joust game. |
 | [billybong/goust](https://github.com/billybong/goust) | Joust | Learning and hackathon project for Godot 4.2. |
+| [hurrycurry/hurrycurry](https://codeberg.org/hurrycurry/hurrycurry) | Overcooked-style co-op | "Hurry Curry!", a 3D multiplayer cooking game with a Godot 4.7 client and a separate server; hosted on Codeberg, AGPL-3.0. |
+| [Taffer/robots-game](https://codeberg.org/Taffer/robots-game) | Robots / Daleks | Turn-based chase in which you trick robots into crashing; project lives under `godot`, hosted on Codeberg, MIT licensed. |
+| [NNB/bulley](https://codeberg.org/NNB/bulley) | Bullet control | You steer the bullet instead of the gunner; GMTK Game Jam 2023 entry, hosted on Codeberg, GPL-3.0. |
+| [Nokorpo/rat-and-furrius](https://codeberg.org/Nokorpo/rat-and-furrius) | Timed action | Rush a mouse-controlled rat through levels, matching sword colors to enemy cats; Godot 4.7, hosted on Codeberg, GPL-3.0. |
 
 Related archetypes: [Tile-Transform / Avoidance](#27-tile-transform--avoidance), [Qix-Style Area Claim](#29-qix-style-area-claim), [Whac-a-Mole / Reflex-Tap](#30-whac-a-mole--reflex-tap)
 
@@ -426,6 +449,8 @@ Design DNA: high-score chasing, enemy swarms, tight controls.
 | [SradnickDev/FullMetalAI](https://github.com/SradnickDev/FullMetalAI) | Twin-stick shooter | Student 3D twin-stick shooter with waves of drones; Godot 3.0, GPL-3.0. |
 | [oceanm42/godotron](https://github.com/oceanm42/godotron) | Robotron: 2084 | Small Godot 3 Robotron clone. |
 | [Wandering-Door-Games/Satellite-Bash](https://codeberg.org/Wandering-Door-Games/Satellite-Bash) | Planet defense | Defend a small planet by swinging its satellites into hazards; hosted on Codeberg, AGPL-3.0 code. |
+| [MysticJungle/space-shooter](https://codeberg.org/MysticJungle/space-shooter) | Endless space shooter | Endless top-down shooter playable in the browser; Godot 4.3, hosted on Codeberg, CC0-1.0. |
+| [MysticJungle/random-deadly-events](https://codeberg.org/MysticJungle/random-deadly-events) | Disaster survival | Survive random events that strike the world; Godot 4.6, hosted on Codeberg, CC0-1.0. |
 
 Related archetypes: [Endless Runners](#22-endless-runners), [Roguelikes and Roguelites](#23-roguelikes-and-roguelites), [Skill and Knowledge Games](#21-skill-and-knowledge-games)
 
@@ -476,6 +501,7 @@ The Godot public repo pool is very thin here. Coin-pusher and simple sports-arca
 | [dtg01100/pachinkette](https://github.com/dtg01100/pachinkette) | Pachinko / coin pusher | Tabletop pachinko and coin-pusher toy using Jolt Physics; Godot 4.8, GPL-3.0. |
 | [bouyant-keys/ClawMachine](https://github.com/bouyant-keys/ClawMachine) | Claw machine | Godot 4.3 game about a claw machine; MIT licensed. |
 | [shaunhegarty/coin-pusher-godot](https://github.com/shaunhegarty/coin-pusher-godot) | Coin pusher | Godot 4.1 coin-pusher project. |
+| [MysticJungle/atlas-idle](https://codeberg.org/MysticJungle/atlas-idle) | Plinko | Idle game about dropping balls on a plinko board; Godot 4.4, hosted on Codeberg, CC0-1.0. |
 
 Related archetypes: [Whac-a-Mole / Reflex-Tap](#30-whac-a-mole--reflex-tap), [Tube Shooters](#28-tube-shooters), [Qix-Style Area Claim](#29-qix-style-area-claim)
 
@@ -521,6 +547,9 @@ Design DNA: elegant rules, brutal difficulty curves, one-more-run pressure.
 | [OddlyLogical/LunarLander](https://github.com/OddlyLogical/LunarLander) | Lunar Lander | 3D lunar lander with a cockpit view and flight guidance; Godot 4.7 C# project. |
 | [vLX42/candy-marble](https://github.com/vLX42/candy-marble) | Marble Madness | Isometric candy-themed marble race with a level editor and browser build; Godot 4.7. |
 | [HyperGodot/godot-marble_madness_demo](https://github.com/HyperGodot/godot-marble_madness_demo) | Marble Madness | Simple Godot 3 demo of HyperGodot and its features. |
+| [HexagonNico/DolphinSimulator](https://codeberg.org/HexagonNico/DolphinSimulator) | Trick scoring | Score points with dolphin jumps and acrobatics over five levels; GMTK Game Jam 2025 entry, hosted on Codeberg. |
+| [Wandering-Door-Games/The-Chamber-Crowd](https://codeberg.org/Wandering-Door-Games/The-Chamber-Crowd) | Tilting ball arena | Tilt a chamber to roll a ball into the right targets in four timed modes; hosted on Codeberg, AGPL-3.0 code. |
+| [xolatgames/Battle-for-Burgers](https://codeberg.org/xolatgames/Battle-for-Burgers) | Online collecting race | Grab more burgers than the other players in 30 seconds; Godot 4.6, hosted on Codeberg, GPL-3.0. |
 
 Related archetypes: [GTA-Style / Top-Down Open World](#25-gta-style--top-down-open-world), [DOOM-Style FPS / Boomer Shooters](#24-doom-style-fps--boomer-shooters), [Roguelikes and Roguelites](#23-roguelikes-and-roguelites)
 

@@ -22,3 +22,4 @@ Last reviewed: 2026-12-24.
 | [MysticJungle/hoop-draw](https://codeberg.org/MysticJungle/hoop-draw) | Basketball | Draw paths to bring a basketball to the hoop; hosted on Codeberg, CC0-1.0. |
 | [dulvui/ball2box](https://codeberg.org/dulvui/ball2box) | Ball toss | Swipe to toss a ball into a box across more than 100 levels; Godot 3, hosted on Codeberg, AGPL-3.0. |
 | [kdada/vr-table-tennis](https://github.com/kdada/vr-table-tennis) | Table tennis | Multiplayer VR table tennis made for Pico 4; Godot 4.0, MIT licensed. |
+| [MysticJungle/air-puck](https://codeberg.org/MysticJungle/air-puck) | Air hockey | Air-hockey table with match options and a win screen; Godot 4.4, hosted on Codeberg. |

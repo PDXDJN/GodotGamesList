@@ -18,3 +18,4 @@ Last reviewed: 2026-12-24.
 | [twinnce/serpentactics](https://github.com/twinnce/serpentactics) | Snake | Turn-based roguelike card game that reimagines Snake; Godot 4.7. |
 | [xen-42/Godot-snake-AI](https://github.com/xen-42/Godot-snake-AI) | Snake | Archived project in which a neural network plays Snake; needs the PythonScript plugin. |
 | [ilijaculap/snux](https://codeberg.org/ilijaculap/snux) | Snake | Third version of a small Snake game first written in Python and Tkinter; hosted on Codeberg, GPL-3.0. |
+| [jaerrib/space-snake-survivor](https://codeberg.org/jaerrib/space-snake-survivor) | Snake / Vampire Survivors | Your snake grows longer as it levels up and unlocks weapons across ten sectors; Godot 4.4, hosted on Codeberg, AGPL-3.0. |

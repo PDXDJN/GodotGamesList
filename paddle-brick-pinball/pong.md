@@ -19,3 +19,5 @@ Last reviewed: 2026-12-24.
 | [GuaraProductions/Pong3DMultiplayer](https://github.com/GuaraProductions/Pong3DMultiplayer) | Pong | 3D Pong with multiplayer for Godot 4.4, published as a Portuguese-language learning project; MIT licensed. |
 | [Windows87/godot-pong-ai](https://github.com/Windows87/godot-pong-ai) | Pong | Uses neural networks and a genetic algorithm to teach an AI to play Pong; separate `game` and `train` Godot projects. |
 | [kimimaru/GodotPong](https://codeberg.org/kimimaru/GodotPong) | Pong | Small Godot practice project hosted on Codeberg; AGPL-3.0. |
+| [smlxdesign/pong](https://codeberg.org/smlxdesign/pong) | Pong | Simple clone with difficulty selection and settings; Godot 4.6, hosted on Codeberg, GPL-3.0. |
+| [one-winged-craft/spin-spong](https://codeberg.org/one-winged-craft/spin-spong) | Pong | Variant with spinning paddles; Godot 3, hosted on Codeberg. |

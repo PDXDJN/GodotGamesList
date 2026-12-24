@@ -25,6 +25,10 @@ Last reviewed: 2026-12-24.
 | [colinegge/castle-godot-fps](https://github.com/colinegge/castle-godot-fps) | First-person dungeon crawler with modular melee, hitscan, and projectile weapons; Godot 4.7, MIT licensed. |
 | [arabold/rogue-gauntlet](https://github.com/arabold/rogue-gauntlet) | 3D C# dungeon crawler in the spirit of Rogue and Gauntlet; Godot 4.8. |
 | [vorlac/godot-roguelite](https://github.com/vorlac/godot-roguelite) | Prototype that implements most game logic in C++ through GDExtension; Godot 4.5, MIT-0. |
+| [mlm-games/just-keep-chasing](https://github.com/mlm-games/just-keep-chasing) | Wave shooter with roguelite upgrades about a nanobot fighting pathogens; Godot 4.7, GPL-3.0. The older Codeberg copy is archived. |
+| [solver-orgz/project-adventure](https://codeberg.org/solver-orgz/project-adventure) | Prototype twin-stick shooter with RPG elements; Godot 4.7, hosted on Codeberg, AGPL-3.0. |
+| [VinnieViana_Gamedev/metal-exorcism](https://codeberg.org/VinnieViana_Gamedev/metal-exorcism) | Small survivors-like with XP, upgrade cards, and a guitar weapon; Godot 4.1, hosted on Codeberg. |
+| [stranded_output/the-void_survival](https://codeberg.org/stranded_output/the-void_survival) | Prototype space survival roguelike in which you walk around and pilot a salvage ship; Godot 4.6, hosted on Codeberg. |
 
 ## Deckbuilders and Card Roguelites
 
@@ -34,6 +38,8 @@ Last reviewed: 2026-12-24.
 | [guladam/deck_builder_tutorial](https://github.com/guladam/deck_builder_tutorial) | Code for a Godot 4 roguelike deckbuilder tutorial series; MIT licensed. |
 | [DesirePathGames/Slay-The-Robot](https://github.com/DesirePathGames/Slay-The-Robot) | Godot 4 framework for deckbuilders similar to Slay the Spire; MIT licensed. |
 | [samuelbigos/cards_n_castles](https://github.com/samuelbigos/cards_n_castles) | Medieval autobattling deckbuilder made for a 2020 game jam; Godot 3.2, MIT licensed. |
+| [MarekOnd/phanes](https://codeberg.org/MarekOnd/phanes) | Related card project: customizable sandbox inspired by Legends of Runeterra, Hearthstone, and Gwent; Godot 4.7, hosted on Codeberg, MIT licensed. |
+| [NebulaGame_Interactive/Tux_Guard](https://codeberg.org/NebulaGame_Interactive/Tux_Guard) | Related card project: collectible card battles between open-source mascots; Godot 4.3, hosted on Codeberg, GPL-3.0. |
 
 ## Dungeon Generation References
 

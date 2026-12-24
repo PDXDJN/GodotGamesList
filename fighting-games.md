@@ -41,6 +41,8 @@ Last reviewed: 2026-12-24.
 | [thebuddyadrian/Sonic-Battle-Godot](https://github.com/thebuddyadrian/Sonic-Battle-Godot) | Sonic Battle | Fan-made Sonic Battle sequel project using Godot 4.7; MIT licensed. |
 | [joh-dev/HYPERFIGHT](https://github.com/joh-dev/HYPERFIGHT) | One-hit fighter | 2D one-hit fighting game made with Godot 3.2 and GodotSteam. |
 | [eddy-dunton/miorga-fight](https://github.com/eddy-dunton/miorga-fight) | Side-on duelling | Godot 3 C# fighter in which each guard opens up different attacks; Windows and Android releases, GPL-3.0. |
+| [unevenprankster/laserpit](https://codeberg.org/unevenprankster/laserpit) | Local versus arena | Two players blast each other with lasers on one screen; Godot 4.0, hosted on Codeberg, GPL-3.0. |
+| [godotsteam/skillet](https://codeberg.org/godotsteam/skillet) | Party arena | Last-player-standing kitchen battles in five modes, built to demonstrate GodotSteam; code is being published in stages, hosted on Codeberg, GPL-3.0. |
 
 ## Beat-'Em-Ups and Brawlers
 

@@ -38,6 +38,7 @@ Last reviewed: 2026-12-24.
 | [rxn7/2x](https://github.com/rxn7/2x) | 2048 | Godot 4.2 version for web, Android, Linux, and Windows. |
 | [mistertaftcreates/Godot_2048](https://github.com/mistertaftcreates/Godot_2048) | 2048 | Work-in-progress Godot 3 version. |
 | [bocai-bca/0x800](https://github.com/bocai-bca/0x800) | 2048 | Archived hexadecimal variant; README in Chinese, MIT licensed. |
+| [MaerchenfeeimGarten/2048Newton](https://codeberg.org/MaerchenfeeimGarten/2048Newton) | 2048 | Physics version that merges numbered balls; Godot 2.1, browser build, README in German, hosted on Codeberg, AGPL-3.0. |
 
 ## Nonograms and Picross
 

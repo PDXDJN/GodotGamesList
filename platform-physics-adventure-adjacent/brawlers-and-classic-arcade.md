@@ -27,3 +27,6 @@ Last reviewed: 2026-12-24.
 | [dannygaray60/toziuha-night-oota](https://github.com/dannygaray60/toziuha-night-oota) | Castlevania: Order of Ecclesia | Archived metroidvania "Toziuha Night"; source is MIT licensed, but the assets are not free. |
 | [RuDevOfficial/CastleCopya](https://github.com/RuDevOfficial/CastleCopya) | Castlevania | Non-commercial Godot 4.4 template with the basic features of a Castlevania-like; MIT licensed. |
 | [mr-arc/castlevania-godot-public](https://github.com/mr-arc/castlevania-godot-public) | Castlevania | NES Castlevania written from scratch in Godot 3; CC0-1.0. |
+| [jaerrib/wightwatch_keep](https://codeberg.org/jaerrib/wightwatch_keep) | Castlevania / Adventures of Lolo | Finished single-screen platformer in an NES-era style; Godot 4.7, hosted on Codeberg, GPL-3.0. |
+| [jaerrib/wk2](https://codeberg.org/jaerrib/wk2) | Castlevania II: Simon's Quest | In-development sequel to Wightwatch Keep that adds exploration; Godot 4.7, hosted on Codeberg, GPL-3.0. |
+| [al2f/umbrella](https://codeberg.org/al2f/umbrella) | Metroidvania | Spare-time project with save points, vine climbing, and gliding with an umbrella; Godot 3, hosted on Codeberg, MIT licensed. |

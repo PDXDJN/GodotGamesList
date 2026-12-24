@@ -24,6 +24,7 @@ Last reviewed: 2026-12-24.
 | [ToBeWin/vector-rush](https://github.com/ToBeWin/vector-rush) | Anti-gravity racing | Single-player arcade racer for macOS and web; Godot 4.7, README in Chinese, MIT licensed. |
 | [Dechode/Open-Throttle](https://github.com/Dechode/Open-Throttle) | Rally simulation | Racing and rally simulator with wheel and force-feedback support; Godot 4.2, GPL-3.0. |
 | [Zireael07/FreeRoamRoguelikeRacerPrototype](https://github.com/Zireael07/FreeRoamRoguelikeRacerPrototype) | Free-roam racing | Godot 3.3 prototype that explores procedural roads and cities; MIT licensed. |
+| [LinuxUserGD/Solus-Stunts](https://codeberg.org/LinuxUserGD/Solus-Stunts) | 3D car racing | Multiplayer car racer with five maps; project lives under `source`, hosted on Codeberg, MIT licensed. |
 
 ## Tutorial Articles
 

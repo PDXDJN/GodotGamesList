@@ -20,3 +20,5 @@ Last reviewed: 2026-12-24.
 | [calistaflorent/whack-a-mole](https://github.com/calistaflorent/whack-a-mole) | Whack-a-Mole | 2D whack-a-mole game for Godot 4.7. |
 | [Ar6yZuK/ReactionImprover](https://github.com/Ar6yZuK/ReactionImprover) | Reaction trainer | Small Godot 4.2 C# reaction game. |
 | [Nokorpo/LibreAim](https://codeberg.org/Nokorpo/LibreAim) | Aim trainer | Customizable, lightweight first-person aim trainer for Godot 4; hosted on Codeberg, GPL-3.0. |
+| [MysticJungle/falling-maze](https://codeberg.org/MysticJungle/falling-maze) | Mouse maze | Guide the mouse through a falling maze, with a level editor; Godot 4.6, hosted on Codeberg, CC0-1.0. |
+| [grafcube/sky-collector](https://codeberg.org/grafcube/sky-collector) | Catching game | Catch as many falling objects as you can before time runs out; Godot 4.1, archived on Codeberg, AGPL-3.0. |
