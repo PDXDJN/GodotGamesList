@@ -2,7 +2,7 @@
 
 Godot repositories for Asteroids clones and inertia-based space shooters.
 
-Last reviewed: 2026-06-19.
+Last reviewed: 2026-12-24.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -17,3 +17,8 @@ Last reviewed: 2026-06-19.
 | [KAKwit/Asteroids](https://github.com/KAKwit/Asteroids) | Asteroids | Older Godot Asteroids implementation. |
 | [cscazorla/godot-asteroids](https://github.com/cscazorla/godot-asteroids) | Asteroids | Godot Asteroids built with Kenney Space Shooter Redux assets. |
 | [x7bit/godot-asteroids](https://github.com/x7bit/godot-asteroids) | Asteroids | Asteroids 2D game using Godot 4.2. |
+| [wiebow/asteroids_godot](https://github.com/wiebow/asteroids_godot) | Asteroids (Atari 2600) | Godot 3.5 version with attract mode, high-score saving, name entry, and game-state transitions; MIT licensed. |
+| [MrEliptik/asteroids](https://github.com/MrEliptik/asteroids) | Asteroids | Beginner-oriented game made live on YouTube; ported to Godot 4.0, with a Godot 3.5 branch. |
+| [KaanAlpar/asteroids_tutorial](https://github.com/KaanAlpar/asteroids_tutorial) | Asteroids | Godot 4.0 tutorial project. |
+| [godotrecipes/asteroids_physics](https://github.com/godotrecipes/asteroids_physics) | Asteroids | Companion project for the KidsCanCode tutorial on Asteroids-style RigidBody2D movement; MIT licensed. |
+| [lucasericsson222/AsteroidsMultiplayerNetworking](https://github.com/lucasericsson222/AsteroidsMultiplayerNetworking) | Asteroids | Godot 3 multiplayer variant where players grab asteroids and throw them at each other. |

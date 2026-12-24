@@ -2,7 +2,7 @@
 
 Godot repositories for Sokoban clones and tile-based box-pushing puzzles.
 
-Last reviewed: 2026-06-19.
+Last reviewed: 2026-12-24.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -11,6 +11,10 @@ Last reviewed: 2026-06-19.
 | [yegarti/godot-sokoban](https://github.com/yegarti/godot-sokoban) | Sokoban | Straightforward GDScript Sokoban implementation. |
 | [zurkon/sokoban](https://github.com/zurkon/sokoban) | Sokoban | Dead-simple MIT-licensed Sokoban game built with Godot. |
 | [assertchris/book-sokoban](https://github.com/assertchris/book-sokoban) | Sokoban | Sokoban project associated with a book/tutorial workflow. |
-| [thelastbucuc/Godot-Sokoban](https://github.com/thelastbucuc/Godot-Sokoban) | Sokoban | Godot 4 Sokoban focusing on grid movement, JSON level data, and level management. |
+| [thelastbucuc/godot-sokoban](https://github.com/thelastbucuc/godot-sokoban) | Sokoban | Godot 4 Sokoban focusing on grid movement, JSON level data, and level management. |
 | [Aemetta/catch-myself](https://github.com/Aemetta/catch-myself) | Sokoban | Sokoban-style puzzle game made in Godot. |
 | [yusufmte/soko](https://github.com/yusufmte/soko) | Sokoban | Sokoban-inspired game built with Godot. |
+| [Lukko-Digital/Lithic](https://github.com/Lukko-Digital/Lithic) | Sokoban | Godot 4.1 puzzle game made for Brackeys Game Jam 2024.1. |
+| [korvin89/sokoban](https://github.com/korvin89/sokoban) | Sokoban | Classic Sokoban with some additional features; Godot 3.4, MIT licensed. |
+| [baiXfeng/godot-sokoban](https://github.com/baiXfeng/godot-sokoban) | Sokoban | 3D box-pushing game structured with MVC; Godot 4.3, MIT licensed. |
+| [tripodsan/elephant-game](https://github.com/tripodsan/elephant-game) | Sokoban | "The Elephant in the Room", a Game Off 2022 puzzle game playable on itch.io; Apache-2.0. |

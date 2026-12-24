@@ -2,7 +2,7 @@
 
 Godot repositories inspired by classic Sonic — useful for momentum physics, loop-de-loop movement, and high-speed character controllers.
 
-Last reviewed: 2026-06-19.
+Last reviewed: 2026-12-24.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -13,3 +13,8 @@ Last reviewed: 2026-06-19.
 | [Caverns4/Sonic-2-Retold-PC](https://github.com/Caverns4/Sonic-2-Retold-PC) | Sonic 2 | Sonic 2 Retold PC project. |
 | [SonicOnset/SonicOnset](https://github.com/SonicOnset/SonicOnset) | Sonic | Sonic fan project built with Godot. |
 | [gotnospirit/godot-sonic](https://github.com/gotnospirit/godot-sonic) | Sonic | Older Sonic-style Godot project. |
+| [Gnidel/BadnikFramework](https://github.com/Gnidel/BadnikFramework) | 3D Sonic | Godot 4 C# framework for games inspired by 3D Sonic and Spark the Electric Jester. |
+| [Team-VANE/Sonic-Vane-GAME](https://github.com/Team-VANE/Sonic-Vane-GAME) | Sonic | Physics-sandbox action-platformer framework for Godot 4.7; GPL-3.0. |
+| [cheernoz/GoSonic2D-Ultimate](https://github.com/cheernoz/GoSonic2D-Ultimate) | Classic Sonic | Early-development Godot 4 framework; the README warns that it may not be stable enough for fan games. |
+| [Oplexitie/Godotnik-Land](https://github.com/Oplexitie/Godotnik-Land) | Classic Sonic | Work-in-progress 2D framework for Godot 4 based on GoSonic2D, limited to core features by design; MIT licensed. |
+| [DarkD04/Melody-Framework](https://github.com/DarkD04/Melody-Framework) | Classic Sonic | Godot 4.3 framework with 360-degree movement based on the Sonic Physics Guide; MIT licensed. |

@@ -2,7 +2,7 @@
 
 A curated index of open-source Godot projects that remake, clone, pay tribute to, or closely study classic arcade and arcade-adjacent games.
 
-Last reviewed: 2026-06-20.
+Last reviewed: 2026-12-24.
 
 ## Scope
 
@@ -29,7 +29,7 @@ Not included:
 | Breakout or Arkanoid in Godot 4 | [Sparrowworks/Brick-Breaker](https://github.com/Sparrowworks/Brick-Breaker) |
 | Beginner-friendly Pong | [endlessm/moddable-pong](https://github.com/endlessm/moddable-pong), [zrckr/pong](https://github.com/zrckr/pong) |
 | Space Invaders in Godot 4 | [drxwat/godot-invaders](https://github.com/drxwat/godot-invaders), [Hernandez712/SpaceInvaders-Godot](https://github.com/Hernandez712/SpaceInvaders-Godot), [andreas-paul/space-invaders](https://github.com/andreas-paul/space-invaders) |
-| Side-scrolling shooters | [galexbh/contra](https://github.com/galexbh/contra), [VictorRandall/metalslug_clone](https://github.com/VictorRandall/metalslug_clone), [JSolde/Godot-demo-2D-Side-Scrolling-and-Wraparound-Shooter](https://github.com/JSolde/Godot-demo-2D-Side-Scrolling-and-Wraparound-Shooter), plus [more side-scrolling shooters](side-scrolling-shooters.md) |
+| Side-scrolling shooters | [VictorRandall/metalslug_clone](https://github.com/VictorRandall/metalslug_clone), [JSolde/Godot-demo-2D-Side-Scrolling-and-Wraparound-Shooter](https://github.com/JSolde/Godot-demo-2D-Side-Scrolling-and-Wraparound-Shooter), plus [more side-scrolling shooters](side-scrolling-shooters.md) |
 | Fighting games and beat-'em-ups | [fourfor47/double_dragon_tribute](https://github.com/fourfor47/double_dragon_tribute), [MrezaDorudian/Mortal-Kombat](https://github.com/MrezaDorudian/Mortal-Kombat), [jefersondaniel/godot-mugen](https://github.com/jefersondaniel/godot-mugen), plus [more fighting games](fighting-games.md) |
 | Pac-Man style maze chase | [clarkjohn/wizard-chase](https://github.com/clarkjohn/wizard-chase), [DOAmaster/PacmanGodot](https://github.com/DOAmaster/PacmanGodot), [Gianpyy/yet-another-pacman-clone](https://github.com/Gianpyy/yet-another-pacman-clone) |
 | Pinball | [dbisdorf/professor-pinball](https://github.com/dbisdorf/professor-pinball), [Calinou/libre-pinball](https://github.com/Calinou/libre-pinball) |
@@ -47,19 +47,20 @@ Not included:
 | [Side-scrolling shooters](side-scrolling-shooters.md) | Contra-like run-and-gun games, Metal Slug-style projects, Defender-style horizontal shooters, and adjacent shmup references. |
 | [Fighting games](fighting-games.md) | Versus fighters, arena/platform fighters, Double Dragon and Mortal Kombat-style projects, beat-'em-ups, and fighting-game tooling. |
 | [Skill and knowledge games](skill-knowledge-games.md) | Trivia, quiz, memory, word puzzles, Minesweeper, Sudoku, Wordle, typing, and reaction-speed games. |
-| [GTA-style and top-down open world](gta-style-open-world.md) | GTA III in Godot/Redot (OpenLiberty), GTA1 C++ references (Carnage3D, GTAViewer), and Godot 4 overhead-car and top-down-shooter components for building GTA1-style games. |
+| [GTA-style and top-down open world](gta-style-open-world.md) | GTA1/GTA2-style Godot projects, GTA III in Godot/Redot (OpenLiberty), GTA1 C++ references (Carnage3D, GTAViewer), and Godot 4 overhead-car and top-down-shooter components. |
 | [Scrolling shoot-'em-ups](scrolling-shmups.md) | R-Type/Gradius horizontal shmups, 1942/Raiden/Touhou vertical shooters, and bullet-hell games and engines. |
 | [Racing games](racing-games.md) | Top-down 2D racing, kart and 3D racing, Road Rash combat racing, Hill Climb, and endless road games. |
 | [Sports arcade](sports-arcade.md) | Soccer, golf, bowling, basketball, air hockey, and volleyball in Godot. |
 | [Endless runners](endless-runners.md) | Flappy Bird clones, Temple Run-style 3D runners, Chrome Dino-likes, and side-scrolling endless runners. |
 | [Roguelikes and roguelites](roguelikes.md) | Turn-based grid roguelikes, action roguelites (Enter the Gungeon / Binding of Isaac style), and deckbuilders. |
 | [Rhythm and music games](rhythm-music.md) | DDR, Taiko, osu!mania, and other beat-matching rhythm games plus Godot rhythm frameworks. |
+| [DOOM-style FPS](doom-style-fps.md) | Projects that run the actual DOOM engine inside Godot (Wasm and GDExtension), DOOM-style retro FPS clones, and WAD importers/tools. |
 
 ## Reference Lists
 
 | List | Notes |
 |---|---|
-| [Arcade game archetypes](arcade-archetypes.md) | Taxonomy of 20 arcade design archetypes, with representative Godot repositories for each. |
+| [Arcade game archetypes](arcade-archetypes.md) | Taxonomy of 30 arcade design archetypes, with repository-backed archetypes and canonical sub-pages where curation is split. |
 | [Godot MCP servers](godot-mcp-servers.md) | MCP servers and Godot editor integrations for AI-assisted Godot workflows. |
 | [Resources](resources.md) | Royalty-free music, free sound effects, free game graphics, useful Godot tools, and reusable game components. |
 
@@ -67,7 +68,7 @@ Not included:
 
 | Repository | Notes |
 |---|---|
-| [godotengine/awesome-godot](https://github.com/godotengine/awesome-godot) | Large Godot resource list; includes some games and demos such as DynaDungeons and BlockPop. |
+| [Calinou/awesome-godot](https://github.com/Calinou/awesome-godot) | Large Godot resource list; includes some games and demos such as DynaDungeons and BlockPop. |
 | [radek-sprta/awesome-game-remakes](https://github.com/radek-sprta/awesome-game-remakes) | Broad open-source game remake list, not Godot-specific. |
 | [leereilly/games](https://github.com/leereilly/games) | Archived but still useful list of open-source games. |
 | [bobeff/open-source-games](https://github.com/bobeff/open-source-games) | Large open-source games catalog. |
@@ -128,6 +129,14 @@ site:github.com Godot Mortal Kombat
 site:github.com Godot Double Dragon
 site:github.com Godot Street Fighter
 site:github.com Godot MUGEN
+site:github.com Godot GTA1
+site:github.com Godot "GTA clone"
+site:github.com Godot "top-down GTA"
+site:github.com Godot "GTA-like"
 site:github.com Godot Bubble Bobble clone
 site:github.com Godot rhythm game
+site:github.com Godot Doom clone
+site:github.com Godot Doom GDExtension
+site:github.com Godot WAD importer
+site:github.com Godot retro FPS boomer shooter
 ```

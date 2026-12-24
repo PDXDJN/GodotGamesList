@@ -2,7 +2,7 @@
 
 Godot repositories for Simon Says, card-matching memory games, and sequence-recall challenges.
 
-Last reviewed: 2026-06-20.
+Last reviewed: 2026-12-24.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -11,3 +11,6 @@ Last reviewed: 2026-06-20.
 | [Tzoop/Memory-Game-Godot-version-4.1.1.-](https://github.com/Tzoop/Memory-Game-Godot-version-4.1.1.-) | Card memory / Concentration | Card pair-matching memory game made with Godot 4.1.1. |
 | [Tzoop/MemoryGame](https://github.com/Tzoop/MemoryGame) | Card memory / Concentration | Earlier card memory game made with Godot Engine 3. |
 | [NotEsperix/Memory-Madness-Game](https://github.com/NotEsperix/Memory-Madness-Game) | Card memory | Music-enhanced card-matching game in Godot; goal is to clear all pairs in the fewest moves. |
+| [quentin-bettoum/libre-memory-game](https://codeberg.org/quentin-bettoum/libre-memory-game) | Card matching | Multiple card sets, keyboard play, and a mode with three cards per image; hosted on Codeberg, AGPL-3.0. |
+| [D-Generation-S/Samory](https://github.com/D-Generation-S/Samory) | Card matching | Solo play against AI or local multiplayer, with side-loaded custom decks; Godot 4.7, MIT licensed. |
+| [bhabishwor/memory-match](https://github.com/bhabishwor/memory-match) | Card matching | Godot 4.4 C# game with an adjustable grid size; MIT licensed. |

@@ -2,7 +2,7 @@
 
 Godot repositories for Bomberman clones and arena-action bomb-placement games.
 
-Last reviewed: 2026-06-19.
+Last reviewed: 2026-12-24.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -12,3 +12,7 @@ Last reviewed: 2026-06-19.
 | [T4g1/gd-bomberman](https://github.com/T4g1/gd-bomberman) | Bomberman | Compact Godot Bomberman clone. |
 | [sogladev/bomberman-godot](https://github.com/sogladev/bomberman-godot) | Bomberman | Bomberman implemented with Godot and C#. |
 | [Krypton-Dev/bomberman](https://github.com/Krypton-Dev/bomberman) | Bomberman | Bomberman clone written in Godot. |
+| [MCMike0399/bomberman-64-multiplayer](https://github.com/MCMike0399/bomberman-64-multiplayer) | Bomberman 64 | "Blast Circuit", a Godot 4.7 C# arena game for 2-8 participants with local, online, and CPU matches; GPL-3.0. |
+| [dominik-pm/SpaceBaguettes](https://github.com/dominik-pm/SpaceBaguettes) | Bomberman | School-project Bomberman variant with items, controller support, and downloadable releases. |
+| [gotneb/Super-Bomberman-2](https://github.com/gotneb/Super-Bomberman-2) | Super Bomberman 2 | In-development learning project that copies the original; MIT licensed. |
+| [wojciech-bilicki/bombermantutorial](https://github.com/wojciech-bilicki/bombermantutorial) | Bomberman | Small Godot 4.4 tutorial project. |

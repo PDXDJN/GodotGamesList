@@ -2,7 +2,7 @@
 
 Godot repositories for kart racing, 3D track games, and Trackmania-adjacent projects.
 
-Last reviewed: 2026-06-20.
+Last reviewed: 2026-12-24.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -12,6 +12,18 @@ Last reviewed: 2026-06-20.
 | [kirca/godot_vehicle_arcade](https://github.com/kirca/godot_vehicle_arcade) | Kart / arcade vehicle | Godot arcade vehicle example with car, motorcycle, suspension, camera, and test stage scenes. |
 | [firet/3D-Racing-Game](https://gitlab.com/firet/3D-Racing-Game) | 3D racing | GitLab-hosted 3D racing game made with Godot. |
 | [vhahn/zero-vector](https://gitlab.com/vhahn/zero-vector) | 3D racing prototype | GitLab-hosted Godot racing prototype. |
+| [KenneyNL/Starter-Kit-Racing](https://github.com/KenneyNL/Starter-Kit-Racing) | Arcade racing | Godot 4.6 template with GridMap track building and CC0 models and sounds; MIT licensed. |
+| [Picorims/open-street-kart](https://github.com/Picorims/open-street-kart) | Kart racing | Kart game on real-life areas reconstructed from OpenStreetMap; Godot 4.6, MPL-2.0. |
+| [Codeplay77/Codeplay-in-Kart](https://github.com/Codeplay77/Codeplay-in-Kart) | Kart racing | Drift mini-turbos, items, AI opponents, and customizable karts; Godot 4.7, CC0-1.0. |
+| [manynames3/doodle-rally](https://github.com/manynames3/doodle-rally) | Kart racing | 15 tracks across five cups, ghost time trials, and four-player split screen on desktop. |
+| [nonunknown/crash-team-racing-godot](https://github.com/nonunknown/crash-team-racing-godot) | Crash Team Racing | Godot 3.2 study that mimics the 1999 game's physics and kart handling; MIT licensed. |
+| [ctb111/slipstream-racing-game](https://github.com/ctb111/slipstream-racing-game) | Need for Speed: Porsche Unleashed | Circuit racer with changing weather and online multiplayer for up to 8 players; Godot 4.7. |
+| [YYYYOINKER/Hotlap](https://github.com/YYYYOINKER/Hotlap) | 3D circuit racing | Low-poly school project with custom physics and several cars and tracks; Godot 4.2. |
+| [joppe2001/racing-game](https://github.com/joppe2001/racing-game) | Trackmania | Godot 4.6 arcade racer with a custom rigid-body handling model. |
+| [Corruptinator/G-Zero](https://github.com/Corruptinator/G-Zero) | F-Zero / Wipeout | Open-collaboration sci-fi racing demo from the Godot 3.0 era. |
+| [ToBeWin/vector-rush](https://github.com/ToBeWin/vector-rush) | Anti-gravity racing | Single-player arcade racer for macOS and web; Godot 4.7, README in Chinese, MIT licensed. |
+| [Dechode/Open-Throttle](https://github.com/Dechode/Open-Throttle) | Rally simulation | Racing and rally simulator with wheel and force-feedback support; Godot 4.2, GPL-3.0. |
+| [Zireael07/FreeRoamRoguelikeRacerPrototype](https://github.com/Zireael07/FreeRoamRoguelikeRacerPrototype) | Free-roam racing | Godot 3.3 prototype that explores procedural roads and cities; MIT licensed. |
 
 ## Tutorial Articles
 

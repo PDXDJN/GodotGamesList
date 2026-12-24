@@ -2,7 +2,7 @@
 
 Free and royalty-free asset sources plus practical Godot tools for building arcade-style games.
 
-Last reviewed: 2026-06-20.
+Last reviewed: 2026-09-04.
 
 Always check the license on the exact asset, track, sound, or plugin version you download. Many sites mix CC0, CC-BY, custom royalty-free terms, and paid/pro tiers.
 
@@ -32,7 +32,7 @@ These sources host clips from copyrighted films, TV shows, and pop culture. They
 | [Freesound](https://freesound.org/) | Large community library of one-shots, ambience, Foley, UI sounds, and experiments. | License varies per sound. Filter for CC0 when you need no-attribution assets. |
 | [Pixabay Sound Effects](https://pixabay.com/sound-effects/) | Quick no-attribution SFX search for common sounds. | Pixabay advertises royalty-free SFX with no attribution required; check license terms before bundling. |
 | [Mixkit Sound Effects](https://mixkit.co/free-sound-effects/) | Polished UI, transition, cinematic, and common production sounds. | Mixkit SFX are under Mixkit's sound effects license. |
-| [Sonniss GameAudioGDC Archive](https://sonniss.com/gameaudiogdc/) | Large professional game-audio bundles released around GDC. | Royalty-free and commercially usable under the Sonniss bundle license; keep license notes with your project. |
+| [Royalty Free Sound Effects Archive: GameAudioGDC](https://sonniss.com/gameaudiogdc/) | Sonniss archive of annual Game Developers Conference sound-effect giveaways, with large professional game-audio bundles for prototypes and shipped games. | Royalty free and commercially usable; no attribution required, with unlimited project use for your lifetime per the archive page. Keep license notes with your project. |
 | [Kenney Audio Assets](https://kenney.nl/assets) | Game-ready UI, casino, RPG, impact, and arcade SFX packs. | Kenney assets are commonly CC0, but verify each pack page. |
 | [OpenGameArt Sound Effects](https://opengameart.org/) | Retro, arcade, fantasy, UI, and public-domain/CC sound packs. | License varies per upload; attribution files are helpful for open-source games. |
 | [ZapSplat](https://www.zapsplat.com/) | Very large SFX library with categories useful for UI and arcade feedback. | Free accounts usually require attribution; premium options differ. |
@@ -44,12 +44,68 @@ These sources host clips from copyrighted films, TV shows, and pop culture. They
 |---|---|---|
 | [Kenney Assets](https://kenney.nl/assets) | Complete 2D, 3D, UI, tile, icon, and audio packs for prototypes and jams. | Kenney assets are usually CC0; verify pack details. |
 | [OpenGameArt](https://opengameart.org/) | Pixel art, tilesets, sprites, 3D art, textures, music, and SFX. | License varies per upload; attribution requirements can differ across files in one project. |
+| [Itch.io](https://itch.io/) | Broad marketplace for 2D and 3D asset packs, including many free/reduced-cost sprite and tilesets. | Creator licenses vary by listing; verify commercial terms and redistribution permissions per pack. |
 | [itch.io Free Game Assets](https://itch.io/game-assets/free) | Indie pixel art, tilesets, UI packs, sprites, fonts, and templates. | License varies heavily by creator; do not assume commercial use without reading the page. |
+| [Duelyst Sprites (GitHub)](https://github.com/open-duelyst/duelyst) | Large open pixel-art sprite set for units/icons/effects from an open-source title; useful as 2D reference art. | CC0/CC-style open terms reported in-repo; verify license and file-level constraints before use. |
 | [Quaternius](https://quaternius.com/) | Low-poly 3D characters, props, vehicles, environments, and animated assets. | Quaternius advertises CC0 free game assets. |
 | [Poly Haven](https://polyhaven.com/) | CC0 HDRIs, textures, and 3D models for 3D Godot scenes. | Poly Haven assets are CC0. |
 | [ambientCG](https://ambientcg.com/) | CC0 PBR materials, textures, and scans. | ambientCG assets are designed for broad reuse; check current license page for details. |
 | [Game-icons.net](https://game-icons.net/) | SVG/PNG ability icons, UI symbols, item icons, and status-effect icons. | Mostly CC-BY; attribution is usually required unless an icon is public domain. |
 | [Godot Shaders](https://godotshaders.com/) | Free shader snippets and visual effects for 2D and 3D games. | The site is community-driven; review each shader page and site license. |
+
+### 2D Arcade Graphics Starter Packs
+
+| Pack or source | Best for | License notes |
+|---|---|---|
+| [Kenney Pixel Shmup](https://kenney.nl/assets/pixel-shmup) | Space shooters, shmups, projectiles, terrain, HUD pieces, and arcade prototypes. | Kenney packs are typically CC0; verify the individual pack page before shipping. |
+| [Kenney Top-down Shooter](https://www.kenney.nl/assets/top-down-shooter) | Top-down shooters, zombies, furniture, props, and environment pieces. | Page lists Creative Commons CC0. |
+| [Kenney Pixel Platformer](https://kenney.nl/assets/pixel-platformer) | Pixel platformers with tiles, objects, characters, and UI pieces. | Page lists Creative Commons CC0. |
+| [Kenney RPG Urban Pack](https://kenney.nl/assets/rpg-urban-pack) | City tiles, urban props, pedestrians, and Berlin-style arcade/adventure prototypes. | Kenney packs are typically CC0; verify the individual pack page before shipping. |
+| [Kenney Pixel UI Pack](https://kenney.nl/assets/pixel-ui-pack) | Pixel-art menus, HUD elements, buttons, panels, and arcade UI. | Kenney packs are typically CC0; verify the individual pack page before shipping. |
+| [Kenney Input Prompts](https://kenney.nl/assets/input-prompts) | Keyboard, mouse, gamepad, and controller prompt icons. | Kenney packs are typically CC0; verify the individual pack page before shipping. |
+| [Kenney Explosion Pack](https://kenney.nl/assets/explosion-pack) | Explosion sprites and arcade hit feedback. | Kenney packs are typically CC0; verify the individual pack page before shipping. |
+| [Kenney Smoke Particles](https://kenney.nl/assets/smoke-particles) | Smoke puffs, dust, exhaust, impacts, and simple particle effects. | Kenney packs are typically CC0; verify the individual pack page before shipping. |
+| [Kenney Retro Sounds](https://kenney.nl/assets/retro-sounds) | Retro UI, pickup, jump, hit, and arcade feedback sounds. | Kenney packs are typically CC0; verify the individual pack page before shipping. |
+| [Pixel Frog Pixel Adventure](https://pixelfrog-assets.itch.io/pixel-adventure-1) | Complete platformer kit with tiles, characters, traps, collectibles, and animated objects. | Page lists CC0 and no attribution required. |
+| [Pixel Frog Kings and Pigs](https://pixelfrog-assets.itch.io/kings-and-pigs) | Castle platformers, characters, cannons, bombs, crates, and enemies. | Itch.io listing; verify current asset license on the page. |
+| [Pixel Frog Pirate Bomb](https://pixelfrog-assets.itch.io/pirate-bomb) | Pirate-themed action-platformer graphics. | Itch.io listing; verify current asset license on the page. |
+| [Pixel Frog Treasure Hunters](https://pixelfrog-assets.itch.io/treasure-hunters) | Pirate platformer characters, enemies, traps, objects, levels, UI, and editable Aseprite files. | Name-your-price/free listing; verify current asset license on the page. |
+| [Ansimuz Star Fighter](https://ansimuz.itch.io/star-fighter) | 16-bit-style space shooter kit with ships, asteroids, explosions, bullets, music, SFX, and a reusable Godot project. | Page allows personal/commercial use without required credit. |
+| [Ansimuz Streets of Fight](https://ansimuz.itch.io/streets-of-fight) | Classic belt-scrolling beat-'em-up sprites and environments. | Itch.io listing; verify current asset license on the page. |
+| [Ansimuz Sewers Action Pack](https://ansimuz.itch.io/sewers-action-pack) | Action-platformer sewer tiles, animated characters/enemies, parallax backgrounds, effects, audio, and Godot 4 project material. | Itch.io listing; verify current asset license on the page. |
+| [Ansimuz Warped City 2](https://ansimuz.itch.io/warped-city-2) | Cyberpunk platformer tiles, characters, enemies, props, backgrounds, and music. | Itch.io listing; verify current asset license on the page. |
+| [Ansimuz Legacy Collection](https://ansimuz.itch.io/gothicvania-patreon-collection) | Large mixed library of side-view and top-down pixel-art characters, tiles, backgrounds, and effects. | Itch.io listing; verify current asset license on the page. |
+| [Brackeys' Platformer Bundle](https://brackeysgames.itch.io/brackeys-platformer-bundle) | Beginner-friendly platformer starter art, characters, tiles, collectibles, fonts, SFX, and music for Godot-style learning projects. | Itch.io listing; verify current asset license on the page. |
+| [OpenGameArt](https://opengameart.org/) | Filling specific gaps such as explosions, projectiles, enemies, top-down vehicles, UI, and background art. | License varies per item; keep attribution notes and check file-level terms. |
+| [itch.io Free Pixel Art Assets](https://itch.io/game-assets/free/tag-pixel-art) | Ongoing discovery of free platformer, shooter, vehicle, arcade, UI, and sprite packs. | Creator licenses vary; free download does not automatically mean CC0 or commercial-friendly. |
+
+Recommended starter stack: Kenney Pixel Shmup, Kenney Top-down Shooter, Kenney RPG Urban Pack, Kenney UI/Input Prompts, Pixel Frog Pixel Adventure, Pixel Frog Kings and Pigs, Ansimuz Star Fighter, Ansimuz Streets of Fight, Ansimuz Warped City 2, and Brackeys' Platformer Bundle.
+
+### 3D Sci-Fi, Facility, and Retro Interior Packs
+
+Godot-native projects are the fastest starting points. Engine-neutral glTF/GLB packs are also included when they are modular, grid-friendly, and import cleanly into Godot.
+
+| Pack or repository | Godot readiness | Best for | License notes |
+|---|---|---|---|
+| [Creepy Cat Sci-fi Starter Kit](https://store.godotengine.org/asset/creepy-cat/scifi-starter-kit/) | Complete Godot 4.7+ project and example scene | Polished modular military bases, research facilities, corridors, doors, windows, rooftops, and props; grid-aligned with customizable PBR and emissive materials. | Free MIT release. The publisher currently marks the store version as unstable, so test it with the exact engine build used by the game. |
+| [PixelDrift: Metro Free](https://store.godotengine.org/asset/emace-art/pixeldrift-metro-free-3d-pixel-art-subway-for-boomer-fps-vr-unity-godot/) | Complete Godot project with a playable demo and 76 Godot scenes | Pixel-painted subway tunnels, maintenance areas, industrial corridors, pipes, electrical fittings, debris, and underground atmosphere. | Free under the EmacEArt Asset License: use and modification in compiled games, apps, and video are allowed; resale or redistribution of source assets/project files is prohibited. |
+| [Quaternius Modular Sci-Fi MegaKit](https://store.godotengine.org/asset/quaternius/modular-sci-fi-megakit/) | Free Standard edition supplies engine-neutral FBX, OBJ, and glTF; paid/source editions add a configured Godot project, shaders, and optimized collision | Large grid-based vocabulary of sci-fi walls, floors, doors, columns, props, platforms, and alien pieces. | Standard assets are CC0. Check which models and Godot-specific extras are included in the selected edition. |
+| [Malcolmnixon/Quaternius-Modular-Scifi-Pack](https://github.com/Malcolmnixon/Quaternius-Modular-Scifi-Pack) | Godot conversion with scene nodes, a MeshLibrary, StaticBody collision, and a demo | Ready-to-study GridMap packaging for the older Quaternius Ultimate Modular Sci-Fi Pack. | CC0-1.0. Older conversion; confirm compatibility before adopting it as the production asset pipeline. |
+| [warriormaster12/Godot-Sci-fi_AssetPack](https://github.com/warriormaster12/Godot-Sci-fi_AssetPack) | Runnable Godot project plus source-asset releases | A compact automated-level vocabulary: straight/corner/T/X corridors, floors, ramps, dead ends, doors, elevator, pipes, lights, consoles, and containers. | MIT. Older project, but its small predictable module set is useful for converter prototypes. |
+| [Kenney Modular Space Kit](https://kenney.nl/assets/modular-space-kit) | Engine-neutral glTF, FBX, and OBJ with import instructions | Clean low-poly modular space-station construction; 40 objects, color variations, and animated pieces. | CC0. |
+| [Jamzuz Mega Modular Hangar / Spaceship Kit](https://jamzuz.itch.io/modular-lowpoly-interior-assets) | GLB and Blender source, tested with Godot's default grid settings | Grittier retro/low-poly hangars, spaceship interiors, pipes, glass, and industrial lower levels. | Paid pack with a custom commercial-use license; use in games/video is allowed, but resale, reskin-and-resale, and repackaging as an asset pack are prohibited. |
+
+### Sci-Fi Environment and Gameplay Reference Projects
+
+These repositories are useful whole-project references. Their assets are not automatically interchangeable with the reusable packs above; observe each repository's license split.
+
+| Repository | Best for | License notes |
+|---|---|---|
+| [perfoon/Abandoned-Spaceship-Godot-Demo](https://github.com/perfoon/Abandoned-Spaceship-Godot-Demo) | High-polish Godot 4 sci-fi hangar/environment reference: separate lightmaps, trim-sheet color shader, terrain blending, volumetric fog, SSIL/SSAO, reflection probes, and an animated in-world display. | Code is MIT; assets are CC-BY-NC 4.0. Commercial asset use requires a separate license from the author. |
+| [Yni-Viar/scp-continued-path](https://github.com/Yni-Viar/scp-continued-path) | A complete Godot facility simulator showing how generated rooms, doors, props, and interactable spaces consume the author's SCP map-generation ecosystem. | GPL-3.0. SCP-derived content can carry additional attribution/share-alike obligations; audit bundled content before reuse. |
+| [BrinShadewater/BrineSpace](https://github.com/BrinShadewater/BrineSpace) | Read-only architectural reference for a Godot 4 station represented as modular rooms, matching doors, adjacency synergies, and connected walk paths. It is currently a 2D prototype, not a 3D asset kit. | All rights reserved. The repository permits reading, learning, linking, and limited quotation but grants no reuse or derivative-work license without permission. |
+
+[Phazorknight/Cogito](https://codeberg.org/Phazorknight/Cogito), the complementary first-person interaction framework, is listed under [FPS and Game Framework Templates](#fps-and-game-framework-templates).
 
 ## Godot Asset Discovery
 
@@ -58,7 +114,23 @@ These sources host clips from copyrighted films, TV shows, and pop culture. They
 | [Godot Asset Store](https://store.godotengine.org/) | New official Godot Foundation store for assets, plugins, templates, and tools. | Launched in beta after the Asset Library; check asset compatibility and license. |
 | [Godot Asset Library](https://godotengine.org/asset-library/asset) | Established plugin and demo discovery. | Useful from the editor and web; still contains thousands of community assets. |
 | [Godot Shaders](https://godotshaders.com/) | Shader discovery for water, CRT, outlines, transitions, trails, and VFX. | Good for arcade-style post-processing and feedback effects. |
-| [awesome-godot](https://github.com/godotengine/awesome-godot) | Broad curated index of Godot plugins, demos, tutorials, and tools. | Best for broad exploration rather than one exact problem. |
+| [awesome-godot](https://github.com/Calinou/awesome-godot) | Broad curated index of Godot plugins, demos, tutorials, and tools. | Best for broad exploration rather than one exact problem. |
+
+## Godot MCP Servers (AI-Assisted Game Making)
+
+If you use AI assistants with MCP-compatible clients, these servers can speed up Godot game development by automating editor control, scene work, script operations, and tooling checks.
+
+| Server | Use case | Best fit |
+|---|---|---|
+| [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp) | Editor run/debug loop, scene/project management | Teams wanting a baseline MCP setup that can launch and inspect Godot projects. |
+| [hi-godot/godot-ai](https://github.com/hi-godot/godot-ai) | Live scene/node/script editing and runtime iteration | High-touch iteration workflows with broad editor surface area. |
+| [tomyud1/godot-mcp](https://github.com/tomyud1/godot-mcp) | Quick onboarding and managed project operations | Smaller/more approachable setup for Godot 4 projects using a plugin + server combination. |
+| [tugcantopaloglu/godot-mcp](https://github.com/tugcantopaloglu/godot-mcp) | Wide operation coverage across rendering, UI, audio, physics, and runtime | Teams needing a broad tool surface during production prototyping. |
+| [ee0pdt/Godot-MCP](https://github.com/ee0pdt/Godot-MCP) | Scene, script, and project orchestration from assistant commands | Teams with existing scripted editing and command-heavy workflows. |
+| [gregario/godot-forge](https://github.com/gregario/godot-forge) | API lookup, scene analysis, and test running | Useful companion server when you need analysis, docs, and test-run checks. |
+| [Youichi-uda/godot-mcp-pro](https://github.com/youichi-uda/godot-mcp-pro) | Large pro-style server with animation/physics/audio/testing tooling | Teams evaluating a broader, richer MCP surface for heavier tooling tasks. |
+
+For a full ranked list and security guidance, see [Godot MCP Servers](/godot-mcp-servers.md).
 
 ## Godot Learning and Reference
 
@@ -66,17 +138,66 @@ These sources host clips from copyrighted films, TV shows, and pop culture. They
 |---|---|---|
 | [GDScript Cheatsheet](https://melgibzon3d.github.io/Godot-Cheatsheet/) | Quick GDScript and Godot 4 reference. | Comprehensive single-page reference for Godot 4.6: keyboard shortcuts, variables, types, OOP, signals, scene management, input, 3D physics, raycasting, cameras, navigation, file I/O, shader examples, and ready-to-use scripts (first-person controller, pause menu, foliage/fog/rain shaders). |
 
+## Godot Tools: VR, XR, and Immersive Media
+
+| Tool | Best for | Notes |
+|---|---|---|
+| [VersaYT/JellyVR](https://github.com/VersaYT/JellyVR) | VR movie theater and Jellyfin client reference. | 464★ Apache-2.0, Godot 4.4 with C++; personal VR movie theater for Jellyfin with mpv, OpenXR, SteamVR, and Meta Quest focus. Early development. |
+
 ## Godot Tools: Terrain, Worlds, and Level Building
 
 | Tool | Best for | Notes |
 |---|---|---|
-| [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) | High-performance editable 3D terrain in Godot 4. | MIT-licensed GDExtension terrain system with heightmap workflow. |
+| [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) | High-performance editable 3D terrain in Godot 4. | 4.1k★ MIT. C++ GDExtension usable from GDScript and C#; terrains from 64x64m up to 65.5x65.5km in non-contiguous regions, up to 32 textures, 10 mesh LODs, foliage instancing with LOD and shadow impostors, sculpting and texture painting, and heightmap import from HTerrain, Gaea, World Creator, World Machine, Unity, and Unreal. Used in shipped games; the de facto standard Godot 4 terrain system. |
+| [Zylann/godot_heightmap_plugin](https://github.com/Zylann/godot_heightmap_plugin) | Heightmap terrain editing and painting. | Godot terrain plugin implemented in GDScript; mature 2.x/3.x-era reference with procedural generation, texture painting, and sculpting workflow. |
 | [Zylann/godot_voxel](https://github.com/Zylann/godot_voxel) | Voxel terrain, block worlds, destructible terrain, and procedural worlds. | MIT-licensed voxel module for Godot. |
+| [immaculate-lift-studio/TerrainCrafter](https://github.com/immaculate-lift-studio/TerrainCrafter) | Infinite procedural 3D landscapes. | MIT-licensed Godot 4 procedural terrain generator focused on high-performance landscape generation around the player. |
 | [HungryProton/scatter](https://github.com/HungryProton/scatter) | Randomly filling areas with props, plants, rocks, or scene instances. | MIT-licensed Godot addon. |
 | [dreadpon/godot_spatial_gardener](https://github.com/dreadpon/godot_spatial_gardener) | Painting plants and props on arbitrary 3D surfaces. | MIT-licensed GDScript plugin. |
+| [dip000/godot-landscaper](https://github.com/dip000/godot-landscaper) | Terrain sculpting, painting, grass scattering, and coloring. | MIT-licensed landscaper plugin based on brushes and textures. |
 | [TheDuckCow/godot-road-generator](https://github.com/TheDuckCow/godot-road-generator) | 3D roads, streets, highways, and lane-following traffic. | MIT-licensed Godot 4 plugin. |
 | [SirRamEsq/SmartShape2D](https://github.com/SirRamEsq/SmartShape2D) | 2D terrain shapes, slopes, caves, and organic platformer collision surfaces. | MIT-licensed 2D terrain tool. |
+| [Bimbam360/Curve_Terrain](https://github.com/Bimbam360/Curve_Terrain) | Bezier-curve 3D platformer terrain. | MIT-licensed addon that generates simple 3D terrain meshes from curves. |
+| [Hoimar/Planet-Generator](https://github.com/Hoimar/Planet-Generator) | Procedural planets with terrain LOD. | Godot addon/demo for spherical worlds and planet-scale terrain generation; check repository license details before reuse. |
 | [vnen/godot-tiled-importer](https://github.com/vnen/godot-tiled-importer) | Importing Tiled maps and tilesets into Godot. | MIT-licensed importer useful for tile-heavy arcade games. |
+
+### Modular Room and Indoor-Level Generation
+
+These tools are especially relevant to a scan-to-retro-level pipeline: reduce a scan to semantic room modules and connectors, then assemble hand-authored or generated floors from the same representation.
+
+| Repository | Approach | License and maturity notes |
+|---|---|---|
+| [Yni-Viar/scp-mapgen-godot](https://github.com/Yni-Viar/scp-mapgen-godot) | SCP-style Godot 4 facility generator with modular room packs, single and large rooms, 3D doors, checkpoints, multiple zones, random or layout/AStar generation, and GLTF room-pack tooling. | MIT; actively developed. Strong facility-generation architecture reference. |
+| [majikayogames/SimpleDungeons](https://github.com/majikayogames/SimpleDungeons) | Godot 4 add-on that constructs procedural 3D levels from user-defined prefab rooms; includes the add-on, a sample project, FPS controller, documentation, and multiplayer example. | CC0-1.0; established and broadly used. |
+| [p-lorenzo/dungeon-crawler-3d](https://github.com/p-lorenzo/dungeon-crawler-3d) | Godot 4.6+ editor plugin that joins PackedScene rooms through typed connector ports, validates AABB overlap and graph paths before scene instantiation, supports lock/key solvability, special-room injection, props, and navigation baking. | MIT; newer project with a demo, first-person controller, specifications, and headless validation tests. |
+| [RodZill4/godot-procedural3d](https://github.com/RodZill4/godot-procedural3d) | Modular room scenes expose explicit exits and object sockets for doors, traps, treasure, enemies, and other placed scenes. | MIT; older Godot-era project, best used as a compact architecture reference rather than a drop-in modern add-on. |
+| [zodiepupper/backrooms](https://github.com/zodiepupper/backrooms) | Simple Godot 4 procedural Backrooms project with generation code, player, assets, UI, and scene setup. | MIT; small prototype useful for studying large indoor spaces built from a tiny module vocabulary. |
+| [benjtek01/dingo-godot-addon](https://github.com/benjtek01/dingo-godot-addon) | Godot 4 add-on that generates GridMap room layouts and decorates them with custom meshes, nodes, or prebuilt rooms; supports room types, door placement, margins, priorities, and fixed or ranged sizing/placement. | MIT; includes starter/example scenes and is also distributed through Godot's Asset Library. |
+
+## Godot Tools: Destructible Objects, Buildings, and Terrain
+
+| Tool | Best for | Notes |
+|---|---|---|
+| [cloudofoz/godot-smashthemesh](https://github.com/cloudofoz/godot-smashthemesh) | 3D mesh fragmentation with physics. | 471★ MIT, Godot addon that breaks meshes into pieces, applies physics to fragments, and can cache generated results to disk. |
+| [Jummit/godot-destruction-plugin](https://github.com/Jummit/godot-destruction-plugin) | Pre-segmented mesh destruction. | 117★ MIT. Converts a list of meshes into rigid bodies for destruction effects; Godot 4 releases are available, with Godot 3 support through the Asset Library. |
+| [OffByTwoDev/Destruct3D](https://github.com/OffByTwoDev/Destruct3D) | Procedural 3D mesh fragmentation at startup. | 11★ MIT, Godot C# addon that generates fragments and removes them at runtime in configurable ways. |
+| [ZachAR3/Destructibles-CSharp](https://github.com/ZachAR3/Destructibles-CSharp) | Godot 4 destructible object workflow using fractured meshes. | 62★ MIT. Asset Library plugin; README documents a Blender Cell Fracture to Godot import workflow. |
+| [Terabase-Studios/Godot-Voxel-Destruction](https://github.com/Terabase-Studios/Godot-Voxel-Destruction) | Voxel object damage and debris. | 52★ MIT, Godot 4.1+ addon for dynamic voxel destruction from `.vox` files with specialized damage nodes. |
+| [toadile-gd/godot-destructible-body](https://github.com/toadile-gd/godot-destructible-body) | CSG-based 3D destruction in Godot 3.x. | 47★ MIT. Dynamic destruction plugin that breaks chunks off objects using constructive geometry shapes. |
+| [hiulit/Godot-3-2D-Destructible-Objects](https://github.com/hiulit/Godot-3-2D-Destructible-Objects) | Sprite block explosion effects. | 416★ MIT, Godot 3 script that divides rectangular sprites into blocks and makes them explode. |
+| [milesturin/Godot-Destructable-Terrain](https://github.com/milesturin/Godot-Destructable-Terrain) | Smooth 2D destructible terrain. | 106★ MIT. Marching-squares contour terrain with chunk loading/unloading and collision regeneration after terrain edits. |
+| [matterda/godot-destructible-terrain](https://github.com/matterda/godot-destructible-terrain) | Precise 2D terrain carving. | 100★ MIT. Destructible terrain implementation prioritizing precise destruction over raw speed. |
+
+## Godot Tools: Vehicle Physics and Drivable Worlds
+
+| Tool | Best for | Notes |
+|---|---|---|
+| [DAShoe1/Godot-Easy-Vehicle-Physics](https://github.com/DAShoe1/Godot-Easy-Vehicle-Physics) | Configurable raycast car physics in Godot 4. | 363★ MIT. Keyboard-friendly vehicle controller with parameters exposed in one script. |
+| [Ander2211/Vehicle-Controller](https://github.com/Ander2211/Vehicle-Controller) | Higher-fidelity Godot 4.5 vehicle simulation. | 13★ MIT. Jolt-based project with tire model, ABS/TCS/stability control, drivetrain simulation, aerodynamics, multi-axle support, and presets. |
+| [Saitodepaula/Godot-6DOF-Vehicle-Demo](https://github.com/Saitodepaula/Godot-6DOF-Vehicle-Demo) | Physics vehicle built from Generic 6DOF joints. | 84★ MIT. Demo of a fully working joint-based vehicle setup. |
+| [32kda/vehicle_sample](https://github.com/32kda/vehicle_sample) | Godot 4 vehicle sandbox with terrain and weapons. | 21★ MIT. Twisted Metal-inspired sample using `VehicleBody3D`, paths, 3D terrain plugin, particles, decals, explosions, and bullet holes. |
+| [fbcosentino/godot-simplified-flightsim](https://github.com/fbcosentino/godot-simplified-flightsim) | Aircraft and spacecraft flight controls. | 300★ MIT. Pure-GDScript addon for simplified flight simulation; main branch targets Godot 4. |
+| [37Rb/godot-overhead-car-2d](https://github.com/37Rb/godot-overhead-car-2d) | Top-down 2D car physics. | 16★ MIT, Godot 4 overhead car body with area-based friction/drag useful for rough terrain, puddles, oil slicks, and speed bumps. |
 
 ## Godot Tools: Sprites, Pixel Art, and Animation
 
@@ -104,7 +225,6 @@ These sources host clips from copyrighted films, TV shows, and pop culture. They
 
 | Tool | Best for | Notes |
 |---|---|---|
-| [TheAenema/Godot-Six-Way-Volumetric-Shader](https://github.com/TheAenema/Godot-Six-Way-Volumetric-Shader) | Clouds, smoke, fog, and fire volumes with realistic lighting. | Six-directional lighting model shader (SDLM) for Godot 4; blends three dual-direction texture maps to simulate light bouncing through a volume. Includes cloud and explosion demo scenes. CC BY 4.0. Archived November 2025 but fully usable. |
 | [zvodd/Godot4-ScreenSpacePostFX-DepthFog](https://github.com/zvodd/Godot4-ScreenSpacePostFX-DepthFog) | PSX / N64-style depth fog. | Post-processing fragment shader that restores Godot 3-style distance/depth fog in Godot 4's Compatibility render mode. Good for retro 3D aesthetics. MIT. |
 | [vladyna/godot-volume-fog](https://github.com/vladyna/godot-volume-fog) | Fog that reacts to scene lights. | Custom fog shader for Godot 4.4+ with animated noise, light-color tinting, and spreading effects toward lights. Includes GDScript and C# controller variants. MIT. |
 | [ByteWiseLogic/Godot-Animated-Fog-Shader](https://github.com/ByteWiseLogic/Godot-Animated-Fog-Shader) | Weather fog (sandstorm, snowstorm, low mist). | Animated fog-volume shader for Godot 4 with controls for density, height falloff, noise flow direction, emission, and gradient coloring. MIT. |
@@ -123,7 +243,7 @@ These sources host clips from copyrighted films, TV shows, and pop culture. They
 
 | Tool | Best for | Notes |
 |---|---|---|
-| [Ahopness/GodotRetro](https://github.com/Ahopness/GodotRetro) | All-in-one retro screen pack. | 750★ CC0/MIT, Godot 4 (Godot 3 branch available). 22 compositor effects: CRT (simple and complex), TV, VHS (with VHS Pause), Glitch (simple and complex), Grain, Dithering, Lens Distortion, Monochrome, Color Correction, Sharpness, and PSX. Designed to be combined — e.g. Lens Distortion + Grain + TV for authentic look. |
+| [ahopness/GodotRetro](https://github.com/ahopness/GodotRetro) | All-in-one retro screen pack. | 750★ CC0/MIT, Godot 4 (Godot 3 branch available). 22 compositor effects: CRT (simple and complex), TV, VHS (with VHS Pause), Glitch (simple and complex), Grain, Dithering, Lens Distortion, Monochrome, Color Correction, Sharpness, and PSX. Designed to be combined — e.g. Lens Distortion + Grain + TV for authentic look. |
 | [henriquelalves/SimpleGodotCRTShader](https://github.com/henriquelalves/SimpleGodotCRTShader) | Minimal CRT with per-effect toggles. | 395★ MIT, Godot 4 (branches for Godot 2 and 3). Distortion/curvature, color bleeding, and animated scanlines; all parameters exposed as uniforms for live tuning. |
 | [GlaireDaggers/Godot-RetroTV](https://github.com/GlaireDaggers/Godot-RetroTV) | Authentic NTSC composite video simulation. | 20★ MIT, Godot 4. Encodes the viewport texture as a real NTSC composite signal then decodes back to RGB — the most technically accurate TV artifact simulation available. Includes curved CRT, configurable shadow mask, and scanlines. |
 | [MrBrideau/CRT-and-VHS-Filter-for-Godot-4.1](https://github.com/MrBrideau/CRT-and-VHS-Filter-for-Godot-4.1) | CRT aperture grille plus VHS degradation combined. | Godot 4.1 port of the pend00 shader; covers RGB sub-pixel grille, VHS discolorations, noise, rolling distortion, and screen warp in a single shader file. |
@@ -197,6 +317,10 @@ Explosion and explosion-adjacent VFX references, ranked by practical usefulness 
 | 8 | [hiulit/Godot-3-2D-Fake-Explosion-Particles](https://github.com/hiulit/Godot-3-2D-Fake-Explosion-Particles) | Simple 2D fake explosion particles. | MIT-licensed Godot 3 project with reusable fake explosion particle scene/script and examples. |
 | 9 | [maryisdead/godot-2d-explosion](https://github.com/maryisdead/godot-2d-explosion) | Tiny top-down pixel explosion. | MIT-licensed Godot component using three `GPUParticles2D` nodes and a single pixel circle texture. |
 | 10 | [PlayWithFurcifer/ExplodeSprite](https://github.com/PlayWithFurcifer/ExplodeSprite) | Sprite disintegration/explosion. | Particle-shader-based sprite explosion demo for Godot with reusable scene, script, sprites, and shader material. |
+| 11 | [St0rmor/godot-2D-explosion-shader](https://github.com/St0rmor/godot-2D-explosion-shader) | 2D realistic explosion shader. | GDShader-based Godot demo explicitly focused on a realistic 2D explosion shader; includes `project.godot`. |
+| 12 | [V-Sekai-archive/godot-simple-explosion-vfx](https://github.com/V-Sekai-archive/godot-simple-explosion-vfx) | Godot 4 simple explosion VFX fork. | MIT-licensed fork of GodotSimpleExplosionVFX with more recent Godot 4-oriented maintenance than the original. |
+| 13 | [yaelatletl/6D-Light-Sprite](https://github.com/yaelatletl/6D-Light-Sprite) | Realistic smoke and fire lighting. | MIT-licensed Godot project implementing 6D light sprites for more convincing smoke/fire volumes; useful as an explosion fireball/smoke building block. |
+| 14 | [nealholt/space-shooter-3d](https://github.com/nealholt/space-shooter-3d) | Game-integrated 3D explosion VFX. | MIT-licensed active Godot 3D space-shooter project associated with a massive-explosion VFX tutorial; useful for seeing explosions in a complete game context. |
 
 Broader visual-effects libraries, shader collections, and workflow helpers to inspect once the core explosion primitive is working.
 
@@ -228,14 +352,27 @@ Explosion stack recipe:
 | Editor iteration | [Brackeys/brackeys-particle-controls](https://github.com/Brackeys/brackeys-particle-controls) |
 | Stylized polish | [gtibo/VFX-sketchbook-Godot-4.x](https://github.com/gtibo/VFX-sketchbook-Godot-4.x) |
 
-## Godot Tools: Cameras, UI, Input, and Templates
+## Godot Tools: Cameras, UI, and Input
 
 | Tool | Best for | Notes |
 |---|---|---|
 | [ramokz/phantom-camera](https://github.com/ramokz/phantom-camera) | Cinemachine-style camera rigs, transitions, following, and composition in Godot 4. | MIT-licensed camera addon. |
-| [Maaack/Godot-Game-Template](https://github.com/Maaack/Godot-Game-Template) | Main menu, options, pause, credits, scene loading, and project structure. | MIT-licensed Godot 4 template. |
+| [How to create a CCTV camera system in Godot Engine](https://youtu.be/OJFhzWMIq8I) | CCTV/in-camera-monitored gameplay (e.g., Fears to Fathom, Five Nights at Freddy's style). | Tutorial showing a quick setup for a multi-view in-game security monitor setup across 3D spaces. |
 | [Pennycook/godot-input-prompts](https://github.com/Pennycook/godot-input-prompts) | Keyboard/mouse and controller input prompt nodes. | MIT-licensed plugin. |
 | [dialogic-godot/dialogic](https://github.com/dialogic-godot/dialogic) | Dialogues, visual novels, characters, and branching conversation UI. | MIT-licensed addon. |
+
+## FPS and Game Framework Templates
+
+Tiered starter frameworks and templates for faster game-specific prototyping.
+
+| Repository | Tier | Focus | Notes |
+|---|---|---|---|
+| [Phazorknight/Cogito](https://codeberg.org/Phazorknight/Cogito) | 1 | Immersive Sim / FPS | Includes FPS controller, inventory, quests, save/load, NPCs, doors, elevators, readable objects, keypads, interaction, stealth visibility, and systemic object properties (fire, wetness, etc.). |
+| [bukkbeek/GodotFPS-Template](https://github.com/bukkbeek/GodotFPS-Template) | 1 | FPS base | Modular weapons, enemy AI, vehicles, interactables, HUD, pickups, ADS, and reload system. |
+| [MilkAndBanana01/godot-fps-template](https://github.com/MilkAndBanana01/godot-fps-template) | 1 | Cleaner modular FPS | Great for Doom, Half-Life, GoldenEye, Portal, and horror projects; practical infrastructure is already completed. |
+| [TheDahoom/FPS-Multiplayer-Template](https://github.com/TheDahoom/FPS-Multiplayer-Template) | 2 | Multiplayer FPS | Includes multiplayer, menus, controller support, spawning, and a complete playable map. |
+| [Maaack/Godot-Game-Template](https://github.com/Maaack/Godot-Game-Template) | 2 | General game skeleton | Loading screens, options, save settings, pause, scene management, credits, and transitions. |
+| [crystal-bit/godot-game-template](https://github.com/crystal-bit/godot-game-template) | 2 | General game skeleton | Mature engineering base with CI, scene management, debugging, menus, settings, and build pipeline support. |
 
 ## Godot Tools: LLM and Generative AI Integration
 

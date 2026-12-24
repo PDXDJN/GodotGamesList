@@ -2,7 +2,7 @@
 
 Godot repositories for 1942, Raiden, Touhou, and top-scrolling space shooters.
 
-Last reviewed: 2026-06-20.
+Last reviewed: 2026-12-24.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -13,3 +13,9 @@ Last reviewed: 2026-06-20.
 | [Thargelion/godot-vertical-shooter-demo](https://github.com/Thargelion/godot-vertical-shooter-demo) | Vertical tactical shooter | C# Godot vertical shooter demonstration with basic enemy wave structure. |
 | [fabriziosalmi/space23](https://github.com/fabriziosalmi/space23) | Music-driven vertical shooter | Music-driven vertical shoot-'em-up that runs in the browser; Godot 4 + WebAssembly, deployed to GitHub Pages. |
 | [naiFeiTian007/space_impact_android](https://github.com/naiFeiTian007/space_impact_android) | Space Impact (Nokia) | Godot 4 Android remake of a Space Impact-style retro shooter with Nokia LCD visuals. |
+| [Patm4nzzz/opentyrian-enhanced](https://github.com/Patm4nzzz/opentyrian-enhanced) | Tyrian 2000 | Godot 4 and Rust remake with the full campaign, endless mode, co-op, and a level editor; the Godot project is in `rewrite/godot`, GPL-2.0. |
+| [godotrecipes/classic_shmup](https://github.com/godotrecipes/classic_shmup) | Classic shmup | Companion project for the KidsCanCode Godot 101 shmup tutorial; Godot 4.1, MIT licensed. |
+| [orimizu/MiniShooter-Godot](https://github.com/orimizu/MiniShooter-Godot) | Bullet-hell vertical shooter | Five stages, multi-phase bosses, and difficulty selection in Godot 4.4; README in Japanese. |
+| [Miziziziz/GodotSpaceShootEmUp](https://github.com/Miziziziz/GodotSpaceShootEmUp) | Shoot-'em-up | Small Godot 3 shoot-'em-up made in one hour. |
+| [aethxrn/novae-01](https://github.com/aethxrn/novae-01) | Retro shoot-'em-up | Short retro-style shooter; the author's first project. |
+| [minkieyume/touhou-godot-stg-template](https://github.com/minkieyume/touhou-godot-stg-template) | Touhou | Godot 4.0 template with bosses, spell cards, lasers, and scoring; README in Chinese, MIT licensed. |

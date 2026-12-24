@@ -2,7 +2,7 @@
 
 Godot repositories for R-Type, Gradius, Defender, and side-scrolling shoot-'em-ups.
 
-Last reviewed: 2026-06-20.
+Last reviewed: 2026-12-24.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -16,3 +16,9 @@ Last reviewed: 2026-06-20.
 | [NexusrexDev/Geoshootria](https://github.com/NexusrexDev/Geoshootria) | Horizontal shmup | Simple 2D horizontal side-scrolling shmup made with Godot Engine. |
 | [greenian/boxshmup](https://github.com/greenian/boxshmup) | Horizontal shmup | Shmup made in Godot as a learning exercise. |
 | [thelastbucuc/godot-space-ace](https://github.com/thelastbucuc/godot-space-ace) | Space arcade shooter | Arcade space shooter game made with Godot for learning. |
+| [kennethnygaard/Gradius_clone](https://github.com/kennethnygaard/Gradius_clone) | Gradius / Nemesis | Quick Godot 3 remake with terrain and several enemy types. |
+| [luisfae/GradiusRemake](https://github.com/luisfae/GradiusRemake) | Gradius (NES) | In-progress Godot 4.7 remake with checkpoints and a boss; README in Portuguese. |
+| [highwind0/Freedius-Godot-CSharp](https://github.com/highwind0/Freedius-Godot-CSharp) | Gradius | C# clone for Godot 3; GPL-3.0. |
+| [Ratel00/blast](https://github.com/Ratel00/blast) | Darius | In-development Darius-style shooter for Godot 4.8 with browser and desktop builds; README in Italian, MIT licensed. |
+| [DanimanX/AbyssalWing](https://github.com/DanimanX/AbyssalWing) | Darius Gaiden | 320x240 biomechanical shooter with a 28-zone map, aimed at PortMaster handhelds; README in Spanish. |
+| [jeremysu0131/salamander-like](https://github.com/jeremysu0131/salamander-like) | Salamander | "Project Newt", a one-stage-plus-boss Godot 4.7 homage; README in Chinese. |

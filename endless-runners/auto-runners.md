@@ -2,7 +2,7 @@
 
 Godot repositories for Temple Run-style 3D runners, side-scrolling endless games, Chrome Dino-likes, and endless helicopter/road games.
 
-Last reviewed: 2026-06-20.
+Last reviewed: 2026-12-24.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -15,3 +15,13 @@ Last reviewed: 2026-06-20.
 | [zidan-idz/DinoKing](https://github.com/zidan-idz/DinoKing) | Chrome Dino | Casual endless runner for Android inspired by the Chrome browser Dino game, made with Godot 4. |
 | [DlegendZ/Google-Dino](https://github.com/DlegendZ/Google-Dino) | Chrome Dino | Godot endless runner inspired by the Google Chrome offline Dino game. |
 | [jessejamesblack/endless-helicopter-reborn](https://github.com/jessejamesblack/endless-helicopter-reborn) | Helicopter arcade | Godot 4.6 Android endless helicopter game with upgrades and power-ups. |
+| [AdamJStankiewicz/InfiniteRunner](https://github.com/AdamJStankiewicz/InfiniteRunner) | Endless runner | Infinite runner tutorial series built in Godot 4, GDScript. |
+| [iammodev/Street-Runner](https://github.com/iammodev/Street-Runner) | Subway Surfers | Urban 3-lane endless runner in Godot 4.4 with swipe controls, trains, and procedural obstacle/track generation; MIT-licensed. Early prototype — jump is an unfinished tweened hop rather than proper physics. |
+| [100-Devs-1-Game/KYRO](https://github.com/100-Devs-1-Game/KYRO) | Parkour runner/shooter | First-person on-rails parkour runner with acceleration, strafing, and sliding; MIT-licensed, 7 releases. Has a fixed finish line rather than endless generation — useful mainly as a first-person movement/traversal reference. |
+| [godot-dash/godot-dash](https://codeberg.org/godot-dash/godot-dash) | Geometry Dash | Godot 4.7 fangame for Linux, Windows, and Android with a Rust extension; hosted on Codeberg, GPL-3.0. |
+| [hman278/Godot-Runner-Game](https://github.com/hman278/Godot-Runner-Game) | Endless runner | Very simple Godot 3 endless runner; MIT licensed. |
+| [CodeCafeOpenShiftGame/PodEscape](https://github.com/CodeCafeOpenShiftGame/PodEscape) | Endless runner | Godot 3.2 runner about a pod escaping a project that is being deleted; Apache-2.0. |
+| [Safwan-Murad/Stellar-Highway](https://github.com/Safwan-Murad/Stellar-Highway) | Endless runner | Full source of an Android game released on Google Play; Godot 4.7, GPL-3.0. |
+| [krishyaa-dev-coder/temple-dash-3d](https://github.com/krishyaa-dev-coder/temple-dash-3d) | Temple Run | Lightweight three-lane 3D runner for Godot 4.2; MIT licensed. |
+| [krishyaa-dev-coder/Dino-Run-3D](https://github.com/krishyaa-dev-coder/Dino-Run-3D) | Chrome Dino | 3D version whose models are all built from primitive meshes in code; Godot 4.3, MIT licensed. |
+| [ttu/godot-dino-run](https://github.com/ttu/godot-dino-run) | Chrome Dino | Small Godot 3 dino runner; MIT licensed. |

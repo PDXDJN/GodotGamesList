@@ -2,7 +2,7 @@
 
 Godot repositories for Tetris-style games, Dr. Mario, Puyo Puyo, and other falling-piece puzzles.
 
-Last reviewed: 2026-06-19.
+Last reviewed: 2026-12-24.
 
 ## Tetris and Tetris-Style
 
@@ -21,6 +21,9 @@ Last reviewed: 2026-06-19.
 | [rhennigg/Getris](https://github.com/rhennigg/Getris) | Tetris | Tetris-like Godot project. |
 | [BEsharkounet/Tetris-Godot-4](https://github.com/BEsharkounet/Tetris-Godot-4) | Tetris | Simple Tetris game in Godot 4.2 with GDScript. |
 | [adrienmalin/TETRIS3000](https://github.com/adrienmalin/TETRIS3000) | Tetris | 3D Tetris clone made with Godot Engine 3. |
+| [wojciech-bilicki/TetrisTutorial](https://github.com/wojciech-bilicki/TetrisTutorial) | Tetris | Godot 4.1 tutorial project. |
+| [andrew-wilkes/tetrix](https://github.com/andrew-wilkes/tetrix) | Tetris | Small Godot 3 GDScript clone with an accompanying written tutorial; MIT licensed. |
+| [KOBUGE-Games/tetrisrun](https://github.com/KOBUGE-Games/tetrisrun) | Tetris / endless runner | Work-in-progress Game Off 2017 hybrid of a side-view infinite runner and Tetris-style blocks; GPL-3.0. |
 
 ## Dr. Mario, Puyo Puyo, and Variants
 
@@ -28,3 +31,5 @@ Last reviewed: 2026-06-19.
 |---|---|---|
 | [russmatney/blox](https://github.com/russmatney/blox) | Tetris / Puyo Puyo | Cozy falling-block puzzle made for Godot Wild Jam 70. |
 | [Starbit04/DrMarioMania](https://github.com/Starbit04/DrMarioMania) | Dr. Mario | Godot 4.3 .NET Dr. Mario fan game. |
+| [Mageh533/QuickPPOnline](https://github.com/Mageh533/QuickPPOnline) | Puyo Puyo | GDScript Puyo-style game for the browser with endless mode and local or online 1v1 battles. |
+| [lennongrad/mariopuzzleleague](https://github.com/lennongrad/mariopuzzleleague) | Panel de Pon / Tetris Attack | Godot 4.2 puzzle game in the SNES style, with a matching aspect ratio. |

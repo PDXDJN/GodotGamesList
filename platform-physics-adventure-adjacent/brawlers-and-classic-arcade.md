@@ -2,7 +2,7 @@
 
 Godot repositories for beat-'em-up games and classic Atari-era arcade platformers.
 
-Last reviewed: 2026-06-20.
+Last reviewed: 2026-12-24.
 
 ## Beat-'em-ups and Classic Single-Screen
 
@@ -10,10 +10,20 @@ Last reviewed: 2026-06-20.
 |---|---|---|
 | [Anatolij-Grigorjev/StreetsOfDynasty](https://github.com/Anatolij-Grigorjev/StreetsOfDynasty) | Streets of Rage | Beat-'em-up tribute/reference project. |
 | [sebastiandine/GodotKong](https://github.com/sebastiandine/GodotKong) | Donkey Kong | Godot Engine rebuild of the classic Donkey Kong arcade game's first level. |
+| [ADOGamedev/Donkey_Kong](https://github.com/ADOGamedev/Donkey_Kong) | Donkey Kong | Godot 3.3 recreation of the 1981 arcade game; MIT licensed. |
+| [wojciech-bilicki/DonkeyKongTutorial](https://github.com/wojciech-bilicki/DonkeyKongTutorial) | Donkey Kong | Godot 4.1 tutorial project with barrels, ladders, and hammers. |
+| [colinbellino/lemmings](https://github.com/colinbellino/lemmings) | Lemmings | Archived Godot 3 clone of the SNES version covering the first seven levels; playable on itch.io. |
 
 ## Pitfall
 
 | Repository | Notes |
 |---|---|
-| [si-lord/pitfall2-godot](https://github.com/si-lord/pitfall2-godot) | Pitfall 2: Lost Caverns remake in Godot 4.3 (GDScript, MIT). Implements all 255 screens across four zones (Grasslands, Waterways, Caves, Jungle), vine swinging, ladder climbing, quicksand, seven enemy types, collectibles, and a modern pixel-art visual overhaul. `project.godot` present. |
 | [YeyoGSD/Pitfall-Practice-Project](https://github.com/YeyoGSD/Pitfall-Practice-Project) | Pitfall! practice project from the 20 Games Challenge, built in Godot with GDScript and C# (GPL-3.0). Implements player movement, ladder climbing, rope/vine mechanics, and hazard pits. Work in progress. |
+
+## Castlevania-Style Action Platformers
+
+| Repository | Inspired by | Notes |
+|---|---|---|
+| [dannygaray60/toziuha-night-oota](https://github.com/dannygaray60/toziuha-night-oota) | Castlevania: Order of Ecclesia | Archived metroidvania "Toziuha Night"; source is MIT licensed, but the assets are not free. |
+| [RuDevOfficial/CastleCopya](https://github.com/RuDevOfficial/CastleCopya) | Castlevania | Non-commercial Godot 4.4 template with the basic features of a Castlevania-like; MIT licensed. |
+| [mr-arc/castlevania-godot-public](https://github.com/mr-arc/castlevania-godot-public) | Castlevania | NES Castlevania written from scratch in Godot 3; CC0-1.0. |

@@ -2,7 +2,7 @@
 
 Godot repositories for grid-based, turn-by-turn roguelikes in the tradition of NetHack, Dungeon Crawl Stone Soup, and classic RL games.
 
-Last reviewed: 2026-06-20.
+Last reviewed: 2026-12-24.
 
 ## Playable Games
 
@@ -15,6 +15,10 @@ Last reviewed: 2026-06-20.
 | [Taifuun1/Amulet-Of-Iovar](https://github.com/Taifuun1/Amulet-Of-Iovar) | NetHack-inspired roguelike made in Godot. 8★. |
 | [Mizar999/godot-roguelike](https://github.com/Mizar999/godot-roguelike) | Coffee-break roguelike made with Godot Engine. 6★. |
 | [Lilith-In-Starlight/Moloch](https://github.com/Lilith-In-Starlight/Moloch) | Wandcrafting roguelike where health is not health points; unusual mechanics. 17★. |
+| [Gurbintroll/Cthangband](https://github.com/Gurbintroll/Cthangband) | Classic ASCII-style roguelike that runs from the Godot editor or as a prebuilt executable; Godot 4.8. |
+| [Bozar/the-life-of-a-government-clerk](https://github.com/Bozar/the-life-of-a-government-clerk) | Turn-based roguelike with a wiki and an itch.io release; Godot 4.4, MIT licensed. |
+| [hujizhou35-cmd/pixel-pathfinder](https://github.com/hujizhou35-cmd/pixel-pathfinder) | Turn-based pixel roguelite with route maps, equipment builds, and escalating loops; Godot 4.3, README in Chinese, MIT licensed. |
+| [cyberfilth/Ashgard-Keep](https://github.com/cyberfilth/Ashgard-Keep) | Work-in-progress roguelike in the pre-Godot 3 `engine.cfg` project format; MIT licensed. |
 
 ## Tutorials and Learning References
 

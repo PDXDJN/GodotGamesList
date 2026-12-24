@@ -2,7 +2,7 @@
 
 Godot repositories for Whack-a-Mole, target-tapping, and other reaction-speed challenges.
 
-Last reviewed: 2026-06-20.
+Last reviewed: 2026-12-24.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -11,3 +11,12 @@ Last reviewed: 2026-06-20.
 | [kirbycope/godot-whack-a-mole](https://github.com/kirbycope/godot-whack-a-mole) | Whack-a-Mole | Godot Whack-a-Mole implementation. |
 | [HibiscusPoet/Whack-A-Mole](https://github.com/HibiscusPoet/Whack-A-Mole) | Whack-a-Mole | Godot Whack-a-Mole project. |
 | [denisarissa/godot-minigames](https://github.com/denisarissa/godot-minigames) | Whack-a-Mole / Flappy Bird | Godot minigame collection including a Whack-a-Mole and other reflex-based games. |
+| [Librerama/librerama](https://codeberg.org/Librerama/librerama) | WarioWare-style microgames | Arcade collection of very short "nanogames" that get faster and harder, with support for custom ones; hosted on Codeberg, GPL-3.0. |
+| [KIT-GameJam/Hackerspiele](https://github.com/KIT-GameJam/Hackerspiele) | Microgame collection | Godot 4.7 microgames made by game-jam participants at GPN24; MIT licensed. |
+| [BenjaminCuello/Gatcha-Cat-Microgames](https://github.com/BenjaminCuello/Gatcha-Cat-Microgames) | WarioWare | Quick random microgames set inside a cat's dream; Godot 4.4, README in Spanish. |
+| [e-cathy/micro-game-jam-at-39c3](https://github.com/e-cathy/micro-game-jam-at-39c3) | WarioWare | Shared framework and microgames from a game jam at 39C3; Godot 4.5, LGPL-2.1. |
+| [id-be/ShovelWare](https://github.com/id-be/ShovelWare) | WarioWare | Godot 4.7 microgame project with separate menu, game-handler, and microgame scenes. |
+| [mike0697/Catch-The-Mole](https://github.com/mike0697/Catch-The-Mole) | Whack-a-Mole | Click moles while avoiding pumpkins; Godot 4.4. |
+| [calistaflorent/whack-a-mole](https://github.com/calistaflorent/whack-a-mole) | Whack-a-Mole | 2D whack-a-mole game for Godot 4.7. |
+| [Ar6yZuK/ReactionImprover](https://github.com/Ar6yZuK/ReactionImprover) | Reaction trainer | Small Godot 4.2 C# reaction game. |
+| [Nokorpo/LibreAim](https://codeberg.org/Nokorpo/LibreAim) | Aim trainer | Customizable, lightweight first-person aim trainer for Godot 4; hosted on Codeberg, GPL-3.0. |

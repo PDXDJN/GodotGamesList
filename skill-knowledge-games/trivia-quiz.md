@@ -2,7 +2,7 @@
 
 Godot repositories for trivia games, quiz engines, and question-and-answer formats.
 
-Last reviewed: 2026-06-20.
+Last reviewed: 2026-12-24.
 
 | Repository | Notes |
 |---|---|
@@ -11,3 +11,9 @@ Last reviewed: 2026-06-20.
 | [MyNameIsCarsten/GodotSimpleQuiz](https://github.com/MyNameIsCarsten/GodotSimpleQuiz) | Godot quiz with multiple modes, random question ordering, wrong-answer repetition, and JSON import for custom question sets. |
 | [dAmihl/GdOpenTdb](https://github.com/dAmihl/GdOpenTdb) | Godot C# plugin that loads questions live from the Open Trivia Database API; useful as a backend for any quiz game. |
 | [MatiasVME/QuizNodes](https://github.com/MatiasVME/QuizNodes) | Godot plugin for authoring and presenting customised quizzes inside the editor. |
+| [CodeyFlex/Godot-Quiz-Game](https://github.com/CodeyFlex/Godot-Quiz-Game) | Multiplayer quiz with separate game and server projects, made as an internship project. |
+| [sondrefossaa/When-did-quiz-game](https://github.com/sondrefossaa/When-did-quiz-game) | Quiz about when events happened, with four game modes and five categories; Godot 4.5. |
+| [saonnet/KBC_GodotEngine](https://github.com/saonnet/KBC_GodotEngine) | Kaun Banega Crorepati / Who Wants to Be a Millionaire-style quiz that fetches its questions over HTTPS. |
+| [EmptyForge/StepUp](https://github.com/EmptyForge/StepUp) | Multiplayer trivia for the Step 1 exam; Godot 4. |
+| [dalton5000/No-Second-Chances](https://github.com/dalton5000/No-Second-Chances) | Quiz game show made with Godot 3; MIT licensed. |
+| [FlyingFlamingo/Whos-That-Function](https://codeberg.org/FlyingFlamingo/Whos-That-Function) | Spanish-language "Who's Who"-style game about mathematical functions, made for an education project at the Universidad Politécnica de Madrid; hosted on Codeberg. |

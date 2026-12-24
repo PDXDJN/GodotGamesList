@@ -2,7 +2,7 @@
 
 Godot repositories for Pong clones and paddle-vs-paddle arcade variants.
 
-Last reviewed: 2026-06-19.
+Last reviewed: 2026-12-24.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -14,3 +14,8 @@ Last reviewed: 2026-06-19.
 | [guillermoVicenteGonzalez/pong](https://github.com/guillermoVicenteGonzalez/pong) | Pong | 20 Games Challenge entry with an added design twist. |
 | [AnderRasoVazquez/pong-godot](https://github.com/AnderRasoVazquez/pong-godot) | Pong | Godot 2 docs Pong expanded with power-ups, effects, and extra polish. |
 | [vnglst/pong-wars](https://github.com/vnglst/pong-wars) | Pong-like arcade toy | Godot implementation of the viral Pong Wars concept. |
+| [KalzCoat/Godot-Steam-Pong](https://github.com/KalzCoat/Godot-Steam-Pong) | Pong | Godot 3 multiplayer Pong over Steam peer-to-peer networking; needs GodotSteam and two Steam accounts to play. MIT licensed. |
+| [luluu9/Bally](https://github.com/luluu9/Bally) | Pong | Online Pong variant for two or more players with a lobby, basic lag compensation, and join-in-progress; Godot 3. |
+| [GuaraProductions/Pong3DMultiplayer](https://github.com/GuaraProductions/Pong3DMultiplayer) | Pong | 3D Pong with multiplayer for Godot 4.4, published as a Portuguese-language learning project; MIT licensed. |
+| [Windows87/godot-pong-ai](https://github.com/Windows87/godot-pong-ai) | Pong | Uses neural networks and a genetic algorithm to teach an AI to play Pong; separate `game` and `train` Godot projects. |
+| [kimimaru/GodotPong](https://codeberg.org/kimimaru/GodotPong) | Pong | Small Godot practice project hosted on Codeberg; AGPL-3.0. |
