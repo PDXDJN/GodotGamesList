@@ -27,3 +27,7 @@ Last reviewed: 2026-12-25.
 | [idoraz1/ValTrainer](https://github.com/idoraz1/ValTrainer) | Aim trainer | Windows trainer that imports VALORANT sensitivity, crosshair, and keybinds; Godot C#, GPL-3.0. |
 | [ahmadhayyan/project-aim](https://github.com/ahmadhayyan/project-aim) | Aim trainer | Lightweight trainer that saves your best session; Godot 3, MIT licensed. |
 | [EmilienLeroy/FallingSquare](https://github.com/EmilienLeroy/FallingSquare) | Tap reflexes | Touch random squares before everything explodes; Godot 3, MIT licensed. |
+| [bocai-bca/StratagemHero_Effect](https://github.com/bocai-bca/StratagemHero_Effect) | Helldivers 2 | Fan-made version of the Stratagem Hero input minigame with extra modes; Godot 4.7. |
+| [CharlieTheCatMeow/MeowGame](https://github.com/CharlieTheCatMeow/MeowGame) | WarioWare | Forest-themed collection of seven minigames; Godot 4.7. |
+| [tyleruploads/code-ware](https://github.com/tyleruploads/code-ware) | WarioWare | Series of quick minigames; Godot 4.7. |
+| [GamuxUnicamp/godotware](https://github.com/GamuxUnicamp/godotware) | WarioWare | Microgame project made by first-year students at Unicamp; Godot 2-era. |

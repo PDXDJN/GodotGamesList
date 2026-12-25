@@ -24,6 +24,14 @@ Last reviewed: 2026-12-25.
 | [crowplexus/Funkin-Raven](https://github.com/crowplexus/Funkin-Raven) | Friday Night Funkin' | Deprecated remake with extra features; Godot 4.3, archived, MPL-2.0. |
 | [RubiconTeam/rubicon_fnf](https://github.com/RubiconTeam/rubicon_fnf) | Friday Night Funkin' | Sample project for the Rubicon rhythm engine; Godot 4.8, Apache-2.0. |
 | [jollyroger182/rhythm-tutorial-godot](https://github.com/jollyroger182/rhythm-tutorial-godot) | Multi-lane rhythm game | Written guide and project for a falling-note game; Godot 4.6. |
+| [rayanmargham/FNF-Godot-Engine](https://github.com/rayanmargham/FNF-Godot-Engine) | Friday Night Funkin' | Remake of the game in Godot; archived; Godot 3, Apache-2.0 licensed. |
+| [noxhy/NoahEngine](https://github.com/noxhy/NoahEngine) | Friday Night Funkin' | Friday Night Funkin' engine for Godot 4; Godot 4.8, MIT licensed. |
+| [The-Coders-Den/NovaEngine-Godot-FNF](https://github.com/The-Coders-Den/NovaEngine-Godot-FNF) | Friday Night Funkin' | Friday Night Funkin' remake for Godot 4; Godot 4.1, GPL-3.0 licensed. |
+| [Unholywanderer/FNF-Unholy-Engine](https://github.com/Unholywanderer/FNF-Unholy-Engine) | Friday Night Funkin' | Friday Night Funkin' engine that its author builds to learn Godot; Godot 4.7. |
+| [ItsLJcool/Godot-Engine-FNF](https://github.com/ItsLJcool/Godot-Engine-FNF) | Friday Night Funkin' | LJ Engine, a side project focused on optimization; archived; Godot 4.4. |
+| [Leather128/LeatherEngineGodot](https://github.com/Leather128/LeatherEngineGodot) | Friday Night Funkin' | Godot version of Leather Engine; archived; Godot 3, GPL-3.0 licensed. |
+| [TatoTeam/b3gd-project](https://github.com/TatoTeam/b3gd-project) | Friday Night Funkin' | Modular, minimal base for Friday Night Funkin'-style games under CC BY-NC 4.0; Godot 4.8. |
+| [QMBECanada/dance-carpet-play-arena](https://github.com/QMBECanada/dance-carpet-play-arena) | Dance Dance Revolution | Spanish-language collection of 11 minigames for USB dance mats; Godot 4.7 with C#, Apache-2.0 licensed. |
 
 ## osu!mania Style
 
@@ -34,6 +42,9 @@ Last reviewed: 2026-12-25.
 | [SrtHero278/idk-rhythm](https://github.com/SrtHero278/idk-rhythm) | Rhythm game | Small Godot rhythm game with scenes, scripts, assets, and autoloads. |
 | [Vyrenbusiness-source/OMEN](https://github.com/Vyrenbusiness-source/OMEN) | osu!mania | Windows rhythm game that plays osu! maps in 4K to 7K on a 2D field or in 3D worlds; Godot 4.7. |
 | [Voice-of-Sunflower/0V0Mania-Demo](https://github.com/Voice-of-Sunflower/0V0Mania-Demo) | osu!mania | 4K falling-note demo that imports osu! community charts; Godot 4.4, MIT licensed. |
+| [Jinkku/Qlute](https://github.com/Jinkku/Qlute) | osu!mania | Beta rhythm game with falling notes, accuracy tracking, and leaderboards; Godot 4.7 with C#, MIT licensed. |
+| [MattModeCode/octet](https://github.com/MattModeCode/octet) | osu!mania | Eight-lane keyboard rhythm game that accepts any song; Godot 4.7, MIT licensed. |
+| [WilliamQiufeng/Quadrecep](https://github.com/WilliamQiufeng/Quadrecep) | Quaver | Rhythm game about moving that converts Quaver maps; Godot 3 with C#. |
 
 ## Rhythm Hybrids
 

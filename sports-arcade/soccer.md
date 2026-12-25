@@ -24,3 +24,7 @@ Last reviewed: 2026-12-25.
 | [smolskig/mini-soccer-game](https://github.com/smolskig/mini-soccer-game) | Small 3D soccer game made as a first Godot 3D project; Godot 3. |
 | [hectorbennett/slimey-soccer](https://github.com/hectorbennett/slimey-soccer) | Slime soccer against a friend or the computer; Godot 2. |
 | [rotexpro/Football-Manager-Project](https://github.com/rotexpro/Football-Manager-Project) | Football management game inspired by PES 2017 and Top Eleven; Godot 3, MIT licensed. |
+| [Allespro/Fabeniball](https://github.com/Allespro/Fabeniball) | Two-player football game with Windows and Linux builds; Godot 3, GPL-3.0 licensed. |
+| [JohnJKerr/soccer](https://github.com/JohnJKerr/soccer) | Football game project; Godot 3 with C#. |
+| [ietx/soccer_ships](https://github.com/ietx/soccer_ships) | Arena soccer played with spaceships; Godot 3. |
+| [pakeke-constructor/footy](https://github.com/pakeke-constructor/footy) | Multiplayer 3D football party game with kicks and landmines; Godot 4.4. |

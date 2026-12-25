@@ -25,3 +25,10 @@ Last reviewed: 2026-12-25.
 | [lorenzo774/FlappyBird](https://github.com/lorenzo774/FlappyBird) | C# version for Godot 3.5. |
 | [edytapawlak/CrabbyBird](https://github.com/edytapawlak/CrabbyBird) | "CrabbyBird", a version written in Rust with godot-rust; Godot 3. |
 | [kone9/flappyBird3D-GODOT](https://github.com/kone9/flappyBird3D-GODOT) | 3D version playable on itch.io; Godot 3, README in Spanish. |
+| [lengyue524/godot-flappybird](https://github.com/lengyue524/godot-flappybird) | Flappy Bird clone from the Godot 2 days; Godot 2-era. |
+| [Divya-Darshan/Eagle](https://github.com/Divya-Darshan/Eagle) | Lightweight Flappy Bird parody; Godot 4.7. |
+| [iSaluki/Flappy-Ocean](https://github.com/iSaluki/Flappy-Ocean) | Undersea Flappy Bird-like game with original art; Godot 3. |
+| [maakcode/Glappy-Bird](https://github.com/maakcode/Glappy-Bird) | Flappy Bird clone made with free art packs; Godot 3. |
+| [p1tuxn/A-Totally-Normal-Flappy-Bird-Game](https://github.com/p1tuxn/A-Totally-Normal-Flappy-Bird-Game) | Flappy Bird-inspired plane game with an unusual twist; Godot 4.7. |
+| [RiteshwarDunzo/Flappybird-ai](https://github.com/RiteshwarDunzo/Flappybird-ai) | Flappy Bird clone whose birds learn through a neural network and a genetic algorithm; Godot 4.7. |
+| [4shadowed/flappybird99](https://github.com/4shadowed/flappybird99) | Flappy Bird remake made while learning Godot; Godot 4.3, MIT licensed. |

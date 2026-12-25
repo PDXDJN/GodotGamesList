@@ -32,6 +32,13 @@ Last reviewed: 2026-12-25.
 | [Justmolong/TowerTris](https://github.com/Justmolong/TowerTris) | Tetris / TETR.IO | Mixes Tetris with a tower climb and selectable buffs; Godot 4.7, GPL-3.0. |
 | [brickahax/tetrus-game](https://github.com/brickahax/tetrus-game) | Tetris | One to four players share a single board; Godot 3. |
 | [gerblesh/physics-tetris](https://github.com/gerblesh/physics-tetris) | Physics Tetris | Very small physics-based prototype; Godot 4.0. |
+| [240700/Tetris](https://github.com/240700/Tetris) | Tetris | Tetris clone with an accompanying blog post; Godot 4.3. |
+| [Ichicoro/godot-tetris](https://github.com/Ichicoro/godot-tetris) | Tetris | Tetris remake; Godot 3. |
+| [ElFlujo/Tetris](https://github.com/ElFlujo/Tetris) | Tetris | Tetris clone; Godot 4.3 with C#. |
+| [edgorman/quadris](https://github.com/edgorman/quadris) | Tetris | Tetris-like game made for the Google Play Store; Godot 3. |
+| [YamiDaisuke/godot-tetris](https://github.com/YamiDaisuke/godot-tetris) | Tetris | Simple Tetris made for educational purposes; Godot 3, MIT licensed. |
+| [savantsavior/t-story](https://github.com/savantsavior/t-story) | Tetris | Falling-block puzzle game with a web build; the author notes that AI was used; Godot 4.7, MIT licensed. |
+| [Slava0135/Freaky-Towers](https://github.com/Slava0135/Freaky-Towers) | Block-stacking games | Physics puzzle game about stacking blocks until they topple; Godot 4.1, MIT licensed. |
 
 ## Dr. Mario, Puyo Puyo, and Variants
 

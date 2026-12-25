@@ -2,7 +2,7 @@
 
 Godot repositories for Snake clones and grow-and-avoid arcade loops.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -19,3 +19,11 @@ Last reviewed: 2026-12-24.
 | [xen-42/Godot-snake-AI](https://github.com/xen-42/Godot-snake-AI) | Snake | Archived project in which a neural network plays Snake; needs the PythonScript plugin. |
 | [ilijaculap/snux](https://codeberg.org/ilijaculap/snux) | Snake | Third version of a small Snake game first written in Python and Tkinter; hosted on Codeberg, GPL-3.0. |
 | [jaerrib/space-snake-survivor](https://codeberg.org/jaerrib/space-snake-survivor) | Snake / Vampire Survivors | Your snake grows longer as it levels up and unlocks weapons across ten sectors; Godot 4.4, hosted on Codeberg, AGPL-3.0. |
+| [ShenYh98/greedy-snake](https://github.com/ShenYh98/greedy-snake) | Snake | Chinese-language Snake demo; Godot 4.5. |
+| [hi-godot/snake-guy](https://github.com/hi-godot/snake-guy) | Snake | Small toy with a procedurally drawn snake; Godot 4.6. |
+| [jfrader/snake-simulation](https://github.com/jfrader/snake-simulation) | Snake | Snake with a twist, written entirely in code; Godot 4.7. |
+| [KOBUGE-Incubator/dddsnake](https://github.com/KOBUGE-Incubator/dddsnake) | Snake | Minimalist 3D Snake; Godot 2-era. |
+| [Dancovich/hungry_snake](https://github.com/Dancovich/hungry_snake) | Snake | Eat food and avoid traps; made for GoGodot Jam 2021; Godot 3, Apache-2.0 licensed. |
+| [taylorhansen/snek-game](https://github.com/taylorhansen/snek-game) | Snake | Climb trees as a snake and drop a ball into a bucket; archived; Godot 3. |
+| [SnoOpWo0t/Snakhi.io](https://github.com/SnoOpWo0t/Snakhi.io) | Snake.io | Modern arcade version of Snake; Godot 4.7, MIT licensed. |
+| [Horhik/godot-snake](https://github.com/Horhik/godot-snake) | Snake | Smooth, grid-free Snake; Godot 3. |

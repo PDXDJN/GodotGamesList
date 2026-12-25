@@ -20,3 +20,5 @@ Last reviewed: 2026-12-25.
 | [tripodsan/elephant-game](https://github.com/tripodsan/elephant-game) | Sokoban | "The Elephant in the Room", a Game Off 2022 puzzle game playable on itch.io; Apache-2.0. |
 | [zhou-haoyang/baba-is-demo](https://github.com/zhou-haoyang/baba-is-demo) | Baba Is You | Demo of the rule-changing puzzle game; MIT licensed. |
 | [Zishan-Rahman/TwoKoban](https://github.com/Zishan-Rahman/TwoKoban) | Sokoban | Two-player version made for United Game Jam 2020; Godot 3, MIT licensed. |
+| [Patashu/Swimming-in-Crates](https://github.com/Patashu/Swimming-in-Crates) | Sokoban | One-screen puzzle about a dolphin that pushes and swaps crates, with water as a tool; Godot 3. |
+| [Insoumis/laec-est-toi](https://github.com/Insoumis/laec-est-toi) | Baba Is You | French-language homage in which players rewrite the rules; Godot 3. |

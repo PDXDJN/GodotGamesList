@@ -21,3 +21,4 @@ Last reviewed: 2026-12-25.
 | [HexagonNico/FlagQuizGame](https://codeberg.org/HexagonNico/FlagQuizGame) | Pick a flag that fits every given rule and keep the streak going; Godot 4.6, hosted on Codeberg, Apache-2.0. |
 | [maxlvl01/quiznight](https://github.com/maxlvl01/quiznight) | Host quiz nights in which friends join from their own PCs with a code; Godot 4.7 C#. |
 | [Nathpett/Thrown-Controllers-Community-Edition](https://github.com/Nathpett/Thrown-Controllers-Community-Edition) | Local trivia game based on the Thrown Controllers game show; Godot 4.2, MIT licensed. |
+| [LS-PLuka/matematica-musical](https://github.com/LS-PLuka/matematica-musical) | Portuguese-language adventure that teaches music theory through quizzes and rhythm; Godot 4.7. |

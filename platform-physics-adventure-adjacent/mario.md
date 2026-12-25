@@ -32,3 +32,13 @@ Last reviewed: 2026-12-25.
 | [Levrault/margot-beatrice-adventure](https://github.com/Levrault/margot-beatrice-adventure) | Super Mario / Celeste | Short, simple platformer made for a five-year-old; Godot 3, GPL-3.0. |
 | [Jacalz/super-chameleon](https://github.com/Jacalz/super-chameleon) | Super Mario | School project about a chameleon with camouflage abilities; Godot 3, archived, GPL-3.0. |
 | [pjhanzlik/pixel-platformer](https://codeberg.org/pjhanzlik/pixel-platformer) | Super Mario Bros. | Recreation built with Kenney assets; Godot 4.1, MIT licensed. |
+| [Alzter/TuxBuilder](https://github.com/Alzter/TuxBuilder) | SuperTux and Super Mario Maker | SuperTux reimplementation written from the ground up; succeeded by the author's SuperTux Classic; Godot 3, GPL-3.0 licensed. |
+| [Alzter/SuperTux-Classic](https://github.com/Alzter/SuperTux-Classic) | SuperTux | Remake of SuperTux Milestone 1 (versions 0.1.0 to 0.1.4); Godot 3, GPL-3.0 licensed. |
+| [edstoner/supertux_3d](https://github.com/edstoner/supertux_3d) | SuperTux and Super Mario 64 | 3D platformer based on SuperTux; Godot 3, GPL-3.0 licensed. |
+| [Redux-Team/Legacy_SM63Redux](https://github.com/Redux-Team/Legacy_SM63Redux) | Super Mario 63 | Archived legacy codebase of the Super Mario 63 Redux fan remake; Godot 4.3, MPL-2.0 licensed. |
+| [looper231/party-worlds-reimagined](https://github.com/looper231/party-worlds-reimagined) | Mario Forever | Complete source of the ten-world fangame Mario Forever: Party Worlds Reimagined; Godot 4.4, BSD-2-Clause licensed. |
+| [kylinki/Mario](https://github.com/kylinki/Mario) | Super Mario Bros. | Recreation of the first few Super Mario Bros. levels; Godot 3. |
+| [mauville-technologies/Platformer-Maker-Godot](https://github.com/mauville-technologies/Platformer-Maker-Godot) | Super Mario Maker | Unfinished base for a level-building platformer; Godot 3, MIT licensed. |
+| [carlosmolina3d/Mario-Bros](https://github.com/carlosmolina3d/Mario-Bros) | Mario Bros. (1983) | Recreation of the single-screen arcade game; Godot 3. |
+| [NCubss/GodotWE](https://github.com/NCubss/GodotWE) | Super Mario Maker: World Engine | Early-stage recreation with a level editor and playtesting; Godot 4.8, GPL-3.0 licensed. |
+| [YanjieHe/Platformer](https://github.com/YanjieHe/Platformer) | Super Mario Bros. | Mario-like 2D platformer with Kenney art; Godot 3. |

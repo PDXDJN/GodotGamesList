@@ -2,7 +2,7 @@
 
 Godot repositories for Pac-Man clones, maze-chase games, and close variants.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -22,3 +22,6 @@ Last reviewed: 2026-12-24.
 | [apilypas/madpac](https://github.com/apilypas/madpac) | Pac-Man | GDScript clone with power-ups, fruit bonuses, and 10 levels; Godot 4.7, GPL-3.0. |
 | [enriquegonzalezgutierrez/PacMan3D](https://github.com/enriquegonzalezgutierrez/PacMan3D) | Pac-Man | "MartínMan 3D", a Godot 4 3D maze chase with levels generated from JSON; MIT licensed. |
 | [Gemini0/pac-man-max](https://codeberg.org/Gemini0/pac-man-max) | Pac-Man | Extended Pac-Man based on RetroApe's Pac-Man Emulation; hosted on Codeberg. |
+| [ramizbalayil/PacmanTutorial](https://github.com/ramizbalayil/PacmanTutorial) | Pac-Man | Tutorial project with its art assets included; Godot 3. |
+| [CS3398-Titan-HelloWorld/RoombaAttack](https://github.com/CS3398-Titan-HelloWorld/RoombaAttack) | Pac-Man | Student-made maze game; Godot 3. |
+| [matthewhall1914/Godot-Pac-Clam](https://github.com/matthewhall1914/Godot-Pac-Clam) | Pac-Man | Undersea version about eating pearls; Godot 3. |

@@ -34,3 +34,21 @@ Last reviewed: 2026-12-25.
 | [fedibaklouti/The-Curse-of-The-Ancients](https://github.com/fedibaklouti/The-Curse-of-The-Ancients) | Runner shooter | Infinite runner and shoot-'em-up set in an Egyptian tomb; Godot 3. |
 | [patryk1303/gd-runner](https://github.com/patryk1303/gd-runner) | Geometry Dash | Early recreation attempt for Godot 3. |
 | [stormyyy/gd-clone](https://codeberg.org/stormyyy/gd-clone) | Geometry Dash | Small clone with several levels and a level select; Godot 4.1, MIT licensed. |
+| [enthus1ast/chromeTrip](https://github.com/enthus1ast/chromeTrip) | Chrome Dino | Dinosaur runner with single-player and co-op multiplayer, made for Game Off; Godot 3, MIT licensed. |
+| [Guaranapps/xmas-runner](https://github.com/Guaranapps/xmas-runner) | Endless runners | Christmas-themed runner; Godot 2-era, MIT licensed. |
+| [gmarais/Astrid-The-Meow-Night-Shadow](https://github.com/gmarais/Astrid-The-Meow-Night-Shadow) | Two-button runners | Run through the night as a witch's cat; Godot 2-era, MIT licensed. |
+| [kone9/Endless_runner_con_Blender3D_y_GodotEngine](https://github.com/kone9/Endless_runner_con_Blender3D_y_GodotEngine) | 3D endless runners | Spanish-language 3D runner made with Blender models; Godot 3. |
+| [oleksadobush/Up_is_Down](https://github.com/oleksadobush/Up_is_Down) | Minimalist runners | Runner with obstacles to jump over and others to pass by bending; Godot 3. |
+| [RafaelKuhn/globin](https://github.com/RafaelKuhn/globin) | Pseudo-3D runners | Runner with a 3D-like view; Godot 3. |
+| [henriiquecampos/infinity_runner_colab](https://github.com/henriiquecampos/infinity_runner_colab) | Endless runners | Collaborative runner made with Nathan from GDQuest; Godot 2-era. |
+| [axelfery/runner](https://github.com/axelfery/runner) | Endless runners | Simple running game demo; Godot 3. |
+| [vivaelnino9/the_runner](https://github.com/vivaelnino9/the_runner) | Endless runners | 2D endless runner; Godot 3. |
+| [TheDuckCow/wheelie-big-and-small](https://github.com/TheDuckCow/wheelie-big-and-small) | Endless runners | Runner in which size changes with speed, made for GMTK Jam 2024; Godot 4.3. |
+| [Noarkhh/HacknarokGameJam2023](https://github.com/Noarkhh/HacknarokGameJam2023) | Endless runners | Reckoning of the Ancients, a side-scrolling runner made at Hacknarok VII; Godot 4.0. |
+| [martindzejky/bridge-dungeon](https://github.com/martindzejky/bridge-dungeon) | Endless runners | Dungeon bridge runner made in one day; archived; Godot 4.4, MIT licensed. |
+| [igamer609/geometrie_das](https://github.com/igamer609/geometrie_das) | Geometry Dash | Beta recreation of Geometry Dash; Godot 4.6, MIT licensed. |
+| [cadrianmae/endless-runner-2023](https://github.com/cadrianmae/endless-runner-2023) | VR runners | BitBoy, a VR runner about delivering bits without corruption; Godot 3, MIT licensed. |
+| [ChrisOKay/AztecChallenge](https://github.com/ChrisOKay/AztecChallenge) | Aztec Challenge | Remake of the 8-bit Atari game; Godot 2-era. |
+| [TerryCavanagh/triangle-run](https://github.com/TerryCavanagh/triangle-run) | 3D runners | Terry Cavanagh's 3D jumping runner for the Stop Waiting For Godot jam; Godot 3, MIT licensed. |
+| [hyeon-in/gold-runner](https://github.com/hyeon-in/gold-runner) | Casual runners | Korean-language runner rewritten in 2026 from a Mini Jam 166 entry; Godot 4.6. |
+| [CNYYC6/stupid-bird](https://github.com/CNYYC6/stupid-bird) | Reaction runners | Pixel-art bird runner with solo and split-screen co-op modes; Godot 4.6, MIT licensed. |

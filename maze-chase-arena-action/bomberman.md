@@ -22,3 +22,6 @@ Last reviewed: 2026-12-25.
 | [guillaumeVilar/multiplayer-bomber-godot](https://github.com/guillaumeVilar/multiplayer-bomber-godot) | Bomberman | Online multiplayer over WebSocket; Godot 3.5. |
 | [DominikWolek/bomber-game](https://github.com/DominikWolek/bomber-game) | Bomberman | University semester project; GPL-3.0. |
 | [Rudigus/omberma](https://github.com/Rudigus/omberma) | Bomberman | Aims for simplicity and customization; Godot 3, MIT licensed. |
+| [Faless/bomber-rtc](https://github.com/Faless/bomber-rtc) | Bomberman | Godot's multiplayer bomber demo adapted to WebRTC; Godot 3, MIT licensed. |
+| [Brun0-marinh0/bomb-office](https://github.com/Brun0-marinh0/bomb-office) | Bomberman | Portuguese-language online bomb battles for two to eight players in the browser; Godot 4.3. |
+| [leo-gonnet/boom-brick](https://github.com/leo-gonnet/boom-brick) | Bomberman | Same-room party game in which players join from their own devices; Godot 4.7, MIT licensed. |

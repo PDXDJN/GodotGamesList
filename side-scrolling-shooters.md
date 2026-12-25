@@ -34,6 +34,9 @@ Last reviewed: 2026-12-25.
 | [elenakrittik/Dinos](https://github.com/elenakrittik/Dinos) | Platform shooter | Single-player and multiplayer 2D platform shooter; Godot 3, MIT licensed. |
 | [vikram3/system77-prototype](https://github.com/vikram3/system77-prototype) | Platform shooter | 2D platform-shooter prototype; Godot 4.1, MIT licensed. |
 | [paulojbleitao/metal-slug-like](https://codeberg.org/paulojbleitao/metal-slug-like) | Metal Slug | Small prototype that adds a parry; Godot 4.3. |
+| [anandastoon/Mega-Man-Godot](https://github.com/anandastoon/Mega-Man-Godot) | Mega Man | Mega Man-style test project made by an Indonesian developer while learning Godot; Godot 3. |
+| [etmaifo/Humanoids](https://github.com/etmaifo/Humanoids) | Contra | Run-and-gun platformer made for the Godot Community Game Jam in January 2017; Godot 2-era, MIT licensed. |
+| [KOBUGE-Incubator/bob-adventures](https://github.com/KOBUGE-Incubator/bob-adventures) | Platform shooters | 2D platform shooter with eight levels, arrows, and jump pads; Godot 3, MIT licensed. |
 
 ## Defender-Style and Horizontal Shooters
 

@@ -60,6 +60,23 @@ Last reviewed: 2026-12-25.
 | [bitten-sweet-studio/paper-duel](https://github.com/bitten-sweet-studio/paper-duel) | Bullet-hell duel | Two-player top-down duel in which you keep attaching weapons to your character; Godot Wild Jam 53 entry. |
 | [nameless_capybaras/UFD-V](https://codeberg.org/nameless_capybaras/UFD-V) | Party arena | Early 2D multiplayer prototype aiming for custom rules, maps, characters, and weapons; Godot 4.4, AGPL-3.0. |
 | [stormyyy/pew-pew-io](https://codeberg.org/stormyyy/pew-pew-io) | Counter-Strike | Alpha 2D multiplayer shooter with releases; Godot 4.3, GPL-3.0. |
+| [notapixelstudio/starship-olympics](https://github.com/notapixelstudio/starship-olympics) | TowerFall and Asteroids | Local party game in which one to four starships battle in top-down arenas with single-button controls; Godot 4.7. |
+| [Zortoise/holoVersus](https://github.com/Zortoise/holoVersus) | Platform fighters | Hololive fangame test build that others may reuse; Godot 3, MIT licensed. |
+| [night-glider/freerun-shooter](https://github.com/night-glider/freerun-shooter) | Arena duels | One-on-one multiplayer arena game with revolvers, rifles, and shotguns; Godot 3. |
+| [bahaaEldeen1999/back-2-you](https://github.com/bahaaEldeen1999/back-2-you) | Arena party games | Local multiplayer arena game about getting the ball into the other player's goal; Godot 3. |
+| [viraelin/bashball](https://github.com/viraelin/bashball) | Arena party games | Simple local multiplayer arcade game; archived; Godot 3, MIT licensed. |
+| [QueryMarks/microdata-melee](https://github.com/QueryMarks/microdata-melee) | Versus fighters | Fighting game project with a card hand and command moves; Godot 4.2. |
+| [Platymek/Pick-n-Punch](https://github.com/Platymek/Pick-n-Punch) | 3D boxing games | 3D boxing game with motion-captured animation, made for a university course; Godot 4.2 with C#. |
+| [ArtlessAvian/fgdc-at-icu](https://github.com/ArtlessAvian/fgdc-at-icu) | Versus fighters | Deliberately unbalanced fighting game made during the author's last quarter at UC Irvine; Godot 3, MIT licensed. |
+| [almog101/PenguinArena](https://github.com/almog101/PenguinArena) | Arena party games | Online multiplayer party game with Kenney art; Godot 3, GPL-3.0 licensed. |
+| [abhinab-choudhury/Top-Vs-Top](https://github.com/abhinab-choudhury/Top-Vs-Top) | Beyblade | Spinning-top arena battler in which spin doubles as health; Godot 4.7. |
+| [vgdev-uchile/chimera-party](https://github.com/vgdev-uchile/chimera-party) | Mario Party | Community party game by the University of Chile's game development group; Godot 4.2. |
+| [MarshallJDem/SuperCTF](https://github.com/MarshallJDem/SuperCTF) | Capture-the-flag games | Ranked online multiplayer capture-the-flag game; Godot 3, Apache-2.0 licensed. |
+| [pomme-grenade/2planets](https://github.com/pomme-grenade/2planets) | Two-player strategy duels | Base-building space duel with peer-to-peer multiplayer and pixel art; Godot 3. |
+| [marcospb19/spaceship-game](https://github.com/marcospb19/spaceship-game) | Arena party games | College project: a 2D party game with shooting spaceships; Godot 3. |
+| [AaronCQL/PixiesPixel](https://github.com/AaronCQL/PixiesPixel) | Online arena platformers | Real-time online PvP platform game for Windows, macOS, and Linux; Godot 3, MIT licensed. |
+| [DoubleTroubleGames/hooksharks](https://github.com/DoubleTroubleGames/hooksharks) | Arena party games | Competitive multiplayer game about sharks, begun at a jam in 2018; Godot 3, GPL-3.0 licensed. |
+| [zibetnu/haunting-hijinx](https://github.com/zibetnu/haunting-hijinx) | Luigi's Ghost Mansion | Online minigame for two to five players in which a ghost faces a group of hunters; Godot 4.6, GPL-3.0 licensed. |
 
 ## Beat-'Em-Ups and Brawlers
 
@@ -85,6 +102,9 @@ Last reviewed: 2026-12-25.
 | [KOBUGE-Incubator/kobuge-brawler](https://github.com/KOBUGE-Incubator/kobuge-brawler) | Co-op slash-'em-up | Unfinished 2D brawler for solo or co-op play; Godot 3.0, GPL-3.0. |
 | [devleor/prisma-blade](https://github.com/devleor/prisma-blade) | Hack and slash | Top-down C# roguelike drawn entirely in code; Godot 4.7, README in Portuguese. |
 | [AmethystineAlpaca/moonlit-jianghu](https://github.com/AmethystineAlpaca/moonlit-jianghu) | Wuxia sword combat | "Stillwater", a playable 3D sword-fighting preview for Windows and macOS; Godot 4.6, MIT licensed. |
+| [dalisaydavid/zooguardian](https://github.com/dalisaydavid/zooguardian) | Hack-and-slash games | Simple 2D hack-and-slash survival game; Godot 3. |
+| [Hipxel-dev/Guther-The-living-blade-Godot-project-file](https://github.com/Hipxel-dev/Guther-The-living-blade-Godot-project-file) | Hack-and-slash games | Full project of an unfinished hack-and-slash game; Godot 3. |
+| [gsioteam/ActionGame](https://github.com/gsioteam/ActionGame) | Classic arcade brawlers | Action game modeled on classic arcade titles; Godot 3, MIT licensed. |
 
 ## Fighting-Game Tools and Systems
 
@@ -96,3 +116,4 @@ Last reviewed: 2026-12-25.
 | [GatitoMimoso00/3D-Fighting-Camera](https://github.com/GatitoMimoso00/3D-Fighting-Camera) | 3D fighting camera | Godot plugin and mathematical reference for a 3D fighting-game camera. |
 | [geekazodium/slimedata-plugin](https://github.com/geekazodium/slimedata-plugin) | Frame data | WIP Godot frame-data system and plugin. |
 | [panthavma/castagne](https://github.com/panthavma/castagne) | Fighting-game engine | Toolkit layered on Godot that manages the internal logic of a fighting game, with online play in mind. |
+| [NyxTheShield/Godot-Smash-Engine](https://github.com/NyxTheShield/Godot-Smash-Engine) | Super Smash Bros. | Open-source platform-fighter engine; Godot 3, GPL-3.0 licensed. |

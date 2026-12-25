@@ -35,3 +35,9 @@ Last reviewed: 2026-12-25.
 | [SleepingColossus/ski-or-perish-godot](https://github.com/SleepingColossus/ski-or-perish-godot) | Skiing | Endless downhill run that keeps getting harder; Godot 4, archived, BSD-3-Clause. |
 | [DeerTears/KinematicBoarder](https://github.com/DeerTears/KinematicBoarder) | Snowboarding | Early attempt at an arcade snowboard racer; Godot 3. |
 | [tutasmaster/skateboard](https://github.com/tutasmaster/skateboard) | Tony Hawk's Pro Skater | Physics learning project with a skatepark and rails; Godot 4.4. |
+| [w84death/paradise-volley](https://github.com/w84death/paradise-volley) | Blobby Volley 2 | Spiritual successor to the blob volleyball game; Godot 3. |
+| [Gevrai/BeachVolley](https://github.com/Gevrai/BeachVolley) | Beach volleyball | Small volleyball game based on a half-remembered Flash game; Godot 4.1, MIT licensed. |
+| [nomniverse/DODGEBALL](https://github.com/nomniverse/DODGEBALL) | Dodgeball | Multiplayer dodgeball with portals and powers, begun at a 2020 hackathon; Godot 3, GPL-3.0 licensed. |
+| [DominicSimone/Fletching](https://github.com/DominicSimone/Fletching) | Archery | Simple archery game for Android; Godot 3. |
+| [iiafosh/fosh-and-fish](https://github.com/iiafosh/fosh-and-fish) | Virtual Fisher | Cozy top-down fishing game with rod and boat upgrades; Godot 4.7, MIT licensed. |
+| [Spacebear9/fishing-project](https://github.com/Spacebear9/fishing-project) | Fishing | First-person fishing game; Godot 4.6. |

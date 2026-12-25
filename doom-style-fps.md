@@ -51,6 +51,36 @@ There is no single large-scale full remake of DOOM in Godot; the significant wor
 | [brodcoli/Godot-Small-FPS](https://github.com/brodcoli/Godot-Small-FPS) | Small FPS | Compact example game updated from Godot 3.3 to 4.6; CC0-1.0. |
 | [w84death/the-complex-project](https://github.com/w84death/the-complex-project) | Multiplayer FPS | Prototype that loads TrenchBroom maps through Qodot; Godot 3, MIT licensed. |
 | [AetherRadar/operation-steel-tide](https://github.com/AetherRadar/operation-steel-tide) | Tactical extraction shooter | C# game with AI squadmates, online co-op, and 5v5 demolition; Godot 4, MIT licensed, README in Chinese and English. |
+| [godotengine/tps-demo](https://github.com/godotengine/tps-demo) | Third-person shooters | Official Godot third-person shooter demo with high-quality assets and lighting; Godot 4.7. |
+| [JohnnyRouddro/Godot_Third_Person_Shooter](https://github.com/JohnnyRouddro/Godot_Third_Person_Shooter) | Third-person shooters | Third-person shooter project; Godot 3. |
+| [Droivox/godot-engine-fps](https://github.com/Droivox/godot-engine-fps) | First-person shooters | Open first-person shooter project; Godot 3, MIT licensed. |
+| [lucassene/CapsuleWars](https://github.com/lucassene/CapsuleWars) | Quake III Arena | Short multiplayer matches for up to six players; Godot 3. |
+| [Janders1800/Godot-Tournament](https://github.com/Janders1800/Godot-Tournament) | Unreal Tournament | Fast FPS controller and arena project; Godot 3 with C#, MIT licensed. |
+| [grazianobolla/ricepot](https://github.com/grazianobolla/ricepot) | Multiplayer shooters | Multiplayer first-person game with its own networking code; Godot 4.1 with C#. |
+| [Travh98/fpsdeathmatch](https://github.com/Travh98/fpsdeathmatch) | Deathmatch shooters | Teaching project for the GodotCon Boston 2025 multiplayer workshop; Godot 4.4, MIT licensed. |
+| [ikilinc1/-Godot-Engine-Retro-3D-FPS](https://github.com/ikilinc1/-Godot-Engine-Retro-3D-FPS) | Retro FPS games | Finished basic retro FPS; Godot 3. |
+| [FunNoober/SierraSandstormGame](https://github.com/FunNoober/SierraSandstormGame) | First-person shooters | Source of a cancelled FPS; Godot 3, MIT licensed. |
+| [unfa/FPS](https://github.com/unfa/FPS) | First-person shooters | Second attempt at an FPS by the developer unfa; Godot 3, MIT licensed. |
+| [nixfred/sigkill](https://github.com/nixfred/sigkill) | First-person shooters | Pre-alpha native Linux shooter about hunting rogue daemons inside a computer; Godot 4.7, MIT licensed. |
+| [voithos/uprooted](https://github.com/voithos/uprooted) | First-person jam shooters | Global Game Jam 2023 game made in 48 hours; Godot 3. |
+| [2nafish117/gdoom](https://github.com/2nafish117/gdoom) | DOOM | Study of DOOM-style mechanics; Godot 3. |
+| [RezAIT00/breakwater](https://github.com/RezAIT00/breakwater) | Single-player FPS campaigns | Four operations on a North Atlantic relay station, playable in a browser; Godot 4.5. |
+| [sundowns/fools-gold](https://github.com/sundowns/fools-gold) | Retro FPS games | Made for a 7 Day FPS jam; Godot 3. |
+| [Raccoon-Formality/Scaling-Up-Industries](https://github.com/Raccoon-Formality/Scaling-Up-Industries) | Sci-fi shooters | Sci-fi FPS made for Game Off 2023; Godot 3. |
+| [Ghaiyur/Untitled-fps](https://github.com/Ghaiyur/Untitled-fps) | Boomer shooters | Small boomer shooter; Godot 3. |
+| [Lunavael-Studios/IONFALL](https://github.com/Lunavael-Studios/IONFALL) | Arena shooters | Sci-fi arena shooter with bots or friends for Android, Windows, Linux, and the web; Godot 4.7, MIT licensed. |
+| [Ai-Sukmoren/TECTICA](https://github.com/Ai-Sukmoren/TECTICA) | Tactical shooters | Military shooter playable top-down or in first person, with campaign, zombie, and online modes; Godot 4.7. |
+| [Checkmate-Chris1/lucifers-colosseum](https://github.com/Checkmate-Chris1/lucifers-colosseum) | Roguelike arena shooters | Round-based FPS about an experienced sinner; Godot 4.6. |
+| [neonmoe/ascension-by-explosion](https://github.com/neonmoe/ascension-by-explosion) | Rocket-jumping shooters | Endless arena FPS with a rocket launcher as its only weapon; Godot 2-era. |
+| [Nerolithos/Disinfest_Inc.](https://github.com/Nerolithos/Disinfest_Inc.) | Liminal-space shooters | Cel-shaded first- and third-person shooter in endless liminal spaces, made with AI help; Godot 4.7. |
+| [GravityI/kilvault](https://github.com/GravityI/kilvault) | Procedural shooters | FPS with procedurally generated stages, made as a college project; Godot 3, MIT licensed. |
+| [ForLoveOfCats/SkyOfSteel](https://github.com/ForLoveOfCats/SkyOfSteel) | Building and shooting games | Unfinished multiplayer building game; archived; Godot 3 with C#, MIT licensed. |
+| [Mickeon/team-fortress-jumper](https://github.com/Mickeon/team-fortress-jumper) | Team Fortress 2 | Demo that recreates the feel of rocket jumping; Godot 4.5, MIT licensed. |
+| [Miziziziz/PrincessMononokeFPS](https://github.com/Miziziziz/PrincessMononokeFPS) | First-person fan games | First-person combat inspired by Princess Mononoke; Godot 3. |
+| [CosineGaming/nv-moba](https://github.com/CosineGaming/nv-moba) | Overwatch and Zineth | Team game about movement with no shooting; Godot 3, AGPL-3.0 licensed. |
+| [DeStout/MannequinShooter](https://github.com/DeStout/MannequinShooter) | Arena shooters | FPS with bots, a scoreboard, and campaign enemies; Godot 4.4, MIT licensed. |
+| [ssube/zombie-game](https://github.com/ssube/zombie-game) | Quake III Arena | Zombie shooter set in a small town, built on an entity-component system; Godot 4.5, GPL-3.0 licensed. |
+| [LudumDare41/LD41](https://github.com/LudumDare41/LD41) | FPS and maze hybrids | Way Out, a survival FPS inside a maze, made for Ludum Dare 41; Godot 3, MIT licensed. |
 
 ## WAD Tools and DOOM Utilities
 

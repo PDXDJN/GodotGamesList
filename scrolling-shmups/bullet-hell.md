@@ -24,6 +24,13 @@ Last reviewed: 2026-12-25.
 | [DjHexaedro/Dun-dun](https://github.com/DjHexaedro/Dun-dun) | Boss-fight bullet hell with three bosses and three difficulty levels; Godot 3. |
 | [Lila-Kuhlt/Close-Encounters-of-the-Jeff-Kind](https://github.com/Lila-Kuhlt/Close-Encounters-of-the-Jeff-Kind) | Ludum Dare 53 entry about the last packet deliverer of a human resistance. |
 | [lydianchord/bullet-hell-onslaught](https://github.com/lydianchord/bullet-hell-onslaught) | Small bullet-hell game made for Freesource Jam; Godot 2. |
+| [Well35/Astral-Limit](https://github.com/Well35/Astral-Limit) | Fast space-themed bullet-hell game; Godot 4.1, MIT licensed. |
+| [Odnucaf3/Quick-BulletHell](https://github.com/Odnucaf3/Quick-BulletHell) | Touhou-like bullet-hell game with card abilities; Godot 4.6, MIT licensed. |
+| [tophublock/brickhell](https://github.com/tophublock/brickhell) | Lego-inspired take on the bullet-hell genre; Godot 3 with C#. |
+| [DominicSimone/particle-wizard](https://github.com/DominicSimone/particle-wizard) | 3D bullet-hell game with particle-based projectiles; Godot 3. |
+| [OignonPiano/SPACESHIP-RHYTHM](https://github.com/OignonPiano/SPACESHIP-RHYTHM) | Student project that mixes rhythm play with bullet hell; Godot 4. |
+| [XelophCode/Touhou_Survivors](https://github.com/XelophCode/Touhou_Survivors) | Touhou fangame in the survivors style; Godot 4.1. |
+| [N0zoM1z0/gensokyo-monochrome-heart](https://github.com/N0zoM1z0/gensokyo-monochrome-heart) | Unofficial 1-bit Touhou fangame that includes exploration; Godot 4.7. |
 
 ## Engines and Frameworks
 

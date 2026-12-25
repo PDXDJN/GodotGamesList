@@ -22,3 +22,8 @@ Last reviewed: 2026-12-25.
 | [shermy99/06-Juicy-Breakout](https://github.com/shermy99/06-Juicy-Breakout) | Breakout | Exercise project for adding "juice" to a plain brick breaker, based on the "Juice it or Lose it" talk; MIT licensed. |
 | [Hache0099/touhou-pong](https://codeberg.org/Hache0099/touhou-pong) | Touhou: Highly Responsive to Prayers | Small Godot 3 prototype of the first Touhou game's ball-and-tile play; description in Spanish, hosted on Codeberg. |
 | [nikohonu/mind-break-out](https://codeberg.org/nikohonu/mind-break-out) | Breakout | Very small two-script version; Godot 3, GPL-3.0. |
+| [delstuff/threeHungryMice](https://github.com/delstuff/threeHungryMice) | Breakout | Breakout with mice, made for the Godot Engine Jam in March 2016; Godot 2-era. |
+| [guttume/brick_breaker](https://github.com/guttume/brick_breaker) | Breakout | Simple brick breaker; Godot 3. |
+| [O-39889/brickout](https://github.com/O-39889/brickout) | Breakout and Arkanoid | Pre-alpha clone with level progression and extra lives; Godot 4.5. |
+| [Anatolij-Grigorjev/Breakout4Godot](https://github.com/Anatolij-Grigorjev/Breakout4Godot) | Breakout | Study of breakable levels made with tilemaps; Godot 3, MIT licensed. |
+| [lkoger/breakdown_game](https://github.com/lkoger/breakdown_game) | Breakout | Breakout clone with a twist; Godot 3. |

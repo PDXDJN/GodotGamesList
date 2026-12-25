@@ -19,6 +19,7 @@ Last reviewed: 2026-12-25.
 | [blazium-games/example-game-hangman](https://github.com/blazium-games/example-game-hangman) | Hangman | Example with multiplayer lobbies for the Godot-based Blazium engine; MIT licensed. |
 | [sam-tohru/jam_super_spelling_battle_bee](https://github.com/sam-tohru/jam_super_spelling_battle_bee) | Spelling battle | Asynchronous multiplayer word game made in a week; Godot 4, GPL-3.0. |
 | [Iddmeister/MultidimensionalWordle](https://github.com/Iddmeister/MultidimensionalWordle) | Wordle | Deliberately difficult variant; Godot 3. |
+| [Poolitzer/GoHangmanClient](https://github.com/Poolitzer/GoHangmanClient) | Hangman | Hangman client for playing with Twitch chat; needs a separate backend; Godot 3, GPL-3.0 licensed. |
 
 ## Typing Games
 
@@ -37,6 +38,9 @@ Last reviewed: 2026-12-25.
 | [erik-lance/Simons-Day](https://github.com/erik-lance/Simons-Day) | Typing game about anxiety with opponents and a free-play mode, made for Honest Jam IV; Godot 3. |
 | [Jade-Origami/Slow-News-Day](https://github.com/Jade-Origami/Slow-News-Day) | Roguelike typing game in which you write newspaper headlines; Godot 4.7, MIT licensed. |
 | [rafameou/typer](https://codeberg.org/rafameou/typer) | Teaches typing with the correct fingers, made as a university project and playable in the browser; Godot 4.7, GPL-3.0. |
+| [XiaoGeNekidora/TypingCompetition2-Source](https://github.com/XiaoGeNekidora/TypingCompetition2-Source) | Source of Typing Competition 2; MIT code with separately licensed music; Godot 3. |
+| [mdoheny9/typing-game](https://github.com/mdoheny9/typing-game) | Defeat approaching enemies by typing the words shown below them; Godot 4.4 with C#. |
+| [airwindows/balls-up](https://github.com/airwindows/balls-up) | Mix of video game, typing tutor, and musical instrument by Airwindows; Godot 4.5, MIT licensed. |
 
 ## Flashcards and Knowledge Review
 

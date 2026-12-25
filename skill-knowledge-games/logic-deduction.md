@@ -19,6 +19,9 @@ Last reviewed: 2026-12-25.
 | [SleepingColossus/minesweeper](https://github.com/SleepingColossus/minesweeper) | Classic Minesweeper in C# for Godot 3.5, playable in the browser; archived, BSD-3-Clause. |
 | [Krixec/IED-FDroid](https://codeberg.org/Krixec/IED-FDroid) | "(I)mprovised (E)xplosive (D)evice", a 3D Minesweeper for Android on F-Droid; Godot 4.3, MIT licensed. |
 | [lafresita/voltorb-flip-godot](https://codeberg.org/lafresita/voltorb-flip-godot) | Small version of Voltorb Flip, the Minesweeper-like Pokémon minigame; Godot 4.2. |
+| [baiXfeng/godot-minesweeper](https://github.com/baiXfeng/godot-minesweeper) | Minesweeper clone; Godot 3, MIT licensed. |
+| [Pichi00/FixTheMinesweeper](https://github.com/Pichi00/FixTheMinesweeper) | Minesweeper twist made for Godot Wild Jam 31; Godot 3. |
+| [Blubtastic/godot_minesweeper](https://github.com/Blubtastic/godot_minesweeper) | Minesweeper made as an open learning project; Godot 4.3, MIT licensed. |
 
 ## Sudoku
 
@@ -46,6 +49,9 @@ Last reviewed: 2026-12-25.
 | [space-jellyfish/2048isyou](https://github.com/space-jellyfish/2048isyou) | 2048 / Baba Is You | Unfinished mix of 2048 with other puzzle games and pathfinding; Godot 4.4. |
 | [JonathanSchmalhofer/GodotClassic2048](https://github.com/JonathanSchmalhofer/GodotClassic2048) | 2048 | Classic version with swipe input; Godot 3. |
 | [VincentSchmid/2048_godot](https://github.com/VincentSchmid/2048_godot) | 2048 | Mobile version with unlimited undo; Godot 4.1. |
+| [C76GN/2048-all-in-one](https://github.com/C76GN/2048-all-in-one) | 2048 | Chinese-language collection of 2048 variants for Windows and the web; Godot 4.7. |
+| [msveshnikov/2048-galaxy](https://github.com/msveshnikov/2048-galaxy) | 2048 | 3D crystal version with six modes and a daily challenge; Godot 4.8. |
+| [MaxSomLi/2048](https://github.com/MaxSomLi/2048) | 2048 | Version controlled with a phone's accelerometer; Godot 4.3. |
 
 ## Nonograms and Picross
 

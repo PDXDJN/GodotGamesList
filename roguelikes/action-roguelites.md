@@ -44,6 +44,34 @@ Last reviewed: 2026-12-25.
 | [paperweights/abyss-gd](https://codeberg.org/paperweights/abyss-gd) | Top-down survivors roguelike with waves, buffs, and items; Godot 4.1. |
 | [paulojbleitao/dungeon-crawler](https://codeberg.org/paulojbleitao/dungeon-crawler) | Dungeon crawler with spell minigames, inspired by old computer RPGs and WarioWare; Godot 4.4. |
 | [B4rc1/spear-dungeon](https://codeberg.org/B4rc1/spear-dungeon) | Top-down combat project with a bow, spear, and sword against zombies; Godot 3. |
+| [PlayWithFurcifer/10LOCSurvivors](https://github.com/PlayWithFurcifer/10LOCSurvivors) | Vampire Survivors-like game written in ten lines of GDScript; Godot 3, MIT licensed. |
+| [Tohzt/Survivor.io-Clone](https://github.com/Tohzt/Survivor.io-Clone) | Small game inspired by the mobile title Survivor.io; Godot 3. |
+| [SarutobiSasuke8/BrotatoLike](https://github.com/SarutobiSasuke8/BrotatoLike) | Learning project modeled on Brotato; Godot 4.6, MIT licensed. |
+| [ivallesp/Godot2DSurvivorGame](https://github.com/ivallesp/Godot2DSurvivorGame) | Medieval survivors game based on Firebelley's course; Godot 4.1, Unlicense. |
+| [zhtsu/DemoSurvivors](https://github.com/zhtsu/DemoSurvivors) | Vampire Survivors-like game; Godot 4.0, MIT licensed. |
+| [murparreira/vampire-survivors-clone-godot-4](https://github.com/murparreira/vampire-survivors-clone-godot-4) | Simple Vampire Survivors-style game; Godot 4.2. |
+| [bektaskemal/pied-piper](https://github.com/bektaskemal/pied-piper) | Simple Vampire Survivors clone based on a survivors course; Godot 4.2, MIT licensed. |
+| [kendallroth/godot-pixel-survivor](https://github.com/kendallroth/godot-pixel-survivor) | Pixel-art survivors game that follows Firebelley's course; Godot 4.2. |
+| [AlwenDeMoonbira/TiptopSurvivors](https://github.com/AlwenDeMoonbira/TiptopSurvivors) | Survivors-like game that can be adapted for mobile; Godot 4.7. |
+| [geekazodium/project-skeleton](https://github.com/geekazodium/project-skeleton) | Vampire Survivors-style game in which summoned minions fight for you; Godot 4.3, Apache-2.0 licensed. |
+| [JeanShark-dev/godot-rock-survival](https://github.com/JeanShark-dev/godot-rock-survival) | Survivors roguelike inspired by Magic Survival, HoloCure, and Deep Rock Galactic; Godot 4.4. |
+| [1ai13/NinjaSurvivor](https://github.com/1ai13/NinjaSurvivor) | Top-down arena survival game with a final boss; Godot 4.3 with C#. |
+| [killer4nano/MegabonkMobile](https://github.com/killer4nano/MegabonkMobile) | Mobile extraction roguelite inspired by Megabonk and Vampire Survivors; Godot 4.5. |
+| [myr124/Roguelike](https://github.com/myr124/Roguelike) | Rogue Knight, a procedurally generated survivors-style roguelike from Knight Hacks 2023; Godot 4.1. |
+| [Litrudy/combine-dao](https://github.com/Litrudy/combine-dao) | Chinese-language roguelite about martial cultivation; Godot 4.6. |
+| [benc-uk/super-dungeon-delve](https://github.com/benc-uk/super-dungeon-delve) | Retro 2D dungeon crawl built as a learning project; Godot 3, MIT licensed. |
+| [CowThing/Dungeon-of-Cor](https://github.com/CowThing/Dungeon-of-Cor) | Clear procedural dungeon floors of monsters and go as deep as you can; Godot 2-era, MIT licensed. |
+| [turtlewit/VineCrawler](https://github.com/turtlewit/VineCrawler) | Simple first-person dungeon crawler; Godot 3, MIT licensed. |
+| [uheartbeast/3d-dungeon](https://github.com/uheartbeast/3d-dungeon) | HeartBeast's first-person 3D dungeon project; Godot 3, MIT licensed. |
+| [KoBeWi/Shingeki-no-Danjon](https://github.com/KoBeWi/Shingeki-no-Danjon) | 2D dungeon crawler; Godot 3. |
+| [uheartbeast/The-Golden-Egg](https://github.com/uheartbeast/The-Golden-Egg) | HeartBeast's six-day Godot Wild Jam game; Godot 3, MIT licensed. |
+| [Yatchanek/DungeonCrawler](https://github.com/Yatchanek/DungeonCrawler) | Room-based crawler with spear, spellcaster, and kamikaze enemies; Godot 4.2. |
+| [agroudiev/Project-Roguelike](https://github.com/agroudiev/Project-Roguelike) | Roguelike written over one summer, playable in a browser; Godot 3. |
+| [bucketfish/box-arena](https://github.com/bucketfish/box-arena) | Roguelike about whimsical items and cute monsters; Godot 3. |
+| [jan-domalaon/rogue-temple](https://github.com/jan-domalaon/rogue-temple) | 2D action RPG roguelike ported from Godot 2 to Godot 3; Godot 3. |
+| [gaboma19/dustership](https://github.com/gaboma19/dustership) | Space western about a bounty hunter; Godot 4.4. |
+| [chaosbodon/animal-rampage](https://github.com/chaosbodon/animal-rampage) | Storybook-style top-down action roguelite that runs in a browser; Godot 4.7. |
+| [cnxjtu-apricot/worldflip-rogue-adeventure](https://github.com/cnxjtu-apricot/worldflip-rogue-adeventure) | Unofficial World Flipper-inspired pinball roguelite in Chinese, with LAN co-op; Godot 4.6. |
 
 ## Deckbuilders and Card Roguelites
 
@@ -61,6 +89,16 @@ Last reviewed: 2026-12-25.
 | [yoruniubi/mo_yu_pai_xia](https://github.com/yoruniubi/mo_yu_pai_xia) | Office-themed card roguelike with emoji art; Godot 4.5, MIT licensed, README in Chinese. |
 | [Cirrus-Minor/Spellbound-Memory](https://github.com/Cirrus-Minor/Spellbound-Memory) | Mixes a memory game with Slay the Spire-style deckbuilding; Godot 4.2, MIT licensed. |
 | [Dayslune/SaltAndSteel](https://github.com/Dayslune/SaltAndSteel) | Anime-style tower defense with deckbuilding; Godot 4.5, MIT licensed. |
+| [open531/EESaga](https://github.com/open531/EESaga) | Chinese-language mix of card battles and grid tactics across a 101-floor tower; student competition winner; Godot 4.2 with C#, MIT licensed. |
+| [Maaack/Battle-Deck-Energy](https://github.com/Maaack/Battle-Deck-Energy) | Single-player deckbuilder about facing bullies and recovering self-confidence; Godot 4.6, MIT licensed. |
+| [LiGameAcademy/projectSX](https://github.com/LiGameAcademy/projectSX) | Chinese-language card roguelike with a data-driven ability system; Godot 4.4, GPL-3.0 licensed. |
+| [mowangblog/SpireShadow-Demo](https://github.com/mowangblog/SpireShadow-Demo) | Slay the Spire-style demo in Chinese with intents, relics, and bosses; Godot 4.6. |
+| [isaaccp/Stuffie](https://github.com/isaaccp/Stuffie) | 3D fantasy deckbuilding roguelite; Godot 4.6. |
+| [bro622/doupo-demo](https://github.com/bro622/doupo-demo) | Chinese-language card roguelike fangame of Battle Through the Heavens, with 174 cards and staged bosses; Godot 4.5. |
+| [qianhua76123-pixel/soul-ferry](https://github.com/qianhua76123-pixel/soul-ferry) | Chinese-language roguelite deckbuilder made by a solo developer with AI help; Godot 4.6. |
+| [horridparlor/hardest](https://github.com/horridparlor/hardest) | Rock-paper-scissors card roguelike; Godot 4.3. |
+| [JRHard771/CCGRL](https://github.com/JRHard771/CCGRL) | Computer card game roguelike; Godot 3. |
+| [feored/LD54](https://github.com/feored/LD54) | Neptune's Wake, a strategy deckbuilder about conquering sea territory, made for Ludum Dare 54; Godot 4.1. |
 
 ## Dungeon Generation References
 

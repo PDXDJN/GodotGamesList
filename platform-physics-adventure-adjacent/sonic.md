@@ -23,3 +23,4 @@ Last reviewed: 2026-12-25.
 | [Techokami/SonicWorldsNext](https://github.com/Techokami/SonicWorldsNext) | Sonic Worlds Delta | Framework and successor to Sonic Worlds Delta for making classic-style Sonic games; Godot 4.3, MIT licensed. |
 | [marmitoTH/GoSonic2D](https://github.com/marmitoTH/GoSonic2D) | Classic Sonic | Godot 3 project with Sonic physics, rings, shields, springs, and monitors. |
 | [Sslaxx/Sonic_Outbreak](https://github.com/Sslaxx/Sonic_Outbreak) | Sonic the Hedgehog | 2D fangame; Godot 3.0, archived. |
+| [NewDEV-github/Foxy-Adventure](https://github.com/NewDEV-github/Foxy-Adventure) | Sonic the Hedgehog | 2D platformer fangame starring Miles "Tails" Prower; Godot 3, MIT licensed. |

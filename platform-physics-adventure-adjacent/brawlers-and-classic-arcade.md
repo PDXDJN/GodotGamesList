@@ -38,3 +38,16 @@ Last reviewed: 2026-12-25.
 | [AshVXmc/ReonixeDungeons](https://github.com/AshVXmc/ReonixeDungeons) | Metroidvania | Pixel-art hack-and-slash platformer with RPG elements; Godot 3, MIT licensed. |
 | [abnermtj/Cheruton](https://github.com/abnermtj/Cheruton) | Action RPG platformer | University project with a hand-made pixel-art world; Godot 3.2, GPL-3.0. |
 | [Remruts/Paralunar_GameOff](https://github.com/Remruts/Paralunar_GameOff) | Action platformer | "Paralunar", a Moon-set sequel to Inkorporeal that placed second overall in GitHub Game Off 2020; Godot 3.2, non-commercial terms. |
+| [uheartbeast/metroidvania](https://github.com/uheartbeast/metroidvania) | Metroidvanias | Project files for HeartBeast's metroidvania; Godot 3, MIT licensed. |
+| [uheartbeast/metroidvania-godot-4](https://github.com/uheartbeast/metroidvania-godot-4) | Metroidvanias | Godot 4 version of HeartBeast's metroidvania project; Godot 4.0, MIT licensed. |
+| [a-fun-gi/contrast](https://github.com/a-fun-gi/contrast) | Metroidvanias | Monochrome metroidvania about light, shadow, and getting lost in the dark; Godot 4.7, MIT licensed. |
+| [IsjaslawEisenstadt/PerlaKnight](https://github.com/IsjaslawEisenstadt/PerlaKnight) | Metroidvanias | Pixel-art fantasy metroidvania; Godot 3, MIT licensed. |
+| [KittenHero/Pillars-of-Nesium](https://github.com/KittenHero/Pillars-of-Nesium) | Metroidvanias | Metroidvania-style 2D platformer; Godot 3. |
+| [SSC-STUDIO/Rustgrave](https://github.com/SSC-STUDIO/Rustgrave) | Metroidvanias | Painterly 2D metroidvania; Godot 4.7. |
+| [ShaleGame/ShaleGame](https://github.com/ShaleGame/ShaleGame) | Metroidvanias | 2D search-action platformer about a girl with cloning powers; Godot 4.5 with C#. |
+| [DOGamedev5/Recompose_World-of-Art](https://github.com/DOGamedev5/Recompose_World-of-Art) | Pizza Tower and Hollow Knight | Frenetic metroidvania about art; Godot 3, MIT licensed. |
+| [ThreadboundDev/threadbound](https://github.com/ThreadboundDev/threadbound) | Metroidvanias | 2D action metroidvania about momentum, fate, and choice; Godot 4.7. |
+| [ftuyama/arcania](https://github.com/ftuyama/arcania) | Metroidvanias | Dark fantasy metroidvania in which spells serve both combat and exploration; Godot 4.7. |
+| [RechieKho/ascend](https://github.com/RechieKho/ascend) | Metroidvanias | Maze-generating metroidvania; archived and abandoned by its author; Godot 3, GPL-3.0 licensed. |
+| [G3X-UNESP/ToD-Tower_of_Death](https://github.com/G3X-UNESP/ToD-Tower_of_Death) | Metroidvanias | Portuguese-language action-adventure with metroidvania and roguelite elements; Godot 4.6. |
+| [janMoros/TamedSouls](https://github.com/janMoros/TamedSouls) | Action platformers | Action platformer made for a bachelor's thesis; Godot 3. |

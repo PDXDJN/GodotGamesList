@@ -19,3 +19,5 @@ Last reviewed: 2026-12-25.
 | [KapFlagon/Memory-Fun](https://github.com/KapFlagon/Memory-Fun) | Card matching | Basic tile-flipping browser game; Godot 3, GPL-3.0. |
 | [Tommislav/simonSaysGodot](https://github.com/Tommislav/simonSaysGodot) | Simon | Ad-free mobile version made for the author's children; Godot 3 C#. |
 | [crisbotta/godot_memory_game](https://codeberg.org/crisbotta/godot_memory_game) | Card matching | Made for a SESC Vila Mariana exhibition, showing Mola embroidery by Guna artists; Godot 3.4, GPL-3.0. |
+| [BlankManifold/OneTwo](https://github.com/BlankManifold/OneTwo) | Color memory games | Minimal puzzle that combines color matching and memory; Godot 3 with C#, MIT licensed. |
+| [deengames/eman-quest](https://github.com/deengames/eman-quest) | Memory-based RPGs | Procedurally generated RPG with battles based on memory; Godot 3. |

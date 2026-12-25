@@ -29,6 +29,8 @@ These are the closest public Godot matches found for the original top-down Grand
 | [openfw-game/defy](https://github.com/openfw-game/defy) | GTA series | Open-world game focused on customization and modding; Godot 4.3, MIT licensed. |
 | [webgl-games/opencity](https://github.com/webgl-games/opencity) | Open-world driving | Prototype with walking, cars, a truck, a helicopter, and stunt ramps; Godot 4.7, MIT licensed. |
 | [GarvGoyal0083/Wanted-City-Game](https://github.com/GarvGoyal0083/Wanted-City-Game) | GTA series | "Wanted City", with stolen cars, jobs, police chases, and flying around a coastal city; Godot 4.7. |
+| [openfw-game/crawling-agony](https://github.com/openfw-game/crawling-agony) | Project Zomboid | Open-world survival game meant as an open alternative; Godot 4.3, MIT licensed. |
+| [MxAshUp/spamboy-godot](https://github.com/MxAshUp/spamboy-godot) | Paperboy | Work as a junk mail carrier who stuffs flyers into mailboxes; Godot 3, MIT licensed. |
 
 ## GTA1 Reference Implementations (Non-Godot)
 

@@ -14,3 +14,5 @@ Last reviewed: 2026-12-25.
 | [jfrader/coffee-touring](https://github.com/jfrader/coffee-touring) | Micro Machines-style | "Pocket Circuit", with tiny vehicles racing across kitchens and workshops; Godot 4.7, MIT licensed. |
 | [apsgrid/APS-Racer](https://github.com/apsgrid/APS-Racer) | Top-down racing | Prototype with a custom four-wheel vehicle simulation and three courses; Godot 4.7. |
 | [JerryMalmstrom/no-bullshit-drifting](https://github.com/JerryMalmstrom/no-bullshit-drifting) | Drifting | Small browser game that uses Kenney assets; Godot 3. |
+| [Pro1d/ScreechyRally](https://github.com/Pro1d/ScreechyRally) | Rally racing games | 2D racer built around controlled skids, with medals to unlock; Godot 3, MIT licensed. |
+| [Lerimama/G-Racer](https://github.com/Lerimama/G-Racer) | Gravity Force and Nitro | Local multiplayer racing and combat game; Godot 3. |

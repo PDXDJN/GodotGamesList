@@ -23,3 +23,10 @@ Last reviewed: 2026-12-25.
 | [djglxxii/LastHorizon](https://github.com/djglxxii/LastHorizon) | Roguelite shmup | Defend a planet through faction-themed stages with bosses; Godot 4.6. |
 | [fpaivabr/RiverRaidRemake](https://github.com/fpaivabr/RiverRaidRemake) | River Raid | Remake of the Atari 2600 game; Godot 4.3, README in Portuguese. |
 | [KyzonP/into-the-abyss](https://github.com/KyzonP/into-the-abyss) | River Raid | 20 Games Challenge remake playable on itch.io; Godot 4.5, MIT licensed. |
+| [uheartbeast/space-shooter](https://github.com/uheartbeast/space-shooter) | Classic shmups | Project files for HeartBeast's Godot 3 space shooter; Godot 3, MIT licensed. |
+| [uheartbeast/Space-Shooter-Godot-4](https://github.com/uheartbeast/Space-Shooter-Godot-4) | Classic shmups | Godot 4 version of HeartBeast's space shooter; Godot 4.0, MIT licensed. |
+| [GmbTheGreat/GoDot-2D-Space-Shooter](https://github.com/GmbTheGreat/GoDot-2D-Space-Shooter) | Classic shmups | Beginner-friendly pixel-art shooter made to show how the genre works; Godot 4.4. |
+| [sarooptech/PlaneShooter](https://github.com/sarooptech/PlaneShooter) | Classic shmups | 2D shooter based on tutorials by Sunny GameDev; Godot 4.3, MIT licensed. |
+| [quentin-moquay/space-rangers](https://github.com/quentin-moquay/space-rangers) | Dodge-style shmups | Dodge enemies that descend from the top of the screen for as long as possible; Godot 3. |
+| [Fives56/Space-Shooter-2d](https://github.com/Fives56/Space-Shooter-2d) | Classic shmups | 2D spaceship shooter about dodging and destroying enemies; Godot 4.3, MIT licensed. |
+| [Juawo/space-shooter](https://github.com/Juawo/space-shooter) | Mobile shmups | Mobile space shooter with progression and competitive ranking; Godot 4.7. |

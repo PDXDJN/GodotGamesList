@@ -32,6 +32,14 @@ Last reviewed: 2026-12-25.
 | [ja-brouil/Zelda_Godot](https://github.com/ja-brouil/Zelda_Godot) | Link's Awakening | Remake project for Godot 3. |
 | [AnotherGuy7/Colony](https://github.com/AnotherGuy7/Colony) | Zelda-like | Top-down C# game for Godot 3. |
 | [romhenri/cordel-adventures](https://github.com/romhenri/cordel-adventures) | Top-down adventure | Exploration game inspired by the culture of Northeast Brazil; Godot 4.3, README in Portuguese. |
+| [NavaneetKRV2004/zelda-like-Game](https://github.com/NavaneetKRV2004/zelda-like-Game) | The Legend of Zelda | Zelda-inspired game with multiplayer; Godot 4.0. |
+| [tunamayo04/TheLegendOfGodot](https://github.com/tunamayo04/TheLegendOfGodot) | The Legend of Zelda | Small-scale clone of the original game; Godot 4.5. |
+| [cfdj/SpaceDungeon](https://github.com/cfdj/SpaceDungeon) | The Legend of Zelda | 2D Zelda-like in space; Godot 4.2. |
+| [Linkioli/steamborne](https://github.com/Linkioli/steamborne) | The Legend of Zelda | Steampunk Zelda-like; Godot 4.3. |
+| [l1vingthedream/super_adventure](https://github.com/l1vingthedream/super_adventure) | The Legend of Zelda | Zelda-style overworld game; Godot 4.5. |
+| [uheartbeast/youtube-action-rpg](https://github.com/uheartbeast/youtube-action-rpg) | The Legend of Zelda | Project files for HeartBeast's action RPG series; MIT code with CC BY-NC-SA 4.0 sprites; Godot 4.4. |
+| [uheartbeast/retro-action-rpg](https://github.com/uheartbeast/retro-action-rpg) | The Legend of Zelda | Project files for HeartBeast's retro action RPG; MIT code with separately licensed art and audio; Godot 4.3. |
+| [Harry2166/BOTW-in-Godot-and-more](https://github.com/Harry2166/BOTW-in-Godot-and-more) | Breath of the Wild | Recreation of several Breath of the Wild mechanics; Godot 4.2. |
 
 Practical pairing: use Segmentation Fault as the structural/gameplay foundation, then study or borrow from Abandoned Spaceship Godot Demo for lighting, materials, and environmental presentation when building an abandoned-space-station starter framework.
 

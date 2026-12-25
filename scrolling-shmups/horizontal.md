@@ -25,3 +25,5 @@ Last reviewed: 2026-12-25.
 | [scottpetrovic/godot-choplifter-clone](https://github.com/scottpetrovic/godot-choplifter-clone) | Choplifter | "Hostage Rescue", a three-level clone made to learn game structure; Godot 4.4, MIT licensed. |
 | [mikerodd/legolifter](https://github.com/mikerodd/legolifter) | Choplifter | Take on Choplifter built from toy bricks; Godot 4.4, GPL-3.0. |
 | [AkaiTobira/MoonPatrol-Remake](https://github.com/AkaiTobira/MoonPatrol-Remake) | Moon Patrol | Remake of Irem's arcade game; Godot 3. |
+| [exts/godotsharp-shooter](https://github.com/exts/godotsharp-shooter) | Side-scrolling shmups | Side-scrolling space shooter; Godot 3 with C#. |
+| [BenCraft-IO/galaxy-striker](https://github.com/BenCraft-IO/galaxy-striker) | Neon shmups | Neon landscape space shooter for Android that works offline; Godot 4.3. |

@@ -2,7 +2,7 @@
 
 Godot repositories for Pong clones and paddle-vs-paddle arcade variants.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -21,3 +21,10 @@ Last reviewed: 2026-12-24.
 | [kimimaru/GodotPong](https://codeberg.org/kimimaru/GodotPong) | Pong | Small Godot practice project hosted on Codeberg; AGPL-3.0. |
 | [smlxdesign/pong](https://codeberg.org/smlxdesign/pong) | Pong | Simple clone with difficulty selection and settings; Godot 4.6, hosted on Codeberg, GPL-3.0. |
 | [one-winged-craft/spin-spong](https://codeberg.org/one-winged-craft/spin-spong) | Pong | Variant with spinning paddles; Godot 3, hosted on Codeberg. |
+| [Tornadowarnung/Pong](https://github.com/Tornadowarnung/Pong) | Pong | Pong with network play; Godot 3. |
+| [Maytastico/trash-pong](https://github.com/Maytastico/trash-pong) | Pong | German-language reinterpretation with a client-server design; Godot 4.2, MIT licensed. |
+| [skarjalainen/godot-pong3d](https://github.com/skarjalainen/godot-pong3d) | Pong | Simple two-player 3D Pong; Godot 3, MIT licensed. |
+| [neoRandom/godot-ping-pong](https://github.com/neoRandom/godot-ping-pong) | Pong | Ping-pong game; Godot 4.2, MIT licensed. |
+| [soykhaler/2PlayersPong](https://github.com/soykhaler/2PlayersPong) | Pong | Local two-player Pong; Godot 3. |
+| [100-Devs-1-Game/OmniPong](https://github.com/100-Devs-1-Game/OmniPong) | Pong | Pong project by the 100 Devs - 1 Game community; archived; Godot 4.4, MIT licensed. |
+| [100-Devs-1-Game/Pong-Test-Run](https://github.com/100-Devs-1-Game/Pong-Test-Run) | Pong | Trial project of the 100 Devs - 1 Game community; archived; Godot 4.4, MIT licensed. |

@@ -35,6 +35,10 @@ Last reviewed: 2026-12-25.
 | [Firet/3d-racing-game](https://github.com/Firet/3d-racing-game) | 3D racing | Racing game with its own Blender models; Godot 3.5, GPL-3.0. |
 | [mujtaba-io/race-game](https://github.com/mujtaba-io/race-game) | 3D racing | Unfinished racing game; Godot 4.2, CC0-1.0 code with separately licensed assets. |
 | [Juankz/the-last-one-wins-game](https://codeberg.org/Juankz/the-last-one-wins-game) | Reverse racing | The last racer to finish wins; Linux Game Jam 2023 entry, Godot 3.5, MPL-2.0 code. |
+| [YannBurrett/Canopy_Cars](https://github.com/YannBurrett/Canopy_Cars) | Mario Kart | Local multiplayer kart racing game; Godot 3, MIT licensed. |
+| [water7oo/Godot-Kart-Game](https://github.com/water7oo/Godot-Kart-Game) | Mario Kart DS | Small kart game with boosts; Godot 4.2. |
+| [roge-rm/SnapRacers](https://github.com/roge-rm/SnapRacers) | Brick-built kart games | Android racer in which karts are built from blocks that change weight, drag, and power; Godot 4.7, GPL-3.0 licensed. |
+| [JorisAR/GDWaterKart](https://github.com/JorisAR/GDWaterKart) | Mario Kart World | Arcade kart demo with compute-based interactive water; Godot 4.4, MIT licensed. |
 
 ## Tutorial Articles
 

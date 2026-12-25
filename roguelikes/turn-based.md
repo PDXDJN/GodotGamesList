@@ -22,6 +22,25 @@ Last reviewed: 2026-12-25.
 | [lewiji/SatiRogue](https://github.com/lewiji/SatiRogue) | Turn-based dungeon-crawler RPG in C# with an entity-component system; Godot 3, MIT licensed. |
 | [Bozar/GhostInTheSwamp](https://github.com/Bozar/GhostInTheSwamp) | Coffee-break roguelike with rounds of 5 to 10 minutes; Godot 3, MIT licensed. |
 | [LibreTen/roguelike](https://codeberg.org/LibreTen/roguelike) | Small roguelike with items, status effects, stairs, and a wait command; Godot 3. |
+| [Ombarus/SolarRogue](https://github.com/Ombarus/SolarRogue) | Space-opera roguelike with a NetHack feel; Godot 3. |
+| [Zireael07/Veins-of-the-Earth-Godot](https://github.com/Zireael07/Veins-of-the-Earth-Godot) | Shelved incarnation of the Veins of the Earth roguelike; Godot 3. |
+| [john0shaw/rogue-like-playground](https://github.com/john0shaw/rogue-like-playground) | Basic procedural roguelike made while learning Godot; Godot 4.1 with C#, MIT licensed. |
+| [YeOldeDM/realms-of-todog](https://github.com/YeOldeDM/realms-of-todog) | Dungeon-crawl roguelike; Godot 3, MIT licensed. |
+| [Space-Paca/alchemy-game](https://github.com/Space-Paca/alchemy-game) | Alchemia: Creatio Ex Nihilo, a turn-based roguelike about combining reagents into recipes; Godot 3, GPL-3.0 licensed. |
+| [JaryJay/chess-roguelike](https://github.com/JaryJay/chess-roguelike) | Chess-inspired roguelike with army rewards; Godot 4.8. |
+| [cnnranderson/godot-pixel-dungeon](https://github.com/cnnranderson/godot-pixel-dungeon) | Unfinished remake of the mobile roguelike Pixel Dungeon; Godot 4.2. |
+| [Skaruts/Godot-Basic-Roguelike](https://github.com/Skaruts/Godot-Basic-Roguelike) | Very basic learning project; Godot 2-era. |
+| [Skaruts/Godot-Stealth-Roguelike](https://github.com/Skaruts/Godot-Stealth-Roguelike) | Unfinished stealth roguelike; Godot 3. |
+| [cty41/wooftactics](https://github.com/cty41/wooftactics) | Tactical roguelike prototype with a three-character party and seven-floor runs; Godot 4.7 with C#, Apache-2.0 licensed. |
+| [aebrer/deep-yellow](https://github.com/aebrer/deep-yellow) | First-person, turn-based roguelike set in the endless Backrooms; Godot 4.6. |
+| [maqqr/7drl2026](https://github.com/maqqr/7drl2026) | Parallel Timelines, a time-travel roguelike made for the 7DRL Challenge 2026; Godot 4.6, MIT licensed. |
+| [nuzcraft/mini_haquelike](https://github.com/nuzcraft/mini_haquelike) | Small roguelike with design ideas from Haque; Godot 3, MIT licensed. |
+| [BluntBSE/subrogue-1](https://github.com/BluntBSE/subrogue-1) | Submarine roguelike; Godot 4.4, MIT licensed. |
+| [dyerw/ad-infernum](https://github.com/dyerw/ad-infernum) | Squad-based roguelike with crusaders, priests, and fog of war; Godot 3. |
+| [NitroxNova/IDKLOL](https://github.com/NitroxNova/IDKLOL) | Roguelike based on the Rust Roguelike Tutorial, with text-to-speech support; Godot 4.1, Unlicense. |
+| [PKTidus/volcanic-bird-rpg](https://github.com/PKTidus/volcanic-bird-rpg) | Turn-based RPG roguelike with creature collecting and text-adventure structure; Godot 4.1. |
+| [ChrisTitusTech/dungeon-crawler](https://github.com/ChrisTitusTech/dungeon-crawler) | Party RPG with an 18-floor dungeon run; Godot 4.7. |
+| [thelordofscrubs/gdscriptDungeonCrawler](https://github.com/thelordofscrubs/gdscriptDungeonCrawler) | Roguelike dungeon crawler; Godot 3. |
 
 ## Tutorials and Learning References
 

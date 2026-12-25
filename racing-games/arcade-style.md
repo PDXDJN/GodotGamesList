@@ -25,3 +25,22 @@ Last reviewed: 2026-12-25.
 | [WheelOfPython/Hill_Climb_in_Godot](https://github.com/WheelOfPython/Hill_Climb_in_Godot) | Hill Climb Racing | Small Godot 3.1 study of the game's 2D physics; MIT licensed. |
 | [IcterusGames/HillRacing43](https://github.com/IcterusGames/HillRacing43) | Hill Climb Racing | Demo of Godot 4.3's Parallax2D; MIT licensed. |
 | [alvariusgames/bearcycle](https://github.com/alvariusgames/bearcycle) | Motorcycle platformer | Basic motorbike physics from a racing platformer released on Steam, not the full game; Godot 3 C#, MIT licensed. |
+| [Seerban/godot-vehicle](https://github.com/Seerban/godot-vehicle) | Arcade racing games | Work-in-progress racer with a custom raycast vehicle and ghost replays; Godot 4.6, MIT licensed. |
+| [had2020/Transformative-Velocity](https://github.com/had2020/Transformative-Velocity) | Arcade racing games | Physics-based racing game designed for web export; Redot 4.5, MIT licensed. |
+| [leems-dreems/car-driver](https://github.com/leems-dreems/car-driver) | City driving games | Cross a chaotic city to reach a new job every day; Godot 4.7. |
+| [lumenwrites/godot-racing-3D](https://github.com/lumenwrites/godot-racing-3D) | Arcade racing games | Simple 3D racing game; Godot 3. |
+| [Deekey1/ASTER-Motorsport](https://github.com/Deekey1/ASTER-Motorsport) | Circuit racing games | Experimental single-player racer with rain, night races, and replays; made with AI assistance; Godot 4.7, MIT licensed. |
+| [jedbrnth-eng/sendit](https://github.com/jedbrnth-eng/sendit) | Highway traffic racers | Weave through night traffic and bank combos; five modes and 28 cars; Godot 4.7, GPL-3.0 licensed. |
+| [cyteon/racing-game](https://github.com/cyteon/racing-game) | Arcade racing games | Racing game with keyboard and controller support; Godot 4.3, GPL-3.0 licensed. |
+| [ClarkThyLord/Race-War](https://github.com/ClarkThyLord/Race-War) | Arcade racing games | Racing game made in 24 hours; archived; Godot 3, MIT licensed. |
+| [StreetRod3/StreetRod3](https://github.com/StreetRod3/StreetRod3) | Street Rod | Garage and street racing game built as a fan-made third entry in the DOS series; Godot 4.6. |
+| [dozer8383/galactic-grand-prix](https://github.com/dozer8383/galactic-grand-prix) | F-Zero | Very fast futuristic racing game; Godot 4.6, MIT licensed. |
+| [RichoM/LowPolyRacing](https://github.com/RichoM/LowPolyRacing) | Arcade racing games | Simple low-poly racing game; Godot 3. |
+| [Nartynka/3D-racing](https://github.com/Nartynka/3D-racing) | Arcade racing games | Small 3D racing game; Godot 3. |
+| [Fuczek/godotcargame](https://github.com/Fuczek/godotcargame) | Arcade racing games | Racing project that plans varied tracks, enemies, and modifiers; Godot 4.0. |
+| [kifhan/godot-car-game](https://github.com/kifhan/godot-car-game) | Arcade racing games | 3D car game from the Godot 2 days; Godot 2-era. |
+| [maxrchung/ride_in_the_rain](https://github.com/maxrchung/ride_in_the_rain) | Online racing games | Networked 3D racer steered with a scroll wheel, made in a three-day jam; Godot 4.2, MIT licensed. |
+| [SnoozeTime/MoonDrive_GodotWildJam48](https://github.com/SnoozeTime/MoonDrive_GodotWildJam48) | OutRun | Checkpoint driving against the clock, made for Godot Wild Jam 48; Godot 3. |
+| [SteveSmith16384/DeathchaseVR](https://github.com/SteveSmith16384/DeathchaseVR) | 3D Deathchase | WebXR recreation of the ZX Spectrum game; Godot 3, MIT licensed. |
+| [Faymoon/Bike-Game](https://github.com/Faymoon/Bike-Game) | VR cycling games | Small VR bike game for cardboard-style headsets; Godot 3 with C#, Unlicense. |
+| [nothke/yugodot](https://github.com/nothke/yugodot) | Arcade driving games | Jam car game updated to Godot 4, with the original Godot 3 version kept in a branch; Godot 4.3, GPL-3.0 licensed. |

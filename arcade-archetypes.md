@@ -75,6 +75,12 @@ Subtypes: horizontal shooter, vertical shooter, bullet hell.
 | [Rocknight-Studios/FreyjaTheWildCats](https://github.com/Rocknight-Studios/FreyjaTheWildCats) | Norse shoot-'em-up | Freyja's cat-drawn chariot against giants and spirits; Godot 3.0, MIT licensed. |
 | [aznoqmous/fish-storm](https://github.com/aznoqmous/fish-storm) | Fish shooter | GitHub Game Off 2025 entry ranked first for graphics and gameplay; Godot 4.5. |
 | [TamerSoup625/just-shapes-or-beats](https://github.com/TamerSoup625/just-shapes-or-beats) | Just Shapes & Beats | Open-source take on the music-driven dodging game; Godot 3, MIT licensed. |
+| [cobolfoo/godot3-spacegame](https://github.com/cobolfoo/godot3-spacegame) | Classic spaceship shooters | Working multiplayer space game that accompanies a tutorial; Godot 3, MIT licensed. |
+| [foosel/pew-pew-pew-danger-zone](https://github.com/foosel/pew-pew-pew-danger-zone) | Score-attack shmups | Health doubles as firepower: losing health earns bullets; Go Godot Jam 4 entry; Godot 4.0, MIT licensed. |
+| [Paraldos/ColonyDefender](https://github.com/Paraldos/ColonyDefender) | Atari 2600 shooters | Simple arcade shooter in the style of old Atari 2600 games; Godot 3. |
+| [V-ktor/hull-breach](https://github.com/V-ktor/hull-breach) | Underwater shooters | 2D arcade shooter set underwater; Godot 3, MIT licensed. |
+| [Beelzenef/StarMadness](https://github.com/Beelzenef/StarMadness) | Classic shmups | Small space shoot 'em up that also suits mobile; Godot 3. |
+| [danodin69/LocusBlaster](https://github.com/danodin69/LocusBlaster) | 3D space shooters | Arcade 3D space shooter with simple controls; Godot 3. |
 
 ## 3. Maze Chase Games
 
@@ -99,6 +105,11 @@ Design DNA: enemy AI personalities, route optimization, risk/reward pickups.
 | [rpanda0421/godot-pacman-demo](https://github.com/rpanda0421/godot-pacman-demo) | Pac-Man | Godot Pac-Man recreation with actor, ghost, map, game, and asset folders. |
 | [Oscar_Andres/pacman-godot](https://gitlab.com/Oscar_Andres/pacman-godot) | Pac-Man | GitLab-hosted Pac-Man team project; Godot source lives under the `pac-yours` folder. |
 | [iwoithe/Escape](https://codeberg.org/iwoithe/Escape) | Ghost maze | Find keys and the exit in a dungeon full of ghosts; seven levels made for Godot Wild Jam 52, hosted on Codeberg, MIT licensed. |
+| [arran-nz/RapidRescue](https://github.com/arran-nz/RapidRescue) | Labyrinth | Reinvention of the maze-shifting board game; Godot 3, GPL-3.0 licensed. |
+| [Yatchanek/3D-Maze](https://github.com/Yatchanek/3D-Maze) | 3D maze games | 3D maze project; Godot 4.4, MIT licensed. |
+| [tautminas/sphere-in-a-maze](https://github.com/tautminas/sphere-in-a-maze) | Marble mazes | Guide a sphere through mazes with varied challenges; Godot 4.2. |
+| [jlcarr/IsoMAZEtric](https://github.com/jlcarr/IsoMAZEtric) | Isometric mazes | 1-bit maze puzzles about reading isometric projections; Godot 3. |
+| [pinky39/catmaze](https://github.com/pinky39/catmaze) | Maze puzzles | Lure a cat through mazes with toys or food; Godot 3, GPL-3.0 licensed. |
 
 ## 4. Platformers
 
@@ -163,6 +174,70 @@ Subtypes: single-screen platformer, scrolling platformer, action platformer.
 | [LibreTen/BlobAndFriends](https://codeberg.org/LibreTen/BlobAndFriends) | Puzzle platformer | Platformer with throwing, pressure plates, and caged eggs; Godot 3, GPL-3.0. |
 | [tomkoid/platformer](https://codeberg.org/tomkoid/platformer) | 2D platformer | Simple platformer project; Godot 4.1, MIT licensed. |
 | [tomkoid/brackeys_game_jam_202502](https://codeberg.org/tomkoid/brackeys_game_jam_202502) | Gambling platformer | Brackeys Game Jam project with coins, slot machines, and timed effects; Godot 4.4. |
+| [HarmonyHoney/tiny_crate](https://github.com/HarmonyHoney/tiny_crate) | Puzzle platformers | Precision puzzle platformer about picking up and throwing crates; Godot 3, Unlicense. |
+| [securas/Daemon-vs-Demon](https://github.com/securas/Daemon-vs-Demon) | Action platformers | GitHub Game Off 2017 demo in which a fallen hero slays rogue demons to stay among the living; Godot 2-era, MIT licensed. |
+| [geegaz/A-Key-s-Path](https://github.com/geegaz/A-Key-s-Path) | Puzzle platformers | Short puzzle platformer with both jam and post-jam releases; Godot 3, GPL-3.0 licensed. |
+| [KOBUGE-Games/minilens](https://github.com/KOBUGE-Games/minilens) | Puzzle platformers | A cleaning robot that cannot jump clears radioactive barrels and rescues plants on a ruined Earth; Godot 2-era, GPL-3.0 licensed. |
+| [Ark2000/world_of_alpheratz](https://github.com/Ark2000/world_of_alpheratz) | Retro platformers | Single-level retro platformer demo; Godot 4.0 with C#, MIT licensed. |
+| [aydenspringer/Everplast](https://github.com/aydenspringer/Everplast) | Fast platformers | Full 2D platformer with weapons, collectible items, and player progression; Godot 3. |
+| [endlessm/moddable-platformer](https://github.com/endlessm/moddable-platformer) | Classic 2D platformers | Small platformer from Endless Access designed to be modified by people learning Godot; Godot 4.7, MIT licensed. |
+| [Janders1800/3D-Platformer](https://github.com/Janders1800/3D-Platformer) | 3D platformers | Basic 3D platformer with mouse or gamepad camera control; Godot 3, MIT licensed. |
+| [Pawlogates/Exponaut](https://github.com/Pawlogates/Exponaut) | Score-attack platformers | Competitive scoring platformer with a collectible combo system, online leaderboard, and replays; Godot 4.4, MIT licensed. |
+| [GameabillityOnYt/obbying-revival-project](https://github.com/GameabillityOnYt/obbying-revival-project) | Roblox obbies | Obstacle-course game that brings Roblox-style obbies and user-made levels to Godot; Godot 4.6. |
+| [SlayHorizon/godot-2d-platformer-demo](https://github.com/SlayHorizon/godot-2d-platformer-demo) | Classic 2D platformers | Educational 2D platformer demo documented in English and French; Godot 4.4, MIT licensed. |
+| [KOBUGE-Games/Herbi](https://github.com/KOBUGE-Games/Herbi) | Retro platformers | Retro platformer about collecting every diamond; Godot 2-era, MIT licensed. |
+| [Lucass97/SamuraiGame](https://github.com/Lucass97/SamuraiGame) | Mobile platformers | Samurai-themed platformer for mobile and desktop; Godot 3, GPL-3.0 licensed. |
+| [skaarj1989/PixelAdventure](https://github.com/skaarj1989/PixelAdventure) | Classic 2D platformers | Pixel-art 2D platformer; Godot 3, CC0. |
+| [hyhy111/2dplatformer](https://github.com/hyhy111/2dplatformer) | Classic 2D platformers | 2D platformer demo built around a robust character controller; Godot 4.4. |
+| [Escada-Games/starcatcher-jam](https://github.com/Escada-Games/starcatcher-jam) | One-button platformers | One-button space platformer about collecting stars, made for the One Button Jam 2022; Godot 3, GPL-2.0 licensed. |
+| [Yatchanek/Platformer](https://github.com/Yatchanek/Platformer) | Classic 2D platformers | 2D platformer opened up by its author for others to study and extend; Godot 4.1, MIT licensed. |
+| [gamedev-juli/all-movement-mechanics](https://github.com/gamedev-juli/all-movement-mechanics) | First-person platformers | First-person 3D platformer that aims to implement as many movement mechanics as possible; Godot 4.4. |
+| [FireEntity1/n-u-l-l](https://github.com/FireEntity1/n-u-l-l) | Story platformers | Story platformer that lasts about five to ten minutes; Godot 4.3, MIT licensed. |
+| [NewDEV-github/pixel-zone-master](https://github.com/NewDEV-github/pixel-zone-master) | Classic 2D platformers | Simple 2D platformer; Godot 3. |
+| [AatishAsh/project-Hues-n-Dash](https://github.com/AatishAsh/project-Hues-n-Dash) | Color puzzle platformers | Retro-style puzzle platformer built around color, made as an academic project; Godot 4.6, GPL-2.0 licensed. |
+| [SnoringCatGames/meteor_power](https://github.com/SnoringCatGames/meteor_power) | Platformer and RTS hybrids | Point-and-click platformer in which robots build solar stations and dodge meteors; Godot 3, MIT licensed. |
+| [Nademtis/Where-The-Water-Flows](https://github.com/Nademtis/Where-The-Water-Flows) | Isometric puzzle platformers | Isometric puzzle platformer made for Game Off 2025; Godot 4.5. |
+| [GDQuest/godot-2d-action-platformer](https://github.com/GDQuest/godot-2d-action-platformer) | Action platformers | Archived GDQuest action platformer with dashes, grenades, and several guns; Godot 3. |
+| [CharlExMachina/Hoppy-Woods](https://github.com/CharlExMachina/Hoppy-Woods) | Action platformers | Small 2D action platformer; Godot 3. |
+| [Miziziziz/TwitchChatPlatformer](https://github.com/Miziziziz/TwitchChatPlatformer) | Chat-controlled games | Platformer that connects to a Twitch channel's chat; Godot 3. |
+| [Miziziziz/horrorkenneyplatformer](https://github.com/Miziziziz/horrorkenneyplatformer) | Horror platformers | Short horror platformer made with Kenney art, with levers, crates, and lights; Godot 3. |
+| [rafa-fiedo/Hammer-King](https://github.com/rafa-fiedo/Hammer-King) | Classic 2D platformers | Simple 2D platformer by a developer who documents the work in video logs; Godot 3. |
+| [Orama-Interactive/Re-Pairing...](https://github.com/Orama-Interactive/Re-Pairing...) | Jam platformers | 2D platformer made for Global Game Jam 2020; Godot 3. |
+| [Escada-Games/diver_down](https://github.com/Escada-Games/diver_down) | Stealth platformers | Stealth platformer that won Godot Wild Jam 2; Godot 3, GPL-2.0 licensed. |
+| [HarishTCZ/PicoParkClone](https://github.com/HarishTCZ/PicoParkClone) | Pico Park | 2D puzzle platformer about reaching a key past obstacles; Godot 4.2. |
+| [HarmonyHoney/wrap_it_up](https://github.com/HarmonyHoney/wrap_it_up) | Screen-wrapping platformers | Arcade platformer in which the level loops around the screen edges; Godot 3, MIT licensed. |
+| [JeffSabol/Paper-Dog](https://github.com/JeffSabol/Paper-Dog) | Hop-and-bop platformers | A newspaper delivery dog hops through levels to finish the paper route; Godot 4.4. |
+| [CosmiCZephyR/CyberChip](https://github.com/CosmiCZephyR/CyberChip) | Classic 2D platformers | A small robot wanders across circuit boards; Godot 4.2, MIT licensed. |
+| [voithos/tale-of-two-sides](https://github.com/voithos/tale-of-two-sides) | Jam platformers | Global Game Jam 2022 game about restoring shattered isles, made by four people in 48 hours; Godot 3. |
+| [AlexRamosBrazil/sharknight](https://github.com/AlexRamosBrazil/sharknight) | Action platformers | A shark knight fights with a fishbone sword in an underwater medieval world; Godot 4.6, MIT licensed. |
+| [AlekseySilver/SpaceAkroSport](https://github.com/AlekseySilver/SpaceAkroSport) | Ragdoll platformers | Ragdoll physics platformer; Godot 4.3, MIT licensed. |
+| [Orama-Interactive/Bubble-Wizard](https://github.com/Orama-Interactive/Bubble-Wizard) | Classic 2D platformers | A wizard uses a bubble spell to get across levels; Godot 4.5. |
+| [Sparrowworks/Platformer](https://github.com/Sparrowworks/Platformer) | Speedrun platformers | Short platformer remade with cleaner code and a speedrunning focus; Godot 4.4, MIT licensed. |
+| [deltea/power-cut](https://github.com/deltea/power-cut) | Puzzle platformers | Small puzzle platformer made for the Gamedev.js Jam 2024; Godot 4.2. |
+| [jv-vogler/Treasure-Hunters](https://github.com/jv-vogler/Treasure-Hunters) | Pirate platformers | Portuguese-language 2D platformer about a captain retaking a stolen ship; Godot 4.5, CC0. |
+| [Alkhemrt/Cursed-To-Jump](https://github.com/Alkhemrt/Cursed-To-Jump) | One-button platformers | The character never stops moving and jumping is the only control; Godot 4.4, MIT licensed. |
+| [HARDYSLICE/Forest-Chaos](https://github.com/HARDYSLICE/Forest-Chaos) | Classic 2D platformers | Simple 2D platformer that can be played online; Godot 3. |
+| [pxlgamedev/Punk-Robot](https://github.com/pxlgamedev/Punk-Robot) | Jazz Jackrabbit 2 | Robot action platformer with comic-book visuals; Godot 3. |
+| [data-overflow/notebook-game](https://github.com/data-overflow/notebook-game) | Doodle platformers | Platformer set inside a notebook full of hazards and puzzles; Godot 3. |
+| [bucketfish/christmas-lights](https://github.com/bucketfish/christmas-lights) | Story platformers | Quick platformer with a short, cute story; Godot 3. |
+| [icarito/Odisea](https://github.com/icarito/Odisea) | 3D platformers | Spanish-language low-poly 3D platformer aboard a colony ship bound for Titan; Godot 3. |
+| [orivio/super_orbital](https://github.com/orivio/super_orbital) | Precision platformers | Precision platformer with mid-air gravity switching and a throwable wrench; Godot 4.7, MIT licensed. |
+| [Sukarth/The-Custodian](https://github.com/Sukarth/The-Custodian) | Puzzle platformers | Pixel-art puzzle platformer made in 48 hours at Hack Club Daydream Helsinki; Godot 4.5. |
+| [mlange-42/Graviton](https://github.com/mlange-42/Graviton) | Gravity platformers | Puzzle platformer about walking on walls and ceilings; Godot 3, GPL-3.0 licensed. |
+| [laplante-sean/torn](https://github.com/laplante-sean/torn) | Time-loop platformers | Proof-of-concept puzzle platformer with time-travel loops; Godot 3, GPL-3.0 licensed. |
+| [connervieira/Bloom](https://github.com/connervieira/Bloom) | Classic 2D platformers | Platformer starring a robot named Oliver; Godot 3, GPL-3.0 licensed. |
+| [DiscoveringGodot/3_Hoppy_Days](https://github.com/DiscoveringGodot/3_Hoppy_Days) | Classic 2D platformers | Rabbit platformer from a GameDev.tv Godot course; Godot 3. |
+| [OsakiTsukiko/magmaboy-and-icegirl](https://github.com/OsakiTsukiko/magmaboy-and-icegirl) | Fireboy and Watergirl | Two-player multiplayer platformer made as a final-year school project; Godot 3, MIT licensed. |
+| [nndda/Timekeeper](https://github.com/nndda/Timekeeper) | Jam platformers | Web platformer about a giant clock, made for the Gamedev.js Jam 2023; Godot 4.0, MIT licensed. |
+| [embdevv/FishOutofWater](https://github.com/embdevv/FishOutofWater) | 2.5D platformers | A fish with legs escapes from an aquarium; Godot 4.3. |
+| [AD-Archer/shoomhopper](https://github.com/AD-Archer/shoomhopper) | Doodle Jump | Vertical platformer about a mushroom that climbs past obstacles; Godot 4.3. |
+| [YAL-Godot/GodotPortals](https://github.com/YAL-Godot/GodotPortals) | Portal | Platformer about portals and non-Euclidean spaces, made for the Stop Waiting For Godot jam; Godot 3. |
+| [samuelbigos/tether_well](https://github.com/samuelbigos/tether_well) | Rope-swinging platformers | Tether-based platformer made for Brackeys Game Jam 2020.2; Godot 3, MIT licensed. |
+| [JulianaGaibler/portal2d](https://github.com/JulianaGaibler/portal2d) | Portal | 2D remake of the Portal puzzle games; Godot 3, GPL-3.0 licensed. |
+| [nonunknown/crash-bandicoot-godot](https://github.com/nonunknown/crash-bandicoot-godot) | Crash Bandicoot | Fangame that recreates Crash Bandicoot's movement and mechanics; Godot 3, MIT licensed. |
+| [Wafflenaut-Games/Evaw_Demo](https://github.com/Wafflenaut-Games/Evaw_Demo) | Puzzle platformers | Ten-level platformer demo with a world map, made for a jam themed around waves; Godot 4.7. |
+| [nicolasbize/Scalazard](https://github.com/nicolasbize/Scalazard) | Action platformers | Fantasy action game with resizable boxes, spells, and monster bosses; Godot 4.1. |
+| [GameEndeavor/Bunny-Whallop](https://github.com/GameEndeavor/Bunny-Whallop) | Trap platformers | Ludum Dare 43 platformer with sawblades and shifting platforms; Godot 3. |
 
 ## 5. Beat 'Em Ups / Brawlers
 
@@ -268,6 +343,18 @@ Design DNA: checkpoints, time extensions, drifting, cabinet controls.
 | [team-godog/NGJ2023_Godog](https://github.com/team-godog/NGJ2023_Godog) | Sled-dog racing | Sámi-inspired sled-dog adventure from Nordic Game Jam 2023; Godot 4.0, MIT licensed. |
 | [maksu/Moped-Turn-Malfunction](https://codeberg.org/maksu/Moped-Turn-Malfunction) | Hover-moped driving | Keep a faulty flying moped charged by passing through rings; Godot Wild Jam 60 entry, Godot 4.1, MIT licensed. |
 | [AdrianneJupi/InconvenientConveyance](https://codeberg.org/AdrianneJupi/InconvenientConveyance) | Truck delivery | Ludum Dare game about hauling up to three trailers to houses against a timer; Godot 3. |
+| [Cykyrios/GodotDrone](https://github.com/Cykyrios/GodotDrone) | FPV drone racing | Quadcopter simulator with recreated MultiGP tracks and adjustable drones; Godot 3, GPL-3.0 licensed. |
+| [toger5/Go.Race](https://github.com/toger5/Go.Race) | FPV drone racing | Racing-drone FPV simulator; Godot 3. |
+| [wmww/DroneRace](https://github.com/wmww/DroneRace) | FPV drone racing | Drone racing game; Godot 2-era. |
+| [bultodepapas/OpenRCsimulator](https://github.com/bultodepapas/OpenRCsimulator) | RC flight simulators | RC airplane simulator that also includes an FPV racing quad; Godot 4.8, MIT licensed. |
+| [stavguo/procedural-city-truck-sim](https://github.com/stavguo/procedural-city-truck-sim) | Truck driving games | Drive a truck through a procedurally generated city; Godot 4.1, MIT licensed. |
+| [darkyboys/Drunk-Driving-Simulator](https://github.com/darkyboys/Drunk-Driving-Simulator) | Driving simulators | Comedy driving game; Godot 4.5, MIT licensed. |
+| [mdjunayet10/Hill-Rider](https://github.com/mdjunayet10/Hill-Rider) | Off-road driving games | 3D off-road driving game for web and Android; Godot 4.6. |
+| [FEDE0D/Planet-Rider](https://github.com/FEDE0D/Planet-Rider) | Hover-bike racing | Collect fuel across randomly generated levels on an alien planet; Godot 2-era, GPL-3.0 licensed. |
+| [Pro1d/Reckless-Wings](https://github.com/Pro1d/Reckless-Wings) | Air racing games | Light-aircraft racing game; Godot 3, MIT licensed. |
+| [jonri/StuntPlaygroundGodot](https://github.com/jonri/StuntPlaygroundGodot) | Stunt Playground | Remake of Walaber's stunt-building game; Godot 3. |
+| [rikedyp/RikedyRacer](https://github.com/rikedyp/RikedyRacer) | Racing and tower-defense hybrids | Multiplayer mashup of racing and tower defense; Godot 3. |
+| [super-repair-bros/super-repair-bros](https://github.com/super-repair-bros/super-repair-bros) | Vehicle party games | Drive around repairing broken cars; Global Game Jam 2020 entry under CC BY-NC-SA 4.0; Godot 3. |
 
 ## 9. Sports Arcade Games
 
@@ -341,6 +428,55 @@ Design DNA: combos, chains, garbage blocks, escalating tempo.
 | [DanielKilgallon/Tanks-N-Switches](https://github.com/DanielKilgallon/Tanks-N-Switches) | Tank puzzle | Find four switches in every level; Godot 3, playable in the browser. |
 | [rikled/couch-and-cookies](https://codeberg.org/rikled/couch-and-cookies) | Line-drawing physics puzzle | Draw strokes that guide Floppy to the cookies and the couch across 100 levels; Godot 3, AGPL-3.0 code, also on F-Droid. |
 | [Zargio/Meme-reaction](https://codeberg.org/Zargio/Meme-reaction) | Chain Reaction | Small open-source take on the mobile game about exploding molecules; Godot 4.6, AGPL-3.0. |
+| [ray-pH/quantumQ](https://github.com/ray-pH/quantumQ) | Logic-gate puzzles | Puzzles about quantum circuits and logic gates for Android, Windows, and Linux; Godot 3, GPL-3.0 licensed. |
+| [StampedeStudios/sum-zero](https://github.com/StampedeStudios/sum-zero) | Math puzzles | Use number sliders to bring every tile on a grid down to zero; Godot 4.6, GPL-3.0 licensed. |
+| [alex-karev/PixelOrb](https://github.com/alex-karev/PixelOrb) | Mobile puzzles | Free cross-platform puzzle game; Godot 3, MIT licensed. |
+| [koopmyers/Boba-Fusion](https://github.com/koopmyers/Boba-Fusion) | Suika Game | Watermelon-merge mobile game with a bubble-tea theme; Godot 4.4. |
+| [koopmyers/watermelon-fusion](https://github.com/koopmyers/watermelon-fusion) | Suika Game | Watermelon-merge mobile game that preceded Boba Fusion; Godot 3. |
+| [Lisapple/noon](https://github.com/Lisapple/noon) | 3D puzzle games | Official source of the 3D puzzle game noon; Godot 3. |
+| [andrew-wilkes/cubic](https://github.com/andrew-wilkes/cubic) | Rubik's Cube | Rubik's Cube simulator; Godot 4.2, MIT licensed. |
+| [Alith-Game-Studio/WhatTheWitness](https://github.com/Alith-Game-Studio/WhatTheWitness) | The Witness | Fan-made line-drawing puzzle game; Godot 3, GPL-3.0 licensed. |
+| [lennart-finke/hackenbush](https://github.com/lennart-finke/hackenbush) | Hackenbush | Red-Blue Hackenbush, John Conway's mathematical game, for mobile devices; Godot 3 with C#, GPL-2.0 licensed. |
+| [DevMubarak1/Circuit-Weaver](https://github.com/DevMubarak1/Circuit-Weaver) | Logic-gate puzzles | Complete circuit boards while learning how computers work; Godot 4.5, MIT licensed. |
+| [django-s/Portal](https://github.com/django-s/Portal) | Portal | First-person Portal remake with working portals and maps loaded from Blender; Godot 4.0 with C#, MIT licensed. |
+| [1shevelov/test-tubes](https://github.com/1shevelov/test-tubes) | Water-sort puzzles | Water-sort prototype with new rules and imported levels; Godot 3, MIT licensed. |
+| [Lilith-In-Starlight/xau](https://github.com/Lilith-In-Starlight/xau) | The Witness and Yume Nikki | Puzzle game about connecting nodes in a graph; Godot 4.7, MIT licensed. |
+| [exts/godotsharp-shortserve](https://github.com/exts/godotsharp-shortserve) | Jam puzzles | Puzzle game made for Ludum Dare 42; Godot 3 with C#, Unlicense. |
+| [exts/godot-godeweled](https://github.com/exts/godot-godeweled) | Bejeweled | Bejeweled clone; Godot 3 with C#. |
+| [saicom/JigsawPuzzle](https://github.com/saicom/JigsawPuzzle) | Jigsaw puzzles | Jigsaw puzzle game; Godot 4.2. |
+| [Red-Teapot/LostSignal](https://github.com/Red-Teapot/LostSignal) | Robot programming puzzles | Control a robot whose pressed keys stay active; unfinished; Godot 3, MIT licensed. |
+| [YouAreUto/YouAreUto](https://github.com/YouAreUto/YouAreUto) | Lateral-thinking puzzles | Ad-free mobile puzzle game that rewards thinking outside the box; Godot 3, GPL-3.0 licensed. |
+| [Patashu/Entwined-Time](https://github.com/Patashu/Entwined-Time) | Time-manipulation puzzles | Puzzle game about manipulating time, playable on itch.io; Godot 3, MIT licensed. |
+| [blinry/wurst-day-ever](https://github.com/blinry/wurst-day-ever) | Jam puzzles | Sausage-repair puzzles with simple rules, made for Global Game Jam 2020; Godot 3. |
+| [Gustaviusss/monochrome](https://github.com/Gustaviusss/monochrome) | Minimalist puzzles | Portuguese-language monochrome puzzle game; Godot 3. |
+| [msnsk/Match3](https://github.com/msnsk/Match3) | Bejeweled | Project files for a match-three tutorial; Godot 3. |
+| [Acvarium/GoParking](https://github.com/Acvarium/GoParking) | Rush Hour | 3D parking puzzle game; Godot 3, MIT licensed. |
+| [Acvarium/BabylonTower2](https://github.com/Acvarium/BabylonTower2) | Babylon Tower | Sort colored balls into vertical order; Godot 2-era, MIT licensed. |
+| [thamara/colorall](https://github.com/thamara/colorall) | Flood-It | Grow a blob by matching the colors of neighboring tiles; Godot 3. |
+| [SteveSmith16384/TinyTrainsToy](https://github.com/SteveSmith16384/TinyTrainsToy) | Mini Metro | Build tracks and trains to connect stations; Godot 3, MIT licensed. |
+| [mbrlabs/nebula-m09](https://github.com/mbrlabs/nebula-m09) | Symmetry puzzles | Nine cosmic levels about mirrored symmetry, made for Godot Wild Jam 47; Godot 3, MIT licensed. |
+| [Cthulhu2/match3](https://github.com/Cthulhu2/match3) | Bejeweled | Match-three game with bomb and line pieces; Godot 4.2 with C#, MIT licensed. |
+| [MechanicalFlower/HazyRoad](https://github.com/MechanicalFlower/HazyRoad) | Atmospheric puzzles | Short, dark puzzle game set in a hazy forest; Godot 4.2, MIT licensed. |
+| [Phyll1s0/echo](https://github.com/Phyll1s0/echo) | Turn-based puzzles | Each step also moves your past selves; playable in a browser; Godot 4.6. |
+| [pxlinspace/gmtk-2026](https://github.com/pxlinspace/gmtk-2026) | Tile-memory puzzles | Fast puzzle game with tiles that vanish after you step on them, made for GMTK Jam 2026; Godot 4.7. |
+| [HassanHeydariNasab/k2](https://github.com/HassanHeydariNasab/k2) | Physics puzzles | Collect stars and finally catch the moon; Godot 2-era. |
+| [bw-yuhogg/what-the-hex](https://github.com/bw-yuhogg/what-the-hex) | Hexagon puzzles | Geometric puzzle game on a hexagonal board; Godot 3 with C#, Apache-2.0 licensed. |
+| [SaraFreitas-dev/Sabotage-Express](https://github.com/SaraFreitas-dev/Sabotage-Express) | Pipe-connecting puzzles | Route cables to the dynamite before the train arrives; made for the 42 Game Jam 2026; Godot 4.7. |
+| [sundowns/shafted](https://github.com/sundowns/shafted) | First-person puzzles | Short first-person puzzle game about being stuck in a loop, made for Ludum Dare 47; Godot 3. |
+| [Mirror83/match-3](https://github.com/Mirror83/match-3) | Bejeweled | Match-three exercise from Harvard's CS50 game course; archived; Godot 4.4. |
+| [kirbycope/candy-match](https://github.com/kirbycope/candy-match) | Candy Crush Saga | Candy-themed match-three game; Godot 4.2, MIT licensed. |
+| [MateuSai/Matchland](https://github.com/MateuSai/Matchland) | Candy Crush Saga | Match-three game with levels and a treasure to find; Godot 3, MIT licensed. |
+| [The-Four-Lords/CongressCrush](https://github.com/The-Four-Lords/CongressCrush) | Candy Crush Saga | Spanish-language match-three game about winning 350 seats in 99 seconds; Godot 3. |
+| [dionsradio/macth3_demo](https://github.com/dionsradio/macth3_demo) | Candy Crush Saga | Match-three demo built from Mister Taft Creates tutorials; Godot 4.2. |
+| [kidshideaway/IceHockeyConnect3](https://github.com/kidshideaway/IceHockeyConnect3) | Match-three games | Ice hockey-themed connect-three game; Godot 4.3. |
+| [KentBrought/mole-maker](https://github.com/KentBrought/mole-maker) | Educational puzzles | Build atoms and molecules; made for an MIT class on learning games; Godot 4.4. |
+| [mango-gremlin/arch-enemies](https://github.com/mango-gremlin/arch-enemies) | Bridge-building puzzles | A fox recruits animals to form bridges across a flooded forest; student jam project; Godot 4.2, MIT licensed. |
+| [Chainsawkitten/Placement](https://github.com/Chainsawkitten/Placement) | Chess puzzles | Minimalist logic puzzle game based on chess pieces; Godot 2-era, MIT licensed. |
+| [henriquelalves/Ambrigram](https://github.com/henriquelalves/Ambrigram) | Word and symbol puzzles | Puzzle game made during a 2015 university jam; Godot 2-era, MIT licensed. |
+| [NimbleBeasts/GodotWildJam17](https://github.com/NimbleBeasts/GodotWildJam17) | Roll-and-write board games | Rail&Write, a railway-building puzzle game that connects cities and factories; Godot 3, MIT licensed. |
+| [ukr8b3g-cmyk/tsuminamako-android-APK](https://github.com/ukr8b3g-cmyk/tsuminamako-android-APK) | Stacking puzzles | Stack colorful sea cucumbers to fill a tank, on Android or the web; Godot 4.7. |
+| [milanvarady/Bouncy-Deer](https://github.com/milanvarady/Bouncy-Deer) | Physics puzzles | Launch a deer to the goal with trampolines and cannons; Godot 3, GPL-3.0 licensed. |
+| [puppetmaster-/2_or_3](https://github.com/puppetmaster-/2_or_3) | Math puzzles | Arithmetic game for children about turning one number into another; archived; Godot 2-era, MIT licensed. |
 
 ## 11. Light-Gun Shooters
 
@@ -366,6 +502,7 @@ The public Godot repo pool for literal light-gun arcade clones is thin, so Duck 
 | [sundowns/primary-connection](https://github.com/sundowns/primary-connection) | Color-matching gallery | Destroy waves of targets with the matching color; Kenney Jam 2024 entry, Godot 4.2. |
 | [TNT-A/Orphbone](https://github.com/TNT-A/Orphbone) | Shooting gallery | Shoot treats at Hack Club's mascot; example project for Godot 4.4. |
 | [RuanSR/poc-duck-hunt](https://github.com/RuanSR/poc-duck-hunt) | Duck Hunt | Proof of concept played with a mouse or a phone over WebSocket; README in Portuguese. |
+| [groud/DuckHunt](https://github.com/groud/DuckHunt) | Duck Hunt | Basic shooting-gallery game with Kenney art; Godot 3. |
 
 ## 12. Rail Shooters
 
@@ -438,6 +575,23 @@ Direct Battlezone/After Burner-style Godot repos are uncommon. Battle City/tank 
 | [alhasan-ramadan/starfighter-alliance](https://github.com/alhasan-ramadan/starfighter-alliance) | Endless flight | Single-player space flight game made as a university project; Apache-2.0. |
 | [TitanNano/SimChopper](https://github.com/TitanNano/SimChopper) | Helicopter missions | Mission-driven helicopter sandbox; Godot 4.6, MPL-2.0. |
 | [smil-is-vibe-coding/Unfocus](https://github.com/smil-is-vibe-coding/Unfocus) | Wipeout-style combat racing | Neon anti-gravity racer with combat abilities; Godot 4.7. |
+| [jaxarthur/PlaneGame](https://github.com/jaxarthur/PlaneGame) | Dogfighting games | LAN multiplayer airplane dogfighting game; Godot 3. |
+| [kidscancode/Godot3_tanks](https://github.com/kidscancode/Godot3_tanks) | Tank battles | 2D tank battle game that accompanies KidsCanCode lessons; Godot 3, MIT licensed. |
+| [Arc676/Tanks-Godot](https://github.com/Arc676/Tanks-Godot) | Tanks | Rewrite of an online Flash tank game; Godot 3, GPL-3.0 licensed. |
+| [jpcerrone/TanksGodot](https://github.com/jpcerrone/TanksGodot) | Wii Play: Tanks | Bouncing bullets, mines, destructible tiles, and all nine enemy types; Godot 3. |
+| [YSleepy/TankBattle](https://github.com/YSleepy/TankBattle) | Battle City | Recreation of a childhood tank battle game; Godot 4.1. |
+| [FannyDevz/tank-tankan-game](https://github.com/FannyDevz/tank-tankan-game) | Battle City | Indonesian-language tank battle project with development notes; Godot 4.3. |
+| [fqdeng/tank-war-world](https://github.com/fqdeng/tank-war-world) | Online tank shooters | Multiplayer tank shooter with an authoritative server and native or web clients; Godot 4.6. |
+| [NagyDoesStuff/open-bt](https://github.com/NagyDoesStuff/open-bt) | Bubble Tanks 3 | Recreation and extension of the discontinued Flash game; Godot 4.7. |
+| [tryfinsigabrt/Artillery-Rampage](https://github.com/tryfinsigabrt/Artillery-Rampage) | Tank Wars | Turn-based artillery game modeled on the DOS classic; Godot 4.5, MIT licensed. |
+| [remtaine/Bombs-Equal-Magic](https://github.com/remtaine/Bombs-Equal-Magic) | Worms | Worms-style game with mages; Godot 3, MIT licensed. |
+| [Loethor/Alpacos](https://github.com/Loethor/Alpacos) | Worms | Worms-style game with alpacas; Godot 4.0, MIT licensed. |
+| [awaescher/MedievalMadness](https://github.com/awaescher/MedievalMadness) | Artillery games | Turn-based 3D artillery for two to eight players or bots, locally or online; Godot 4.4, MIT licensed. |
+| [ivanskodje-godotengine/2d-Top-Down-Vehicle-Shooter](https://github.com/ivanskodje-godotengine/2d-Top-Down-Vehicle-Shooter) | Car combat | Top-down vehicle shooter that is still in development; Godot 2-era, GPL-3.0 licensed. |
+| [andyp123/godot_MagnetMechs](https://github.com/andyp123/godot_MagnetMechs) | Mech games | Mech game made for Mech Jam 2; Godot 3. |
+| [averyhiebert/LD49](https://github.com/averyhiebert/LD49) | Helicopter games | Unstable-helicopter game made in 48 hours for Ludum Dare 49; Godot 3. |
+| [roalyr/GDTLancer-legacy](https://github.com/roalyr/GDTLancer-legacy) | Freelancer and EVE Online | Performance-friendly 3D space game for desktop and mobile; legacy version; Godot 3, GPL-3.0 licensed. |
+| [directive0/Close-Quarters-Battle](https://github.com/directive0/Close-Quarters-Battle) | Turn-based ship combat | Top-down, turn-based spaceship combat with a two-player mode; Godot 3. |
 
 ## 14. Rhythm and Music Games
 
@@ -464,6 +618,23 @@ Design DNA: custom controllers, score ranking, performance mastery.
 | [v-pukman-gd/beat-shooter-godot](https://github.com/v-pukman-gd/beat-shooter-godot) | Rhythm shooter | Godot rhythm-based shooter inspired by mobile beat-shooter games. |
 | [najmam/game-disco-seducium](https://gitlab.com/najmam/game-disco-seducium) | Rhythm minigames | GitLab-hosted Ludum Dare rhythm game; Godot source lives under the `godot` folder. |
 | [HaMM4R/RhythmTrainGodot](https://gitlab.com/HaMM4R/RhythmTrainGodot) | Rhythm game | GitLab-hosted Rhythm Train project with addons, assets, scenes, Android files, and project source. |
+| [mgschwan/VRWorkout](https://github.com/mgschwan/VRWorkout) | Beat Saber | VR music workout for Quest headsets that works more muscle groups than other rhythm games; Godot 3. |
+| [EIRTeam/Project-Heartbeat](https://github.com/EIRTeam/Project-Heartbeat) | Clone Hero and Project DIVA | Community-driven rhythm game with music from Eurobeat artists; Godot 4.7. |
+| [LeProfesseurStagiaire/crypt-of-the-Godot-Dancer](https://github.com/LeProfesseurStagiaire/crypt-of-the-Godot-Dancer) | Crypt of the NecroDancer | Reproduction of NecroDancer's rhythm-dungeon mechanics; Godot 3, MIT licensed. |
+| [AhPlace2/RhythiaPlus](https://github.com/AhPlace2/RhythiaPlus) | Rhythia | Community fork that adds replay analysis, map editing, and new modifiers; Godot 4.7 with C#, AGPL-3.0 licensed. |
+| [coppolaemilio/groove-cut](https://github.com/coppolaemilio/groove-cut) | Beat Saber | Open-source VR rhythm game; Godot 3. |
+| [Peatral/Music-World](https://github.com/Peatral/Music-World) | LG phone rhythm game | Proof of concept that covers the start of the first level; Godot 4.1. |
+| [catsonr/rhythm-game](https://github.com/catsonr/rhythm-game) | Lane-based rhythm games | BEATBOXX, a rhythm game written in C++ with godot-cpp; Godot 4.6. |
+| [tomatosoupcan/soupTrainer](https://github.com/tomatosoupcan/soupTrainer) | Fighting-game combo training | Rhythm-based trainer for fighting-game combos; Godot 3, MIT licensed. |
+| [KareelHicks/HarmonicDriveSteam](https://github.com/KareelHicks/HarmonicDriveSteam) | Arcade rhythm games | Arcade rhythm game with custom charts and reactive visuals; Godot 4.6, Apache-2.0 licensed. |
+| [taylorbrook/polyrhythmia](https://github.com/taylorbrook/polyrhythmia) | Polyrhythms | Rhythm game about playing polyrhythms; Godot 4.8, MIT licensed. |
+| [FireEntity1/rythm-2d-platformer](https://github.com/FireEntity1/rythm-2d-platformer) | Just Shapes & Beats | Beat Jumper, a 2D game about dodging lasers fired to the beat; Godot 4.2. |
+| [solizardly/RhythmNet](https://github.com/solizardly/RhythmNet) | Rhythm Heaven | Rhythm Heaven fangame; Godot 3. |
+| [orakless/PikuPiku](https://github.com/orakless/PikuPiku) | Theatrhythm Final Bar Line | Student rhythm game; archived; Godot 4.4. |
+| [Flanxhv/DynamiCore](https://github.com/Flanxhv/DynamiCore) | Dynamix | Chinese-language fan-made player that imports song packages; Godot 4.6. |
+| [joeljanzen/Bitstreamer](https://github.com/joeljanzen/Bitstreamer) | Lane-based rhythm games | Receive streams of bits as a processor and avoid crashing the program; Godot 4.6. |
+| [rainefall/autorhythm](https://github.com/rainefall/autorhythm) | Audiosurf | Procedural rhythm game generated from music; Godot 3, GPL-3.0 licensed. |
+| [NoodleSushi/Kaiketsu-Zorori-Manzai-Theater](https://github.com/NoodleSushi/Kaiketsu-Zorori-Manzai-Theater) | Rhythm Heaven | Fan-made comedy rhythm game based on Kaiketsu Zorori; Godot 3 with C#. |
 
 ## 15. Action Puzzle / Single-Screen Action
 
@@ -507,6 +678,10 @@ Design DNA: simple rules that create deep tactical pressure.
 | [ogilliland/overcooked-warehouse-game](https://github.com/ogilliland/overcooked-warehouse-game) | Overcooked-style | "Undercooked", a multiplayer party game built in a day; Godot 3. |
 | [MinotaursAtWork/Chainrenders-Game](https://codeberg.org/MinotaursAtWork/Chainrenders-Game) | Turn-based puzzle | Switch between characters and use pressure plates and items, with support for custom levels; Godot Wild Jam 91 origin, Godot 4.6, AGPL-3.0. |
 | [lucien-rowan/Bomb-Quest](https://codeberg.org/lucien-rowan/Bomb-Quest) | Bomb disposal | Defuse bombs over several short levels; Godot 3, GPL-3.0. |
+| [vlad94568/LoadMaze](https://github.com/vlad94568/LoadMaze) | Lode Runner | Remake of the 1986 Soviet game LAND, itself a Lode Runner clone; Godot 3, MIT licensed. |
+| [electric-jammers/Wire](https://github.com/electric-jammers/Wire) | Switchboard operator games | Connect calls as a mid-century telephone operator; Global Game Jam 2020 entry; Godot 3. |
+| [Miziziziz/LD50](https://github.com/Miziziziz/LD50) | Balancing games | Balance the Stick, a Ludum Dare 50 game with wind and thrown rocks; Godot 4.7. |
+| [teeeece/godot_3_hacking_mini_games](https://github.com/teeeece/godot_3_hacking_mini_games) | Hacking minigames | Growing collection of small hacking puzzles, including lock picking; Godot 3 with C#, MIT licensed. |
 
 Related archetypes: [Tile-Transform / Avoidance](#27-tile-transform--avoidance), [Qix-Style Area Claim](#29-qix-style-area-claim), [Whac-a-Mole / Reflex-Tap](#30-whac-a-mole--reflex-tap)
 
@@ -552,6 +727,44 @@ Design DNA: high-score chasing, enemy swarms, tight controls.
 | [vlbeaudoin/egg-td](https://codeberg.org/vlbeaudoin/egg-td) | Tower defense | Godot Wild Jam 28 entry; Godot 3, MIT-licensed code. |
 | [AdrianneJupi/GogodotJam2](https://codeberg.org/AdrianneJupi/GogodotJam2) | Tower defense | "EnergySource", with turrets placed around a river to stop waves of slimes; Godot 3. |
 | [AdrianneJupi/1BitJam](https://codeberg.org/AdrianneJupi/1BitJam) | Lantern shooter | "LightDrought", a jam game about fighting monsters with a gun and a lantern; Godot 3. |
+| [Praytic/youtd2](https://github.com/Praytic/youtd2) | Warcraft III tower defense | Remake of the YouTD mod with RPG elements and multiplayer; Godot 4.3, MIT licensed. |
+| [crystal-bit/defending-todot](https://github.com/crystal-bit/defending-todot) | Kingdom Rush | Open-source 2D tower defense game; Godot 3, GPL-3.0 licensed. |
+| [KOBUGE-Games/project-kumquat](https://github.com/KOBUGE-Games/project-kumquat) | Tower defense | Work-in-progress tower defense game from KOBUGE's first hackathon; Godot 2-era, GPL-3.0 licensed. |
+| [samOtero/PTD_Game_Godot](https://github.com/samOtero/PTD_Game_Godot) | Pokemon Tower Defense | Reimagining of the Flash fangame; Godot 3. |
+| [LiGameAcademy/GodotTowerDefense](https://github.com/LiGameAcademy/GodotTowerDefense) | Tower defense | Tower defense demo with four tower and five enemy types; Godot 4.2, LGPL-3.0 licensed. |
+| [MiniDigger/ProjectTD-Godot](https://github.com/MiniDigger/ProjectTD-Godot) | Tower defense | Tower defense game; Godot 3 with C#, MIT licensed. |
+| [gingerageous/Isometric-Tower-Defense-3.2](https://github.com/gingerageous/Isometric-Tower-Defense-3.2) | Tower defense | Isometric tower defense with artillery, laser, and lightning tests; Godot 3. |
+| [oxben/TowerDefense](https://github.com/oxben/TowerDefense) | Tower defense | Simple tower defense game; Godot 4.6. |
+| [gdquest-demos/godot-2d-tower-defense](https://github.com/gdquest-demos/godot-2d-tower-defense) | Tower defense | GDQuest's 2D tower defense demo; Godot 3, MIT licensed. |
+| [uspgamedev/path-of-the-wicked](https://github.com/uspgamedev/path-of-the-wicked) | Tower defense | Procedural tower defense with AI; Godot 3, GPL-3.0 licensed. |
+| [clbagrat/AmmoTD](https://github.com/clbagrat/AmmoTD) | Tower defense | Tower defense in which you also supply the ammunition; Godot 4.0. |
+| [anonomity/3D-Tower-Defence-Godot](https://github.com/anonomity/3D-Tower-Defence-Godot) | Tower defense | 3D tower defense game made in under two hours; Godot 4.2. |
+| [0xPD33/Infiltration-TD](https://github.com/0xPD33/Infiltration-TD) | Tower defense | Tower defense game with Kenney art; Godot 3, MIT licensed. |
+| [TimoMika/Godot_towerDefence](https://github.com/TimoMika/Godot_towerDefence) | Tower defense | Early Godot tower defense game; Godot 2-era, GPL-3.0 licensed. |
+| [alorthius/Kavoons](https://github.com/alorthius/Kavoons) | Bloons Tower Defense | 2D tower defense game with a design document; Godot 3. |
+| [duel-defense/duel-defense](https://github.com/duel-defense/duel-defense) | Tower defense | Tower defense game for Linux and Windows; archived; Godot 4.5, MIT licensed. |
+| [quantum-defence/quantum-defence](https://github.com/quantum-defence/quantum-defence) | Tower defense | Tower defense with a quantum computing twist; Godot 3, MIT licensed. |
+| [Lila-Kuhlt/That-time-I-got-reincarnated-as-a-barn](https://github.com/Lila-Kuhlt/That-time-I-got-reincarnated-as-a-barn) | Tower defense | Farm-themed tower defense made for Ludum Dare 52; Godot 3. |
+| [DagobertDev/dungeon-defender](https://github.com/DagobertDev/dungeon-defender) | Tower defense | 2D tower defense game; Godot 4.2 with C#, GPL-3.0 licensed. |
+| [HidekiAI/sidescroll-towerdefense](https://github.com/HidekiAI/sidescroll-towerdefense) | Side-scrolling tower defense | Hybrid of base management and side-scrolling tactical combat; Godot 4.7, MIT licensed. |
+| [BenjaminThio/dafans](https://github.com/BenjaminThio/dafans) | Tower defense | Tower defense game with a downloadable build; Godot 4.2. |
+| [Woynert/toytower](https://github.com/Woynert/toytower) | First-person tower defense | Small tower defense game played in first person; Godot 4.0. |
+| [SanjayBoricha/out-of-color](https://github.com/SanjayBoricha/out-of-color) | Tower defense | Place turrets against increasingly difficult waves; Godot 4.5. |
+| [Cat-aclsym/Cat-aclsym_Claw_of_the_dead](https://github.com/Cat-aclsym/Cat-aclsym_Claw_of_the_dead) | Tower defense | Cats defend themselves in a zombie apocalypse; alpha version; Godot 4.3, GPL-3.0 licensed. |
+| [Befrimon/Chess-vs-Elves](https://github.com/Befrimon/Chess-vs-Elves) | Plants vs. Zombies | Parody with chess pieces and elves; Godot 4.2, Apache-2.0 licensed. |
+| [felipesousafs/plants_vs_deforesters](https://github.com/felipesousafs/plants_vs_deforesters) | Plants vs. Zombies | Portuguese-language course project about protecting trees; Godot 3. |
+| [saebyn/zom-nom-defense](https://github.com/saebyn/zom-nom-defense) | Tower defense | Lighthearted zombie tower defense in which clicks also attack; Godot 4.7, AGPL-3.0 licensed. |
+| [somebody1212/meson-studios-tower-defence](https://github.com/somebody1212/meson-studios-tower-defence) | Tower defense | Community tower defense game by members of the Aurora 4X Discord; archived; Godot 3. |
+| [PetTurtle/LudumDare46](https://github.com/PetTurtle/LudumDare46) | Tower defense | Tower defense made for Ludum Dare 46; archived; Godot 3, GPL-3.0 licensed. |
+| [Valks-Games/zombies](https://github.com/Valks-Games/zombies) | Zombie survival games | Zombie game that explores engine limits; archived; Godot 4.1 with C#, MIT licensed. |
+| [Lakamfo/Zombies-Must-Die](https://github.com/Lakamfo/Zombies-Must-Die) | Wave-based zombie shooters | Zombie shooter with an included backend server; Godot 4.6. |
+| [Sparrowworks/Left2Die](https://github.com/Sparrowworks/Left2Die) | Left 4 Dead | LAN co-op zombie shooter; Godot 4.4, MIT licensed. |
+| [noor-shalaby/velvet-venom](https://github.com/noor-shalaby/velvet-venom) | Top-down zombie shooters | Fast single-player zombie shooter under a non-commercial Creative Commons license; Godot 4.6. |
+| [horacehylee/wgj148-defender](https://github.com/horacehylee/wgj148-defender) | One-minute survival games | Defend and survive for 60 seconds; made for Weekly Game Jam 148 and MIT licensed; Godot 3. |
+| [TopDownSurvival-Dev-Team/TopDownSurvival](https://github.com/TopDownSurvival-Dev-Team/TopDownSurvival) | Zombs.io | Top-down multiplayer survival game; Godot 3, GPL-2.0 licensed. |
+| [aurex-ai-os/everroot](https://github.com/aurex-ai-os/everroot) | Survival sandbox games | 2.5D isometric survival sandbox RPG; Godot 4.8. |
+| [rothiotome/diggy-doggo-IndieSpainJam23](https://github.com/rothiotome/diggy-doggo-IndieSpainJam23) | Survival management games | Keep a dog fed and rested while it digs out of a dungeon; Godot 4.3, MIT licensed. |
+| [stealthio/Kings-Pawn](https://github.com/stealthio/Kings-Pawn) | Chess with waves | Chess combined with wave survival; Godot 3, GPL-3.0 licensed. |
 
 Related archetypes: [Endless Runners](#22-endless-runners), [Roguelikes and Roguelites](#23-roguelikes-and-roguelites), [Skill and Knowledge Games](#21-skill-and-knowledge-games)
 
@@ -609,6 +822,7 @@ The Godot public repo pool is very thin here. Coin-pusher and simple sports-arca
 | [Burns3y/Plinko-Empire](https://github.com/Burns3y/Plinko-Empire) | Plinko | Play plinko and upgrade buildings; Godot 4.2. |
 | [Th3Catalyst/Plinkremental](https://github.com/Th3Catalyst/Plinkremental) | Plinko | Idle game about a plinko board; Godot 4.6. |
 | [jimmyy-67/AquaRings](https://github.com/jimmyy-67/AquaRings) | Water-ring toy | Pump water jets to float nine balls through a hoop; Godot 4.7, Apache-2.0. |
+| [CadanoX/Godot-Slot-Machine](https://github.com/CadanoX/Godot-Slot-Machine) | Slot machines | Simple configurable slot machine; Godot 3, MIT licensed. |
 
 Related archetypes: [Whac-a-Mole / Reflex-Tap](#30-whac-a-mole--reflex-tap), [Tube Shooters](#28-tube-shooters), [Qix-Style Area Claim](#29-qix-style-area-claim)
 
@@ -676,6 +890,35 @@ Design DNA: elegant rules, brutal difficulty curves, one-more-run pressure.
 | [maksu/Bullet_Catcher](https://codeberg.org/maksu/Bullet_Catcher) | Catch-and-throw shooter | Catch enemy bullets with the mouse and throw them back; weekend jam game, Godot 4.1, MIT-licensed code. |
 | [AdrianneJupi/SwordDance](https://codeberg.org/AdrianneJupi/SwordDance) | Sword combo action | Chain hits on bats, skulls, and spiders for score; Godot 3. |
 | [dystopia/final-trial](https://codeberg.org/dystopia/final-trial) | Falling-figure action | Work in progress about the day of judgement, with good and bad figures that jump and bounce; Godot 4.6, MIT licensed. |
+| [kyzfrintin/Wild-Free](https://github.com/kyzfrintin/Wild-Free) | Space shooters | Space shooter made for the Unity vs Unreal vs Godot jam in 2018; Godot 3, MIT licensed. |
+| [speedacm/GameDevSHMUP](https://github.com/speedacm/GameDevSHMUP) | Shoot 'em ups | Student-club shoot 'em up project; Godot 3. |
+| [Xusk947/RivoSpace](https://github.com/Xusk947/RivoSpace) | Space shooters | 2D space shooter; Godot 3, GPL-3.0 licensed. |
+| [FluffyTheWeeb/Space_Shooter](https://github.com/FluffyTheWeeb/Space_Shooter) | Space shooters | Small space shooter; Godot 3, MIT licensed. |
+| [mikolajww/GUI_Game](https://github.com/mikolajww/GUI_Game) | Retro shoot 'em ups | Retro-style pixel-art shoot 'em up; Godot 3. |
+| [Pydgey/Shumup2D](https://github.com/Pydgey/Shumup2D) | Shoot 'em ups | Pixel-art survival shooter with asteroids and alien ships, also built for Android; Godot 3. |
+| [Kasper-Bankler/GMTA](https://github.com/Kasper-Bankler/GMTA) | Shoot 'em ups | 2D shoot 'em up that can be played in the browser; Godot 3. |
+| [fbrunet99/Missile](https://github.com/fbrunet99/Missile) | Missile Command | Defend cities from missile attacks; Godot 3. |
+| [ghfox/MissileCommand](https://github.com/ghfox/MissileCommand) | Missile Command | Quick reimagining of the arcade game; Godot 3. |
+| [kidscancode/circle_jump](https://github.com/kidscancode/circle_jump) | One-tap mobile games | Mobile jumping game that accompanies a KidsCanCode tutorial series; Godot 3. |
+| [KOBUGE-Games/Ninja-Training](https://github.com/KOBUGE-Games/Ninja-Training) | One-button action | Tiny ninja running game made as a one-hour challenge; Godot 2-era, GPL-3.0 licensed. |
+| [kidscancode/Godot3_dodge](https://github.com/kidscancode/Godot3_dodge) | Dodge the Creeps | Official "getting started" game for Godot 3, used with the engine documentation; Godot 3, MIT licensed. |
+| [w84death/dr-worm](https://github.com/w84death/dr-worm) | Collect-and-survive arcade games | Simple arcade game about a worm, with several maps and a scoreboard; Godot 2-era, MIT licensed. |
+| [Pratik0182/slime](https://github.com/Pratik0182/slime) | Catch-the-object games | Catch falling slimes before they hit the platforms; Godot 4.3. |
+| [terra2o/Fairy-Catch](https://github.com/terra2o/Fairy-Catch) | Catch-the-object games | Catch falling apples as a fairy; Godot 4.6, GPL-3.0 licensed. |
+| [Sajeg/falling-blocks](https://github.com/Sajeg/falling-blocks) | Color-matching reflex games | Mobile game about collecting blocks that match your color; Godot 3, MIT licensed. |
+| [meinkush/itsallcakes](https://github.com/meinkush/itsallcakes) | Fruit Ninja | Fruit Ninja clone with touch input; Godot 3. |
+| [alexg-lviv/FruitTheNinja](https://github.com/alexg-lviv/FruitTheNinja) | Fruit Ninja | Role-reversed jam game in which the fruit attacks the ninja; Godot 4.0. |
+| [aydenspringer/BlockHit](https://github.com/aydenspringer/BlockHit) | Dodge games | Dodge objects and manage health across three levels; Godot 3 with C#, MIT licensed. |
+| [Arivval/Game-Project](https://github.com/Arivval/Game-Project) | One-tap mobile games | Minimal mobile game in which a tap reflects a moving dot; Godot 3, Apache-2.0 licensed. |
+| [jerryshell/agarust](https://github.com/jerryshell/agarust) | Agar.io | Real-time multiplayer game with a server written in Rust; Godot 4.5, MIT licensed. |
+| [KOBUGE-Games/jetpaca](https://github.com/KOBUGE-Games/jetpaca) | Jetpack games | A rocket-powered flying alpaca; KOBUGE's continuation of the original by Juan Linietsky and Ariel Manzur; MIT code and CC BY 4.0 art; Godot 3. |
+| [LettucePie/flicky_bee](https://github.com/LettucePie/flicky_bee) | Doodle Jump | Casual mobile game about flicking a bee between flowers; Godot 4.3, GPL-3.0 licensed. |
+| [QAQ-HYSJ/GoldMiner](https://github.com/QAQ-HYSJ/GoldMiner) | Gold Miner | Swinging-hook mining game with gold, diamonds, and dynamite; Godot 4.2 with C#, MIT licensed. |
+| [Novastrike/stargazer](https://github.com/Novastrike/stargazer) | Catch-the-object games | Steer a balloon-lifted basket to gather stars without being popped; Godot Game Jam 2017 entry; Godot 2-era. |
+| [leopoldek/Collapsing-Arena](https://github.com/leopoldek/Collapsing-Arena) | Arena shooters | Arcade shooter in an arena that shrinks and grows, made for Ludum Dare 42; Godot 3. |
+| [brezden/Nano-Brawl](https://github.com/brezden/Nano-Brawl) | Arena shooters | A nanobot battles through varied arenas; Godot 4.2 with C#. |
+| [erdavids/Simplifall](https://github.com/erdavids/Simplifall) | Mobile arcade games | Simple arcade game built for a mobile app tutorial series; Godot 3. |
+| [w84death/pi4-arcade-1](https://github.com/w84death/pi4-arcade-1) | Arcade flying games | Spaceship game developed on a Raspberry Pi 4 and sized to fit a floppy disk; Godot 4.1, MIT licensed. |
 
 Related archetypes: [GTA-Style / Top-Down Open World](#25-gta-style--top-down-open-world), [DOOM-Style FPS / Boomer Shooters](#24-doom-style-fps--boomer-shooters), [Roguelikes and Roguelites](#23-roguelikes-and-roguelites)
 
@@ -712,6 +955,23 @@ Design DNA: fantasy themes, light RPG elements, co-op progression.
 | [meditator-games/loot-master](https://gitlab.com/meditator-games/loot-master) | Dungeon crawler | GitLab-hosted 2.5D dungeon crawler made for Godot Wild Jam 2. |
 | [libre-nikki-devs/libre-nikki](https://codeberg.org/libre-nikki-devs/libre-nikki) | Yume Nikki | Collaborative surreal exploration fangame with downloadable builds; Godot 4.7, GPL-3.0 code. |
 | [akatsukilevi/colors_of_afterlife](https://codeberg.org/akatsukilevi/colors_of_afterlife) | 3D adventure | Collect crystal shards to bring the world's colors back; Godot 4.3, MPL-2.0. |
+| [NonGMOTrash/teralite](https://github.com/NonGMOTrash/teralite) | Top-down action games | Top-down action game released with its full source; Godot 3, GPL-3.0 licensed. |
+| [Ryhon0/BitKnight](https://github.com/Ryhon0/BitKnight) | Nokia 3310 games | Side-scrolling adventure in the style of old Nokia phone games; Godot 3 with C#, GPL-3.0 licensed. |
+| [khairul169/cubiventure](https://github.com/khairul169/cubiventure) | Open-world adventures | Simple open-world adventure game; Godot 2-era, MIT licensed. |
+| [sprngr/unplanned-adventure](https://github.com/sprngr/unplanned-adventure) | Classic RPGs | Throwback RPG with grid movement, made for Game Off 2017; Godot 2-era, MIT licensed. |
+| [HazarBakir/void_blade](https://github.com/HazarBakir/void_blade) | Top-down action games | Minimalist geometric top-down action game; Godot 4.5, MIT licensed. |
+| [oKatanaaa/HLD-Godot](https://github.com/oKatanaaa/HLD-Godot) | Hyper Light Drifter | Study that recreates parts of Hyper Light Drifter; Godot 3. |
+| [MechanicalFlower/GhostSnap](https://github.com/MechanicalFlower/GhostSnap) | Fatal Frame | First-person ghost photography minigame made for A Game By Its Cover 2023; Godot 4.2, MIT licensed. |
+| [Eibriel/DeltaKayak](https://github.com/Eibriel/DeltaKayak) | Open-world horror | Explore an island by kayak while a giant boat stalks you; experimental VR support; Godot 4.3, GPL-3.0 licensed. |
+| [Taifuun1/Pistoleros-Of-Santa-Rose](https://github.com/Taifuun1/Pistoleros-Of-Santa-Rose) | Western adventures | Isometric open-world Wild West adventure; Godot 4.8. |
+| [abidzzz/Monarch](https://github.com/abidzzz/Monarch) | Dark Souls | Small game built around Souls-style combat; Godot 4.1, MIT licensed. |
+| [zakkor/dungeon](https://github.com/zakkor/dungeon) | Dark Souls | Top-down 2D game with Souls-style combat; Godot 2-era. |
+| [jspahrsummers/Merc](https://github.com/jspahrsummers/Merc) | Escape Velocity | Space trading and combat game; archived; Godot 4.4. |
+| [krobbi/coldest-night](https://github.com/krobbi/coldest-night) | Stealth games | Prototype stealth game; archived; Godot 4.0. |
+| [DiscoveringGodot/4_Heist_Meisters](https://github.com/DiscoveringGodot/4_Heist_Meisters) | Top-down stealth games | Top-down stealth project from a GameDev.tv course; Godot 3. |
+| [rafa-fiedo/DungeonRescuer](https://github.com/rafa-fiedo/DungeonRescuer) | Top-down stealth games | Casual 2D stealth game about light; Godot 3. |
+| [coderabbitai/coderabbit-arcade](https://github.com/coderabbitai/coderabbit-arcade) | Arcade collections | Mascot-themed set of platformers, brawlers, an endless runner, and other modes; Godot 4.7, MIT licensed. |
+| [AM1N8/Godot-MiniGames](https://github.com/AM1N8/Godot-MiniGames) | Arcade collections | Bundle of small early projects by one developer; Godot 4.6. |
 
 Related archetypes: [Whac-a-Mole / Reflex-Tap](#30-whac-a-mole--reflex-tap), [Redemption / Ticket Games](#18-redemption--ticket-games), [Survival / Endurance Games](#16-survival--endurance-games)
 
@@ -793,6 +1053,11 @@ Core loop: rhythm on ladders/scaffolds, vertical positioning, and one-screen res
 | [not-reuty/jumpy](https://github.com/not-reuty/jumpy) | Doodle Jump | Very simple 2D jumping game with a two-scene structure; Godot 3, MIT licensed. |
 | [stormyyy/void-ascender](https://codeberg.org/stormyyy/void-ascender) | Rising-hazard climber | Keep moving up to escape a rising void; Godot 4.4, GPL-3.0. |
 | [AdrianneJupi/FoddianJam](https://codeberg.org/AdrianneJupi/FoddianJam) | Foddian climbing | "Mt.Kyebarod", a jam game with charged moves and an online leaderboard; Godot 3. |
+| [BastiaanOlij/godot_vr_climbing_demo](https://github.com/BastiaanOlij/godot_vr_climbing_demo) | VR climbing games | Demo for a VR climbing tutorial; Godot 3, MIT licensed. |
+| [TSherpa10/Brave-Summit](https://github.com/TSherpa10/Brave-Summit) | Jump King | Precision platformer about a boy's climb to the top; Godot 4.2, MIT licensed. |
+| [TheTinkerersHaven/TerraLevel](https://github.com/TheTinkerersHaven/TerraLevel) | Tower-climbing platformers | Simple tower climb made at a Hack Club Daydream jam; Godot 4.5. |
+| [theIntethesis/Hero-Climb](https://github.com/theIntethesis/Hero-Climb) | Tower-climbing platformers | Class-based platformer set in a necromancer's lair; archived; Godot 4.3. |
+| [NoodleSushi/Hack-Scratchers](https://github.com/NoodleSushi/Hack-Scratchers) | Competitive climbing games | Two cat burglars race up towers and set traps; needs two gamepads; Godot 3, MIT licensed. |
 
 ## 27. Tile-Transform / Avoidance
 
@@ -809,6 +1074,8 @@ Core loop: path optimization, tile state management, and obstacle negotiation.
 | [ondrejsvarny/School_project-Godot_game-Tapper](https://github.com/ondrejsvarny/School_project-Godot_game-Tapper) | Tapper | School project with documentation in Slovak. |
 | [FlynnD273/colour-tiles](https://codeberg.org/FlynnD273/colour-tiles) | Undertale color-tile maze | Generated boards with shareable seeds; Godot 4.4. |
 | [hyhgames/people-poker](https://codeberg.org/hyhgames/people-poker) | Avoidance | Ludum Dare 44 game about tiny people hiding from giant fingers behind cards and drinks; Godot 3. |
+| [Tralexium/Chippy_Avoidance](https://github.com/Tralexium/Chippy_Avoidance) | Avoidance games | Popular avoidance game; the MIT license covers the author's original files only; Godot 3. |
+| [JLW-7/Eclipsed](https://github.com/JLW-7/Eclipsed) | Shadow-avoidance games | Stay in the shadows and avoid the light; Godot 4.5. |
 
 ## 28. Tube Shooters
 
@@ -822,6 +1089,7 @@ Core loop: perimeter movement, shot timing, and escalating radial threat managem
 |---|---|---|
 | [sl4ppy/tempest-godot](https://github.com/sl4ppy/tempest-godot) | Tempest | Godot 4 recreation of the 1981 arcade game's logic, attract mode, and high-score entry. |
 | [jaerrib/attack-vector-alpha](https://codeberg.org/jaerrib/attack-vector-alpha) | Orbital core defense | Related perimeter shooter: players move only along a path around a central core, with co-op; hosted on Codeberg, GPL-3.0. |
+| [krdh/game_TunnelShooter](https://github.com/krdh/game_TunnelShooter) | Gyruss | Tunnel shooter inspired by the arcade game; Godot 3. |
 
 ## 29. Qix-Style Area Claim
 
@@ -849,6 +1117,8 @@ Core loop: short bursts, visual scanning, rapid response, score multipliers.
 | [Kapioga/WhackAMole](https://github.com/Kapioga/WhackAMole) | Whack-a-Mole | Simple Whack-a-Mole arcade game made with Godot Engine 4.2. |
 | [GamerNight/Whack-A-Frog](https://github.com/GamerNight/Whack-A-Frog) | Whack-a-Mole | Whack-a-Mole variant (frogs instead of moles) written in GDScript with Godot. |
 | [mike0697/Catch-The-Mole](https://github.com/mike0697/Catch-The-Mole) | Whack-a-Mole | Click moles while avoiding pumpkins; Godot 4.4. |
+| [icheft524/Folder-Brawler](https://github.com/icheft524/Folder-Brawler) | Whac-A-Mole | Click viruses before they fill a folder; Game Off 2023 entry; Godot 4.1. |
+| [AdrKacz/scaling-broccoli](https://github.com/AdrKacz/scaling-broccoli) | Tap games | Mobile arcade game about smashing cards to unlock levels; Godot 4.2, MIT licensed. |
 
 More Whack-a-Mole, microgame, and reaction projects are listed in [Reaction and Reflex Games](skill-knowledge-games/reaction-reflex.md).
 

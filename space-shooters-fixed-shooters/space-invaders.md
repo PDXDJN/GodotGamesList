@@ -2,7 +2,7 @@
 
 Godot repositories for Space Invaders clones and fixed-screen alien wave shooters.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -20,3 +20,4 @@ Last reviewed: 2026-12-24.
 | [Lz-Gustavo/invaders](https://github.com/Lz-Gustavo/invaders) | Space Invaders | Sample project that applies five design patterns to a Space Invaders-style game. |
 | [StampedeStudios/star-knight](https://github.com/StampedeStudios/star-knight) | Space Invaders | Colorful Godot 4.2 wave shooter; MIT licensed. |
 | [soyapo/Aliens-and-The-Duck](https://github.com/soyapo/Aliens-and-The-Duck) | Space Invaders | 2D GDScript game for Godot 4.0 based on Space Invaders. |
+| [Villarrealized/invaders-godot](https://github.com/Villarrealized/invaders-godot) | Space Invaders | Simple Space Invaders clone; Godot 3. |
