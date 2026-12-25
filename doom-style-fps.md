@@ -2,7 +2,7 @@
 
 Godot repositories for DOOM remakes, DOOM-style retro shooters, projects that run the actual 1993 DOOM engine inside Godot, and WAD tooling.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 There is no single large-scale full remake of DOOM in Godot; the significant work falls into three groups: embedding the real DOOM engine in Godot, DOOM-style FPS clones, and WAD map/tool support.
 
@@ -40,6 +40,17 @@ There is no single large-scale full remake of DOOM in Godot; the significant wor
 | [Huitsi/PhantomOverload](https://codeberg.org/Huitsi/PhantomOverload) | Atmospheric FPS | Hunt phantoms in procedurally generated worlds, with four world types and three modes; Godot 4.7, hosted on Codeberg, GPL-3.0. |
 | [Power-Run/Power-Run](https://codeberg.org/Power-Run/Power-Run) | Battle royale | First-person shooter set in a generated world; Godot 4.8, hosted on Codeberg, AGPL-3.0. |
 | [Pixificial/3d-project](https://codeberg.org/Pixificial/3d-project) | Movement FPS | Godot 3 base for fast first-person movement, meant for reuse in other free games; hosted on Codeberg, GPL-3.0. |
+| [VortexFPS/VortexArena](https://github.com/VortexFPS/VortexArena) | Xonotic | Fast arena shooter rebuilt in C# from Xonotic; Godot 4.6. |
+| [Demetrius-Dixon/Monkanics](https://github.com/Demetrius-Dixon/Monkanics) | Arena shooter | Free monkey-themed arena shooter for Windows and Linux; Godot 4.8. |
+| [vaibhavpandeyvpz/kylr](https://github.com/vaibhavpandeyvpz/kylr) | Arena shooter | Robot arena shooter with ten weapons, bots, and online play; Apache-2.0. |
+| [FelicePollano/Boom](https://github.com/FelicePollano/Boom) | Old-school FPS | Simple but playable retro FPS using navigation meshes; MIT licensed. |
+| [zees-games/game-fatal-contact](https://github.com/zees-games/game-fatal-contact) | Movement shooter | Sliding, wall running, bunny hopping, and surfing across seven modes; Godot 4.7, MIT licensed. |
+| [MezzoSplash/gevechtspel2](https://github.com/MezzoSplash/gevechtspel2) | Arena FPS | Multiplayer shooter with surfing and style tricks for Linux and Windows; Godot 4.7. |
+| [ash4rk/guake](https://github.com/ash4rk/guake) | Quake | Fast multiplayer shooter in development; Godot 4.0, MIT-licensed code. |
+| [Bauxitedev/meteorite](https://github.com/Bauxitedev/meteorite) | Metroid Prime | Low-resolution metroidvania FPS made for LOWREZJAM 2018; Godot 3. |
+| [brodcoli/Godot-Small-FPS](https://github.com/brodcoli/Godot-Small-FPS) | Small FPS | Compact example game updated from Godot 3.3 to 4.6; CC0-1.0. |
+| [w84death/the-complex-project](https://github.com/w84death/the-complex-project) | Multiplayer FPS | Prototype that loads TrenchBroom maps through Qodot; Godot 3, MIT licensed. |
+| [AetherRadar/operation-steel-tide](https://github.com/AetherRadar/operation-steel-tide) | Tactical extraction shooter | C# game with AI squadmates, online co-op, and 5v5 demolition; Godot 4, MIT licensed, README in Chinese and English. |
 
 ## WAD Tools and DOOM Utilities
 

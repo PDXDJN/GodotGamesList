@@ -2,7 +2,7 @@
 
 Godot repositories for Temple Run-style 3D runners, side-scrolling endless games, Chrome Dino-likes, and endless helicopter/road games.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -27,3 +27,9 @@ Last reviewed: 2026-12-24.
 | [ttu/godot-dino-run](https://github.com/ttu/godot-dino-run) | Chrome Dino | Small Godot 3 dino runner; MIT licensed. |
 | [tendulkar/tunnel-vision](https://codeberg.org/tendulkar/tunnel-vision) | Three-lane runner | Hackathon runner controlled with hand gestures through a webcam; Godot 4.6 with a Python tracker, hosted on Codeberg, AGPL-3.0. |
 | [leonardo-ma/Ludus-Saltuum](https://codeberg.org/leonardo-ma/Ludus-Saltuum) | 3D platform runner | Low-poly, partly procedural endless runner with evolving player abilities; Godot 4.8, hosted on Codeberg. |
+| [pigdevstudio/moon-cheeser](https://github.com/pigdevstudio/moon-cheeser) | Endless runner | A mouse gathers cheese on the Moon; Unlicense. |
+| [Sanjai-Magilan/Dino-Game-2D](https://github.com/Sanjai-Magilan/Dino-Game-2D) | Chrome Dino | Expanded version of the browser's offline game; Godot 4.3. |
+| [crystal-bit/dino-runner](https://github.com/crystal-bit/dino-runner) | Chrome Dino | Simple beginner example; Godot 3.2, MIT licensed. |
+| [eh-jogos/EscapeFromTheCosmicAbyss](https://github.com/eh-jogos/EscapeFromTheCosmicAbyss) | Flappy Bird-style runner | Jetpack escape with dashing, shooting, and story, arcade, and speedrun modes; Godot 4.4. |
+| [fedibaklouti/The-Curse-of-The-Ancients](https://github.com/fedibaklouti/The-Curse-of-The-Ancients) | Runner shooter | Infinite runner and shoot-'em-up set in an Egyptian tomb; Godot 3. |
+| [patryk1303/gd-runner](https://github.com/patryk1303/gd-runner) | Geometry Dash | Early recreation attempt for Godot 3. |

@@ -2,7 +2,7 @@
 
 Godot repositories for Tetris-style games, Dr. Mario, Puyo Puyo, and other falling-piece puzzles.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 ## Tetris and Tetris-Style
 
@@ -25,6 +25,13 @@ Last reviewed: 2026-12-24.
 | [andrew-wilkes/tetrix](https://github.com/andrew-wilkes/tetrix) | Tetris | Small Godot 3 GDScript clone with an accompanying written tutorial; MIT licensed. |
 | [KOBUGE-Games/tetrisrun](https://github.com/KOBUGE-Games/tetrisrun) | Tetris / endless runner | Work-in-progress Game Off 2017 hybrid of a side-view infinite runner and Tetris-style blocks; GPL-3.0. |
 | [drakonic/openlumi-godot](https://codeberg.org/drakonic/openlumi-godot) | Lumines-style | "OpenLumi", a free falling-block game with a sweeping timeline; Godot 4.0, hosted on Codeberg, GPL-3.0. |
+| [Poobslag/turbofat](https://github.com/Poobslag/turbofat) | Falling blocks | "Turbo Fat", a large block-dropping game with new pieces and moves, builds for four platforms, and an MIT license. |
+| [AaronWizard/TheFallingBlocksExperience](https://github.com/AaronWizard/TheFallingBlocksExperience) | Tetris | Straightforward falling-block game; Godot 3, MIT licensed. |
+| [hoveringskull/blockbliss](https://github.com/hoveringskull/blockbliss) | Block rows | Arcade game about making rows of blocks, with high scores; MIT licensed. |
+| [neclor/netris](https://github.com/neclor/netris) | Tetris | Tetris-like with its own twists, playable in the browser and on Android. |
+| [Justmolong/TowerTris](https://github.com/Justmolong/TowerTris) | Tetris / TETR.IO | Mixes Tetris with a tower climb and selectable buffs; Godot 4.7, GPL-3.0. |
+| [brickahax/tetrus-game](https://github.com/brickahax/tetrus-game) | Tetris | One to four players share a single board; Godot 3. |
+| [gerblesh/physics-tetris](https://github.com/gerblesh/physics-tetris) | Physics Tetris | Very small physics-based prototype; Godot 4.0. |
 
 ## Dr. Mario, Puyo Puyo, and Variants
 
@@ -34,3 +41,5 @@ Last reviewed: 2026-12-24.
 | [Starbit04/DrMarioMania](https://github.com/Starbit04/DrMarioMania) | Dr. Mario | Godot 4.3 .NET Dr. Mario fan game. |
 | [Mageh533/QuickPPOnline](https://github.com/Mageh533/QuickPPOnline) | Puyo Puyo | GDScript Puyo-style game for the browser with endless mode and local or online 1v1 battles. |
 | [lennongrad/mariopuzzleleague](https://github.com/lennongrad/mariopuzzleleague) | Panel de Pon / Tetris Attack | Godot 4.2 puzzle game in the SNES style, with a matching aspect ratio. |
+| [jdebern/Hustle](https://github.com/jdebern/Hustle) | Panel de Pon / Tetris Attack | Learning project described as functionally complete; Godot 3. |
+| [csmallfield/PuyoPuyo](https://github.com/csmallfield/PuyoPuyo) | Puyo Puyo | Clone prototype for Godot 4. |

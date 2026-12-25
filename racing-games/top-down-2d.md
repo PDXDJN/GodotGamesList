@@ -2,7 +2,7 @@
 
 Godot repositories for overhead 2D racing games and drifting/steering prototypes.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -11,3 +11,6 @@ Last reviewed: 2026-12-24.
 | [37Rb/godot-overhead-car-2d](https://github.com/37Rb/godot-overhead-car-2d) | Overhead car physics | Adds `OverheadCarBody2D` for Godot 4 based on `CharacterBody2D`; a physics component rather than a full game, but the foundation for a top-down racer. |
 | [timvisee/jackpot-junction](https://github.com/timvisee/jackpot-junction) | Battle kart | Top-down battle kart game on a casino table for up to four local or eight online players; Godot 4.8, GPL-3.0. |
 | [luluu9/Space-Race](https://github.com/luluu9/Space-Race) | Mario Kart | 2D multiplayer racer with drifting and power-ups; networking is still in progress. Godot 3. |
+| [jfrader/coffee-touring](https://github.com/jfrader/coffee-touring) | Micro Machines-style | "Pocket Circuit", with tiny vehicles racing across kitchens and workshops; Godot 4.7, MIT licensed. |
+| [apsgrid/APS-Racer](https://github.com/apsgrid/APS-Racer) | Top-down racing | Prototype with a custom four-wheel vehicle simulation and three courses; Godot 4.7. |
+| [JerryMalmstrom/no-bullshit-drifting](https://github.com/JerryMalmstrom/no-bullshit-drifting) | Drifting | Small browser game that uses Kenney assets; Godot 3. |

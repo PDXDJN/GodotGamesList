@@ -2,7 +2,7 @@
 
 Godot repositories for versus fighters, arena/platform fighters, beat-'em-ups, and fighting-game tooling.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 ## Classic Franchise Clones and Studies
 
@@ -43,6 +43,21 @@ Last reviewed: 2026-12-24.
 | [eddy-dunton/miorga-fight](https://github.com/eddy-dunton/miorga-fight) | Side-on duelling | Godot 3 C# fighter in which each guard opens up different attacks; Windows and Android releases, GPL-3.0. |
 | [unevenprankster/laserpit](https://codeberg.org/unevenprankster/laserpit) | Local versus arena | Two players blast each other with lasers on one screen; Godot 4.0, hosted on Codeberg, GPL-3.0. |
 | [godotsteam/skillet](https://codeberg.org/godotsteam/skillet) | Party arena | Last-player-standing kitchen battles in five modes, built to demonstrate GodotSteam; code is being published in stages, hosted on Codeberg, GPL-3.0. |
+| [123mikeyd/nrcu-platform-fighter](https://github.com/123mikeyd/nrcu-platform-fighter) | Super Smash Bros. | Alpha local platform fighter with 3D characters and a browser build; Godot 4.7. |
+| [rikedyp/PlatformFighter](https://github.com/rikedyp/PlatformFighter) | TowerFall / Super Smash Bros. | Early multiplayer platform fighter with desktop builds; GPL-3.0. |
+| [nicopujia/biome-fighters](https://github.com/nicopujia/biome-fighters) | Spelunky deathmatch | Retro 1v1 online platform fighter with separate client and server; MIT licensed. |
+| [lihop/combat-bots](https://github.com/lihop/combat-bots) | Robot fighting | Robot combat game for Godot 3. |
+| [samjudgedev/godot.games.void-arena](https://github.com/samjudgedev/godot.games.void-arena) | PvP platform arena | "Void Arena", a simple multiplayer platforming game; Godot 4.5. |
+| [charlesmaddock/fishards](https://github.com/charlesmaddock/fishards) | Magic arena | Multiplayer battles between fish wizards; Godot 3, MIT licensed. |
+| [DumpsterFireLabs/SuperStarFighter](https://github.com/DumpsterFireLabs/SuperStarFighter) | Top-down space arena | Up to 32 pilots draft a stacking upgrade card each round; Godot 4.7, MIT licensed. |
+| [Scrapjack-Studios/slayer](https://github.com/Scrapjack-Studios/slayer) | 2D arena shooter | Multiplayer shooter with destructible cyberpunk levels; Godot 3, AGPL-3.0. |
+| [motiko/zooz](https://github.com/motiko/zooz) | Party brawler | "Zoon", in which animal fighters knock each other off a floating arena; Godot 4.7. |
+| [ghKoty/gravity-bumpers](https://github.com/ghKoty/gravity-bumpers) | Bumper arena | Multiplayer physics brawler about bumping spheres off a platform; Godot 4.7, MIT licensed. |
+| [shoefishergames/sumo-leap](https://github.com/shoefishergames/sumo-leap) | Sumo | Sumo wrestlers who can only leap; GitHub Game Off 2019 entry, Godot 3, CC BY-NC-SA 4.0. |
+| [VanillaIceCube/Yokozuna-Ring-Warriors](https://github.com/VanillaIceCube/Yokozuna-Ring-Warriors) | Sumo | Sumo roguelite project for Godot 4.0. |
+| [zees-games/mg-smash-copter](https://github.com/zees-games/mg-smash-copter) | Party arena | Multiplayer 3D minigame in which a cannon knocks teams off balancing platforms; Godot 4.7, MIT licensed. |
+| [IndieQuest/GodogFightSimple](https://github.com/IndieQuest/GodogFightSimple) | Fighting game | Finished project from a tutorial series on making a simple fighting game; Godot 3. |
+| [bitten-sweet-studio/paper-duel](https://github.com/bitten-sweet-studio/paper-duel) | Bullet-hell duel | Two-player top-down duel in which you keep attaching weapons to your character; Godot Wild Jam 53 entry. |
 
 ## Beat-'Em-Ups and Brawlers
 
@@ -62,6 +77,12 @@ Last reviewed: 2026-12-24.
 | [JohnJKerr/martial-vengeance](https://github.com/JohnJKerr/martial-vengeance) | 2D beat-'em-up | C# beat-'em-up built using Godot. |
 | [kamalkdolikay/bars-n-bruises](https://github.com/kamalkdolikay/bars-n-bruises) | Retro beat-'em-up | Pixel-art Godot 4.4 brawler set in neon streets and a prison; MIT licensed. |
 | [Nouh-jpg/frost-fury](https://github.com/Nouh-jpg/frost-fury) | Streets of Rage 3 / Snow Bros. | 16-bit-style fantasy brawler that adds Snow Bros.-style bowling-ball mechanics; Godot 4.7. |
+| [krizby425/Amphibia-Calamity-Beatdown](https://github.com/krizby425/Amphibia-Calamity-Beatdown) | Side-scrolling beat-'em-up | Amphibia fangame mixing platforming and brawling across several areas and bosses; Godot 3. |
+| [Marcopetru/Perdio-Boca](https://github.com/Marcopetru/Perdio-Boca) | Street brawler | 3D top-down brawler built in five days for a Buenos Aires game jam; Godot 4.6. |
+| [suhankins/get-that-cd-back](https://github.com/suhankins/get-that-cd-back) | First-person brawler | Built only with assets found through DiscMaster for DiscMaster Jam; Godot 4.4. |
+| [KOBUGE-Incubator/kobuge-brawler](https://github.com/KOBUGE-Incubator/kobuge-brawler) | Co-op slash-'em-up | Unfinished 2D brawler for solo or co-op play; Godot 3.0, GPL-3.0. |
+| [devleor/prisma-blade](https://github.com/devleor/prisma-blade) | Hack and slash | Top-down C# roguelike drawn entirely in code; Godot 4.7, README in Portuguese. |
+| [AmethystineAlpaca/moonlit-jianghu](https://github.com/AmethystineAlpaca/moonlit-jianghu) | Wuxia sword combat | "Stillwater", a playable 3D sword-fighting preview for Windows and macOS; Godot 4.6, MIT licensed. |
 
 ## Fighting-Game Tools and Systems
 

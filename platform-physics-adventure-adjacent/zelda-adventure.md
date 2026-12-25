@@ -2,7 +2,7 @@
 
 Godot repositories inspired by The Legend of Zelda — useful for top-down action, dungeon structure, and adventure game systems.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -28,6 +28,10 @@ Last reviewed: 2026-12-24.
 | [projectcerulean/cerulean](https://github.com/projectcerulean/cerulean) | Open-world action adventure | Godot 4.3 open-world action-adventure game; GPL-3.0. |
 | [Levrault/godot-2d-action-adventure-platformer-demo](https://github.com/Levrault/godot-2d-action-adventure-platformer-demo) | 2D action adventure | Archived Godot 3 demo meant to teach common platformer and adventure techniques; MIT licensed. |
 | [Quaint-Studios/Reia](https://github.com/Quaint-Studios/Reia) | Action-adventure MMO | Godot and Rust action-adventure RPG with offline, friends, and MMO play; AGPL-3.0. |
+| [tkeene/project-white-deer](https://github.com/tkeene/project-white-deer) | Zelda 64 | Open-source action-adventure character controller with a playable demo; Godot 4.2, MIT licensed. |
+| [ja-brouil/Zelda_Godot](https://github.com/ja-brouil/Zelda_Godot) | Link's Awakening | Remake project for Godot 3. |
+| [AnotherGuy7/Colony](https://github.com/AnotherGuy7/Colony) | Zelda-like | Top-down C# game for Godot 3. |
+| [romhenri/cordel-adventures](https://github.com/romhenri/cordel-adventures) | Top-down adventure | Exploration game inspired by the culture of Northeast Brazil; Godot 4.3, README in Portuguese. |
 
 Practical pairing: use Segmentation Fault as the structural/gameplay foundation, then study or borrow from Abandoned Spaceship Godot Demo for lighting, materials, and environmental presentation when building an abandoned-space-station starter framework.
 

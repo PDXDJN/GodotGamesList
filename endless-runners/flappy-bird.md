@@ -2,7 +2,7 @@
 
 Godot repositories for single-button tap-to-flap endless obstacle games.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Notes |
 |---|---|
@@ -21,3 +21,7 @@ Last reviewed: 2026-12-24.
 | [7sDream/pixel-bird-jump](https://github.com/7sDream/pixel-bird-jump) | Godot 3.0 learning project with a browser build; MIT licensed. |
 | [antimundo/flappy-bird-clone](https://codeberg.org/antimundo/flappy-bird-clone) | Very small Godot 4 sample project for newcomers; hosted on Codeberg, GPL-3.0. |
 | [smlxdesign/flappy-bird-clone](https://codeberg.org/smlxdesign/flappy-bird-clone) | Small Godot 4.6 clone with start, pause, and game-over menus; hosted on Codeberg. |
+| [kazeraniman/FlappyBirdClone](https://github.com/kazeraniman/FlappyBirdClone) | Clone made as part of a series of small learning games; Godot 3, MIT licensed. |
+| [lorenzo774/FlappyBird](https://github.com/lorenzo774/FlappyBird) | C# version for Godot 3.5. |
+| [edytapawlak/CrabbyBird](https://github.com/edytapawlak/CrabbyBird) | "CrabbyBird", a version written in Rust with godot-rust; Godot 3. |
+| [kone9/flappyBird3D-GODOT](https://github.com/kone9/flappyBird3D-GODOT) | 3D version playable on itch.io; Godot 3, README in Spanish. |

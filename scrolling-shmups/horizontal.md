@@ -2,7 +2,7 @@
 
 Godot repositories for R-Type, Gradius, Defender, and side-scrolling shoot-'em-ups.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -22,3 +22,6 @@ Last reviewed: 2026-12-24.
 | [Ratel00/blast](https://github.com/Ratel00/blast) | Darius | In-development Darius-style shooter for Godot 4.8 with browser and desktop builds; README in Italian, MIT licensed. |
 | [DanimanX/AbyssalWing](https://github.com/DanimanX/AbyssalWing) | Darius Gaiden | 320x240 biomechanical shooter with a 28-zone map, aimed at PortMaster handhelds; README in Spanish. |
 | [jeremysu0131/salamander-like](https://github.com/jeremysu0131/salamander-like) | Salamander | "Project Newt", a one-stage-plus-boss Godot 4.7 homage; README in Chinese. |
+| [scottpetrovic/godot-choplifter-clone](https://github.com/scottpetrovic/godot-choplifter-clone) | Choplifter | "Hostage Rescue", a three-level clone made to learn game structure; Godot 4.4, MIT licensed. |
+| [mikerodd/legolifter](https://github.com/mikerodd/legolifter) | Choplifter | Take on Choplifter built from toy bricks; Godot 4.4, GPL-3.0. |
+| [AkaiTobira/MoonPatrol-Remake](https://github.com/AkaiTobira/MoonPatrol-Remake) | Moon Patrol | Remake of Irem's arcade game; Godot 3. |

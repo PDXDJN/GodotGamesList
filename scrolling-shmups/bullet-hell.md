@@ -2,7 +2,7 @@
 
 Godot repositories for dense bullet-pattern games and the engines that power them.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 ## Playable Bullet-Hell Games
 
@@ -21,6 +21,9 @@ Last reviewed: 2026-12-24.
 | [knightcole/niseshinden](https://codeberg.org/knightcole/niseshinden) | Early-stage Touhou fan game played as a six-degrees-of-freedom shooter; GDScript, hosted on Codeberg, AGPL-3.0. |
 | [VinnieViana_Gamedev/bullet-hell-jam-6](https://codeberg.org/VinnieViana_Gamedev/bullet-hell-jam-6) | Bullet Hell Jam 6 entry about escaping a crumbling space station, with shooting and bombs; Godot 4.4, hosted on Codeberg. |
 | [anatnaso/arrow_duck_2-foss](https://codeberg.org/anatnaso/arrow_duck_2-foss) | "Arrow Duck 2", in which a duck dodges fast, fiery, and explosive arrows; Godot 4.7, archived on Codeberg. |
+| [DjHexaedro/Dun-dun](https://github.com/DjHexaedro/Dun-dun) | Boss-fight bullet hell with three bosses and three difficulty levels; Godot 3. |
+| [Lila-Kuhlt/Close-Encounters-of-the-Jeff-Kind](https://github.com/Lila-Kuhlt/Close-Encounters-of-the-Jeff-Kind) | Ludum Dare 53 entry about the last packet deliverer of a human resistance. |
+| [lydianchord/bullet-hell-onslaught](https://github.com/lydianchord/bullet-hell-onslaught) | Small bullet-hell game made for Freesource Jam; Godot 2. |
 
 ## Engines and Frameworks
 

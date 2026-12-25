@@ -2,7 +2,7 @@
 
 Godot repositories for pinball tables, physics-driven ball games, and arcade hybrids.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -13,3 +13,6 @@ Last reviewed: 2026-12-24.
 | [pawngames/MicroPinball](https://github.com/pawngames/MicroPinball) | Pinball | Small playable Godot 3 table with bumpers and a variable-strength ball launcher. |
 | [missionpinball/mpf-gmc](https://github.com/missionpinball/mpf-gmc) | Physical pinball machines | Godot media controller that renders screen and audio content for Mission Pinball Framework machines; MIT licensed. |
 | [SamHughes112/Hollow-Knight-Pinball](https://github.com/SamHughes112/Hollow-Knight-Pinball) | Homebrew pinball machine | Mission Pinball Framework code and Godot 4.5 project for a custom Hollow Knight table; MIT licensed. |
+| [ikicapitan/PinballNES](https://github.com/ikicapitan/PinballNES) | NES Pinball | Recreation with flippers, a plunger, cards, and scoring; Godot 3.0. |
+| [dulsi/PinballDiscRoom](https://github.com/dulsi/PinballDiscRoom) | Pinball / Disc Room | You are trapped in a pinball table with spinning discs; Godot 3, MIT licensed. |
+| [lukewilson2002/pinball](https://github.com/lukewilson2002/pinball) | Pinball | Small Godot 4.2 table with kickers, catches, and a plunger. |

@@ -2,7 +2,7 @@
 
 Godot repositories for Bomberman clones and arena-action bomb-placement games.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -17,3 +17,8 @@ Last reviewed: 2026-12-24.
 | [gotneb/Super-Bomberman-2](https://github.com/gotneb/Super-Bomberman-2) | Super Bomberman 2 | In-development learning project that copies the original; MIT licensed. |
 | [wojciech-bilicki/bombermantutorial](https://github.com/wojciech-bilicki/bombermantutorial) | Bomberman | Small Godot 4.4 tutorial project. |
 | [RANobrega/eric-and-the-floaters](https://codeberg.org/RANobrega/eric-and-the-floaters) | Eric and the Floaters | Remake of the 1983 Hudson Soft game known elsewhere as Bomber Man, with a design spec and build guide; Godot 4.8, hosted on Codeberg, MIT licensed. |
+| [Studio-Level-6128/AtomicTux](https://github.com/Studio-Level-6128/AtomicTux) | Atomic Bomberman | Penguin-themed open clone for Android phones; Godot 4.6, MIT licensed. |
+| [RudyMis/bomberman](https://github.com/RudyMis/bomberman) | Bomberman | Two-player game from a university software-engineering course, playable online; Godot 3. |
+| [guillaumeVilar/multiplayer-bomber-godot](https://github.com/guillaumeVilar/multiplayer-bomber-godot) | Bomberman | Online multiplayer over WebSocket; Godot 3.5. |
+| [DominikWolek/bomber-game](https://github.com/DominikWolek/bomber-game) | Bomberman | University semester project; GPL-3.0. |
+| [Rudigus/omberma](https://github.com/Rudigus/omberma) | Bomberman | Aims for simplicity and customization; Godot 3, MIT licensed. |

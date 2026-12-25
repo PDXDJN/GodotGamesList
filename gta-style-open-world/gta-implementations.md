@@ -2,7 +2,7 @@
 
 Godot-family GTA projects, plus non-Godot reference engines useful for understanding GTA1's map data, asset formats, and game structure when building a Godot clone.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 ## GTA1 / GTA2-Style Godot Projects
 
@@ -26,6 +26,9 @@ These are the closest public Godot matches found for the original top-down Grand
 | [AdilsonThiago/Godot-City](https://github.com/AdilsonThiago/Godot-City) | GTA-style city tutorial | Godot 4 city project from a "Creating a GTA game in Godot 4" tutorial, with city, police car, player, NPC, and vehicle scripts/scenes. |
 | [rafalagoon/tallergodot_2024Q4](https://github.com/rafalagoon/tallergodot_2024Q4) | GTA workshop project | Spanish Godot workshop material for a GTA-themed project; includes `project.godot`, assets, and scenes. |
 | [kamalesh404/Madras-Drift](https://github.com/kamalesh404/Madras-Drift) | Open-world driving | Third-person Godot 4.6 driving and exploration game in active development; MIT licensed. |
+| [openfw-game/defy](https://github.com/openfw-game/defy) | GTA series | Open-world game focused on customization and modding; Godot 4.3, MIT licensed. |
+| [webgl-games/opencity](https://github.com/webgl-games/opencity) | Open-world driving | Prototype with walking, cars, a truck, a helicopter, and stunt ramps; Godot 4.7, MIT licensed. |
+| [GarvGoyal0083/Wanted-City-Game](https://github.com/GarvGoyal0083/Wanted-City-Game) | GTA series | "Wanted City", with stolen cars, jobs, police chases, and flying around a coastal city; Godot 4.7. |
 
 ## GTA1 Reference Implementations (Non-Godot)
 

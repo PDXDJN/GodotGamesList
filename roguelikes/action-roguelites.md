@@ -2,7 +2,7 @@
 
 Godot repositories for real-time roguelites, dungeon crawlers, deckbuilders, and twin-stick roguelite shooters in the tradition of Enter the Gungeon, The Binding of Isaac, and Hades.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 ## Action RPG and Dungeon Crawlers
 
@@ -29,6 +29,18 @@ Last reviewed: 2026-12-24.
 | [solver-orgz/project-adventure](https://codeberg.org/solver-orgz/project-adventure) | Prototype twin-stick shooter with RPG elements; Godot 4.7, hosted on Codeberg, AGPL-3.0. |
 | [VinnieViana_Gamedev/metal-exorcism](https://codeberg.org/VinnieViana_Gamedev/metal-exorcism) | Small survivors-like with XP, upgrade cards, and a guitar weapon; Godot 4.1, hosted on Codeberg. |
 | [stranded_output/the-void_survival](https://codeberg.org/stranded_output/the-void_survival) | Prototype space survival roguelike in which you walk around and pilot a salvage ship; Godot 4.6, hosted on Codeberg. |
+| [xlljc/GunfireDungeon](https://github.com/xlljc/GunfireDungeon) | Large C# dungeon shooter with a room editor; Godot 4.4, AGPL-3.0, with the latest code on its develop branch. |
+| [Mooses2k/SecretHistories](https://github.com/Mooses2k/SecretHistories) | First-person stealth and combat roguelite set around 1900; Godot 3. |
+| [gabriel654165/Very-Good-Cop](https://github.com/gabriel654165/Very-Good-Cop) | Roguelike shooter in the style of Hotline Miami; Godot 4.0. |
+| [Hairic95/nuclear-throne-godot-clone](https://github.com/Hairic95/nuclear-throne-godot-clone) | Early Nuclear Throne clone; Godot 3, MIT licensed. |
+| [Nallebeorn/Pew-Pew-Dungeon](https://github.com/Nallebeorn/Pew-Pew-Dungeon) | First-person roguelite dungeon crawler from the July 2016 Godot Community Jam; Godot 2. |
+| [benc-uk/melkors-oubliette](https://github.com/benc-uk/melkors-oubliette) | Unfinished old-school dungeon crawler in the style of Dungeon Master and Eye of the Beholder; Godot 3, MIT licensed. |
+| [jasonrobwebster/Cave](https://github.com/jasonrobwebster/Cave) | Procedurally generated platformer about throwing pots and avoiding enemies; Godot 3, CC BY-SA 4.0. |
+| [larry-oj/project-thaumaturgy](https://github.com/larry-oj/project-thaumaturgy) | Procedurally generated top-down bullet-hell roguelike in C#, made as a diploma project; Godot 4.2. |
+| [skni-kod/roguelike](https://github.com/skni-kod/roguelike) | Roguelike by a student computer science group at Rzeszów University of Technology, playable on itch.io; Godot 3. |
+| [imitatehappiness/GDLastOfTheSurvivors](https://github.com/imitatehappiness/GDLastOfTheSurvivors) | Top-down survival game with roguelite upgrades against hordes of monsters. |
+| [KotgeDev/Neuro-Adventures](https://github.com/KotgeDev/Neuro-Adventures) | Survivors-like fangame set in the Neuroverse; Godot 4.4, MIT licensed. |
+| [Valks-Games/AvoidTheEnemies](https://github.com/Valks-Games/AvoidTheEnemies) | Learning project inspired by Vampire Survivors and Halls of Torment; Godot 4.1 C#, archived, MIT licensed. |
 
 ## Deckbuilders and Card Roguelites
 
@@ -40,6 +52,12 @@ Last reviewed: 2026-12-24.
 | [samuelbigos/cards_n_castles](https://github.com/samuelbigos/cards_n_castles) | Medieval autobattling deckbuilder made for a 2020 game jam; Godot 3.2, MIT licensed. |
 | [MarekOnd/phanes](https://codeberg.org/MarekOnd/phanes) | Related card project: customizable sandbox inspired by Legends of Runeterra, Hearthstone, and Gwent; Godot 4.7, hosted on Codeberg, MIT licensed. |
 | [NebulaGame_Interactive/Tux_Guard](https://codeberg.org/NebulaGame_Interactive/Tux_Guard) | Related card project: collectible card battles between open-source mascots; Godot 4.3, hosted on Codeberg, GPL-3.0. |
+| [max99x/wutw-public](https://github.com/max99x/wutw-public) | "Worlds Upon The Wind", the public-domain source release of a peaceful roguelite deckbuilder sold on Steam; CC0-1.0. |
+| [NathanTheCraziest/JokerPoker](https://github.com/NathanTheCraziest/JokerPoker) | Balatro remake with jokers, planet and tarot cards, blinds, and a shop; Godot 4.3. |
+| [finnaf/Badatro](https://github.com/finnaf/Badatro) | Simple Balatro clone with its own art and code; Godot 4.6. |
+| [yoruniubi/mo_yu_pai_xia](https://github.com/yoruniubi/mo_yu_pai_xia) | Office-themed card roguelike with emoji art; Godot 4.5, MIT licensed, README in Chinese. |
+| [Cirrus-Minor/Spellbound-Memory](https://github.com/Cirrus-Minor/Spellbound-Memory) | Mixes a memory game with Slay the Spire-style deckbuilding; Godot 4.2, MIT licensed. |
+| [Dayslune/SaltAndSteel](https://github.com/Dayslune/SaltAndSteel) | Anime-style tower defense with deckbuilding; Godot 4.5, MIT licensed. |
 
 ## Dungeon Generation References
 

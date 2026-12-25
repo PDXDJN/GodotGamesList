@@ -2,7 +2,7 @@
 
 Godot repositories for DDR, Taiko, osu!mania, and other note-timing rhythm games.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 ## Taiko and DDR Style
 
@@ -20,6 +20,10 @@ Last reviewed: 2026-12-24.
 | [cherrythecool/funkin_godot](https://github.com/cherrythecool/funkin_godot) | Friday Night Funkin' | Godot 4 modding engine with tools and scenes for building mods; MIT licensed. |
 | [this-is-bennyk/FNF-Benjine](https://github.com/this-is-bennyk/FNF-Benjine) | Friday Night Funkin' | Godot 3 fangame engine; MIT licensed. |
 | [include-xb/LuoPulse_Adornment](https://github.com/include-xb/LuoPulse_Adornment) | Vocal-synth rhythm games | Non-commercial fan game about Chinese virtual singers; Godot 4.7, AGPL-3.0. |
+| [hayaunderscore/juu-yon](https://github.com/hayaunderscore/juu-yon) | Taiko no Tatsujin | Work-in-progress player for TJA charts on several platforms; Godot 4.6, MIT licensed. |
+| [crowplexus/Funkin-Raven](https://github.com/crowplexus/Funkin-Raven) | Friday Night Funkin' | Deprecated remake with extra features; Godot 4.3, archived, MPL-2.0. |
+| [RubiconTeam/rubicon_fnf](https://github.com/RubiconTeam/rubicon_fnf) | Friday Night Funkin' | Sample project for the Rubicon rhythm engine; Godot 4.8, Apache-2.0. |
+| [jollyroger182/rhythm-tutorial-godot](https://github.com/jollyroger182/rhythm-tutorial-godot) | Multi-lane rhythm game | Written guide and project for a falling-note game; Godot 4.6. |
 
 ## osu!mania Style
 
@@ -43,3 +47,5 @@ Last reviewed: 2026-12-24.
 | [NeoSpark314/BeepSaber](https://github.com/NeoSpark314/BeepSaber) | Archived Godot 3 implementation of the Beat Saber mechanic for Oculus Quest; MIT licensed. |
 | [FireEntity1/lightbound-demo](https://github.com/FireEntity1/lightbound-demo) | Stage-based rhythm platformer in which movement is bound to the light; Godot 4.4, Apache-2.0. |
 | [LSDog/dicolo](https://github.com/LSDog/dicolo) | Rhythm game played by rolling joysticks; Godot 4.2. |
+| [Project-Funk-Engine/ProjectFunkEngine](https://github.com/Project-Funk-Engine/ProjectFunkEngine) | "Midnight Riff", a rhythm roguelike built in C# as a university capstone; Godot 4.4. |
+| [Milkjuiceman/fishing-rhythm-game](https://github.com/Milkjuiceman/fishing-rhythm-game) | "Reel To The Rhythm", a 3D fishing game where catches are rhythm challenges; Godot 4.5, GPL-3.0. |

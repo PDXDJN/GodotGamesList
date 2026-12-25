@@ -2,7 +2,7 @@
 
 Godot repositories for 2D and physics-based soccer games.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Notes |
 |---|---|
@@ -17,3 +17,10 @@ Last reviewed: 2026-12-24.
 | [hanmi255/SuperSoccer](https://github.com/hanmi255/SuperSoccer) | Pixel-art soccer with one- and two-player modes and a nine-nation tournament; Godot 4.4, README in Chinese, MIT licensed. |
 | [richardschembri/GodotBasic3DFootball](https://github.com/richardschembri/GodotBasic3DFootball) | Very basic 3D football study from the Godot 3.0 era. |
 | [Rghaf/head-football](https://github.com/Rghaf/head-football) | Simple Godot 3 head-soccer game with a how-to video. |
+| [fishfolk/ballsy](https://github.com/fishfolk/ballsy) | "Fish Folk: Ballsy", five-a-side football with aquatic superpowers, inspired by Nekketsu Soccer and Mario Strikers. |
+| [heavyelementinc/dudelings-foss](https://github.com/heavyelementinc/dudelings-foss) | Open-source release of "Dudelings: Arcade Sportsball"; needs a GodotSteam build of Godot 3.6. |
+| [albertok/godot-rocket-league](https://github.com/albertok/godot-rocket-league) | Rocket League-style test of networked physics with rollback, using netfox; needs a patched Godot 4.5 build, MIT licensed. |
+| [GreenCrowDev/simple-soccer-online](https://github.com/GreenCrowDev/simple-soccer-online) | Minimal online soccer with client-side prediction and server reconciliation; Godot 4.7, MIT licensed. |
+| [smolskig/mini-soccer-game](https://github.com/smolskig/mini-soccer-game) | Small 3D soccer game made as a first Godot 3D project; Godot 3. |
+| [hectorbennett/slimey-soccer](https://github.com/hectorbennett/slimey-soccer) | Slime soccer against a friend or the computer; Godot 2. |
+| [rotexpro/Football-Manager-Project](https://github.com/rotexpro/Football-Manager-Project) | Football management game inspired by PES 2017 and Top Eleven; Godot 3, MIT licensed. |

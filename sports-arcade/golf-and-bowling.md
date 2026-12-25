@@ -2,7 +2,7 @@
 
 Godot repositories for mini-golf, 3D golf courses, and bowling.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 ## Golf
 
@@ -16,6 +16,10 @@ Last reviewed: 2026-12-24.
 | [SelfMadeSystem/UniGolf-Godot](https://github.com/SelfMadeSystem/UniGolf-Godot) | One-shot golf game based on the defunct MonoGolf; Godot 4.2, GPL-3.0. |
 | [PersoSirEduard/OculusQuest-Godot-MiniGolfGame](https://github.com/PersoSirEduard/OculusQuest-Godot-MiniGolfGame) | Mini-golf for the Oculus Quest; Godot 3. |
 | [MysticJungle/mini-golf](https://codeberg.org/MysticJungle/mini-golf) | Mini-golf game playable in the browser; Godot 4.4, hosted on Codeberg, CC0-1.0. |
+| [RobTheFiveNine/golf-jam](https://github.com/RobTheFiveNine/golf-jam) | Short mini-golf game started for the 2020 Kenney Jam; Godot 3. |
+| [Nordtwig/putterville](https://github.com/Nordtwig/putterville) | 3D minigolf with a single course and aiming controls; Godot 4.2, MIT licensed. |
+| [Mangonels/Meteor_Golf](https://github.com/Mangonels/Meteor_Golf) | Golf with a meteorite as the ball, the author's first Godot project; Godot 4.4. |
+| [AlnisS/spookart](https://github.com/AlnisS/spookart) | Lost golf balls return to haunt you while you drive a cart; Godot 3. |
 
 ## Bowling
 

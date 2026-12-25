@@ -2,7 +2,7 @@
 
 Godot repositories for kart racing, 3D track games, and Trackmania-adjacent projects.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -25,6 +25,15 @@ Last reviewed: 2026-12-24.
 | [Dechode/Open-Throttle](https://github.com/Dechode/Open-Throttle) | Rally simulation | Racing and rally simulator with wheel and force-feedback support; Godot 4.2, GPL-3.0. |
 | [Zireael07/FreeRoamRoguelikeRacerPrototype](https://github.com/Zireael07/FreeRoamRoguelikeRacerPrototype) | Free-roam racing | Godot 3.3 prototype that explores procedural roads and cities; MIT licensed. |
 | [LinuxUserGD/Solus-Stunts](https://codeberg.org/LinuxUserGD/Solus-Stunts) | 3D car racing | Multiplayer car racer with five maps; project lives under `source`, hosted on Codeberg, MIT licensed. |
+| [AgentiLoop/GoKart](https://github.com/AgentiLoop/GoKart) | Go-kart racing | Procedural tracks, drifting, and AI opponents, with everything generated from code; Godot 4.4. |
+| [99apps-id/kart-nusantara](https://github.com/99apps-id/kart-nusantara) | Kart racing | "Kart Nusantara", a comic 3D racer set on Indonesian streets; Godot 4.7, MIT licensed. |
+| [KevinVG207/GodotUmaKart](https://github.com/KevinVG207/GodotUmaKart) | Kart racing | Umamusume arcade-racer fangame with releases; Godot 4.4. |
+| [rustyameadows/national-park-racer](https://github.com/rustyameadows/national-park-racer) | Kart racing | Arcade racer with courses inspired by U.S. national parks; Godot 4.5. |
+| [HOT18594/CartSlopGP](https://github.com/HOT18594/CartSlopGP) | Shopping-cart racing | Comic kart racer with drifting and party play for eight; Godot 4.7. |
+| [ssebs/DankNooner](https://github.com/ssebs/DankNooner) | Motorcycle stunts | Free-to-play stunt racing with clutch, balance, and brake control; in development, AGPL-3.0. |
+| [mfroemmi/CyberSpeederTX](https://github.com/mfroemmi/CyberSpeederTX) | F-Zero | Futuristic racer with tracks unlocked by completing tasks; Godot 4.1, README in German. |
+| [Firet/3d-racing-game](https://github.com/Firet/3d-racing-game) | 3D racing | Racing game with its own Blender models; Godot 3.5, GPL-3.0. |
+| [mujtaba-io/race-game](https://github.com/mujtaba-io/race-game) | 3D racing | Unfinished racing game; Godot 4.2, CC0-1.0 code with separately licensed assets. |
 
 ## Tutorial Articles
 

@@ -2,7 +2,7 @@
 
 Godot repositories inspired by Super Mario — useful for movement systems, tile maps, and platformer architecture.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -23,3 +23,11 @@ Last reviewed: 2026-12-24.
 | [Brawmario/libsm64-godot](https://github.com/Brawmario/libsm64-godot) | Super Mario 64 | GDExtension addon that uses libsm64 to put Mario from the Super Mario 64 engine into Godot 4 projects; MIT licensed. |
 | [studiobool/SuperTuxWorld](https://codeberg.org/studiobool/SuperTuxWorld) | 3D platformer | Godot 4 3D platformer using SuperTux assets; active repository on Codeberg, GPL-3.0. |
 | [MysticJungle/play-maker](https://codeberg.org/MysticJungle/play-maker) | Platformer with level editor | Traditional platformer with more than 10 built-in levels, a level editor, and online level sharing; hosted on Codeberg, CC0-1.0. |
+| [skarline/smb](https://github.com/skarline/smb) | Super Mario Bros. | Work-in-progress NES clone; Godot 4.3. |
+| [Brawmario/infinite-mario-64-ever](https://github.com/Brawmario/infinite-mario-64-ever) | Super Mario 64 | Updated fork of Infinite Mario 64 that uses libsm64 on several platforms; Godot 4.3, MIT-licensed code. |
+| [aloelucidity/Super-Mario-63-Godot](https://github.com/aloelucidity/Super-Mario-63-Godot) | Super Mario 63 | Godot 4.6 project focused on Mario's movement states; MIT licensed. |
+| [meteo-dream/Mario-Forever-Storm-Engine](https://github.com/meteo-dream/Mario-Forever-Storm-Engine) | Mario Forever | Godot 3 engine for Mario Forever-style games; discontinued in favor of Thunder Engine, BSD-2-Clause. |
+| [spigbop/MarioTool](https://github.com/spigbop/MarioTool) | Super Mario All-Stars | Retro SMB engine for Godot 4.3 that uses Nintendo's assets; GPL-3.0 code. |
+| [Levrault/godot-maximilien-adventure](https://github.com/Levrault/godot-maximilien-adventure) | Super Mario | "Maximilien Adventure", a gentle platformer made for a five-year-old; Godot 3, GPL-3.0. |
+| [Levrault/margot-beatrice-adventure](https://github.com/Levrault/margot-beatrice-adventure) | Super Mario / Celeste | Short, simple platformer made for a five-year-old; Godot 3, GPL-3.0. |
+| [Jacalz/super-chameleon](https://github.com/Jacalz/super-chameleon) | Super Mario | School project about a chameleon with camouflage abilities; Godot 3, archived, GPL-3.0. |

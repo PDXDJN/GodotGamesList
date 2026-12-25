@@ -2,7 +2,7 @@
 
 Godot repositories for trivia games, quiz engines, and question-and-answer formats.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Notes |
 |---|---|
@@ -19,3 +19,5 @@ Last reviewed: 2026-12-24.
 | [FlyingFlamingo/Whos-That-Function](https://codeberg.org/FlyingFlamingo/Whos-That-Function) | Spanish-language "Who's Who"-style game about mathematical functions, made for an education project at the Universidad Politécnica de Madrid; hosted on Codeberg. |
 | [ilijaculap/terra-trivia-desktop](https://codeberg.org/ilijaculap/terra-trivia-desktop) | Flags and capitals quiz with regions, difficulty levels, and a challenge mode; Godot 4.7, GPL-3.0. Hosted on Codeberg, with a separate `terra-trivia-mobile` repository. |
 | [HexagonNico/FlagQuizGame](https://codeberg.org/HexagonNico/FlagQuizGame) | Pick a flag that fits every given rule and keep the streak going; Godot 4.6, hosted on Codeberg, Apache-2.0. |
+| [maxlvl01/quiznight](https://github.com/maxlvl01/quiznight) | Host quiz nights in which friends join from their own PCs with a code; Godot 4.7 C#. |
+| [Nathpett/Thrown-Controllers-Community-Edition](https://github.com/Nathpett/Thrown-Controllers-Community-Edition) | Local trivia game based on the Thrown Controllers game show; Godot 4.2, MIT licensed. |

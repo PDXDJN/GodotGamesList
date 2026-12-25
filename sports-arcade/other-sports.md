@@ -2,7 +2,7 @@
 
 Godot repositories for basketball, air hockey, and volleyball.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -23,3 +23,15 @@ Last reviewed: 2026-12-24.
 | [dulvui/ball2box](https://codeberg.org/dulvui/ball2box) | Ball toss | Swipe to toss a ball into a box across more than 100 levels; Godot 3, hosted on Codeberg, AGPL-3.0. |
 | [kdada/vr-table-tennis](https://github.com/kdada/vr-table-tennis) | Table tennis | Multiplayer VR table tennis made for Pico 4; Godot 4.0, MIT licensed. |
 | [MysticJungle/air-puck](https://codeberg.org/MysticJungle/air-puck) | Air hockey | Air-hockey table with match options and a win screen; Godot 4.4, hosted on Codeberg. |
+| [mbkma/pelota](https://github.com/mbkma/pelota) | Tennis | Free 3D tennis against the computer or a friend on the same screen; Godot 4.8, GPL-3.0. |
+| [foreandr/volleyball](https://github.com/foreandr/volleyball) | Volleyball | 2v2 simulation with practice drills and a career mode; Godot 4.6. |
+| [JJamesWWang/Slime-Volleyball-Godot](https://github.com/JJamesWWang/Slime-Volleyball-Godot) | Slime Volleyball | Supports up to four players; Godot 3. |
+| [manuu1311/AirHockey](https://github.com/manuu1311/AirHockey) | Air hockey | Browser-playable game that doubles as a reinforcement-learning playground; Godot 4, MIT licensed. |
+| [excelsi0r/IceHockeyArcade](https://github.com/excelsi0r/IceHockeyArcade) | Ice hockey | 2D prototype inspired by tabletop ice-hockey arcade machines. |
+| [AaronWizard/HockeyWithoutLimits](https://github.com/AaronWizard/HockeyWithoutLimits) | Hockey | Small 2018 hockey game; Godot 3.0, MIT licensed. |
+| [Titanium-Lung/basketpong](https://github.com/Titanium-Lung/basketpong) | Basketball / Pong | Run, throw the ball at the opposing wall, and block with a paddle; Godot 4.4. |
+| [Parasaran-Python/cricket](https://github.com/Parasaran-Python/cricket) | Cricket | Paddle-style game in which every hit with the bat scores a run; Godot 4.4. |
+| [wi-apps/3D-Sledding](https://github.com/wi-apps/3D-Sledding) | Sledding | Complete 3D sledding game released on Google Play; Godot 3, MIT licensed. |
+| [SleepingColossus/ski-or-perish-godot](https://github.com/SleepingColossus/ski-or-perish-godot) | Skiing | Endless downhill run that keeps getting harder; Godot 4, archived, BSD-3-Clause. |
+| [DeerTears/KinematicBoarder](https://github.com/DeerTears/KinematicBoarder) | Snowboarding | Early attempt at an arcade snowboard racer; Godot 3. |
+| [tutasmaster/skateboard](https://github.com/tutasmaster/skateboard) | Tony Hawk's Pro Skater | Physics learning project with a skatepark and rails; Godot 4.4. |

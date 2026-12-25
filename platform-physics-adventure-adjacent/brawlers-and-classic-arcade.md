@@ -2,7 +2,7 @@
 
 Godot repositories for beat-'em-up games and classic Atari-era arcade platformers.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 ## Beat-'em-ups and Classic Single-Screen
 
@@ -30,3 +30,11 @@ Last reviewed: 2026-12-24.
 | [jaerrib/wightwatch_keep](https://codeberg.org/jaerrib/wightwatch_keep) | Castlevania / Adventures of Lolo | Finished single-screen platformer in an NES-era style; Godot 4.7, hosted on Codeberg, GPL-3.0. |
 | [jaerrib/wk2](https://codeberg.org/jaerrib/wk2) | Castlevania II: Simon's Quest | In-development sequel to Wightwatch Keep that adds exploration; Godot 4.7, hosted on Codeberg, GPL-3.0. |
 | [al2f/umbrella](https://codeberg.org/al2f/umbrella) | Metroidvania | Spare-time project with save points, vine climbing, and gliding with an umbrella; Godot 3, hosted on Codeberg, MIT licensed. |
+| [GianImpr/Castlevania-Remnants-of-Darkness](https://github.com/GianImpr/Castlevania-Remnants-of-Darkness) | Castlevania | Source code of an in-progress fangame meant to become a full game; Godot 4.7. |
+| [Algorithmus/DiasporicCrypt](https://github.com/Algorithmus/DiasporicCrypt) | Castlevania | "The Diasporic Crypt" demo; Godot 3.0, GPL-3.0. Archived here, with development moved to GitLab. |
+| [wheafun/bread-adventure](https://github.com/wheafun/bread-adventure) | Metroidvania | Godot 4.5 game; Apache-2.0. |
+| [Nartynka/Metroidvania](https://github.com/Nartynka/Metroidvania) | Metroidvania | Black-and-white "1-bit" game with a boss and several enemy types; Godot 3. |
+| [gmuGADIG/chromatica](https://github.com/gmuGADIG/chromatica) | Metroidvania | Color-themed student club project with several enemy types and its own song editor; Godot 4.7. |
+| [AshVXmc/ReonixeDungeons](https://github.com/AshVXmc/ReonixeDungeons) | Metroidvania | Pixel-art hack-and-slash platformer with RPG elements; Godot 3, MIT licensed. |
+| [abnermtj/Cheruton](https://github.com/abnermtj/Cheruton) | Action RPG platformer | University project with a hand-made pixel-art world; Godot 3.2, GPL-3.0. |
+| [Remruts/Paralunar_GameOff](https://github.com/Remruts/Paralunar_GameOff) | Action platformer | "Paralunar", a Moon-set sequel to Inkorporeal that placed second overall in GitHub Game Off 2020; Godot 3.2, non-commercial terms. |

@@ -2,7 +2,7 @@
 
 Godot repositories for Whack-a-Mole, target-tapping, and other reaction-speed challenges.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -22,3 +22,8 @@ Last reviewed: 2026-12-24.
 | [Nokorpo/LibreAim](https://codeberg.org/Nokorpo/LibreAim) | Aim trainer | Customizable, lightweight first-person aim trainer for Godot 4; hosted on Codeberg, GPL-3.0. |
 | [MysticJungle/falling-maze](https://codeberg.org/MysticJungle/falling-maze) | Mouse maze | Guide the mouse through a falling maze, with a level editor; Godot 4.6, hosted on Codeberg, CC0-1.0. |
 | [grafcube/sky-collector](https://codeberg.org/grafcube/sky-collector) | Catching game | Catch as many falling objects as you can before time runs out; Godot 4.1, archived on Codeberg, AGPL-3.0. |
+| [erkkon/OpenAimTrainer](https://github.com/erkkon/OpenAimTrainer) | Aim trainer | Free trainer for 2D and 3D games; Godot 4.5, Apache-2.0. |
+| [aelumiya/Mobile-FPS-Aim-Trainer](https://github.com/aelumiya/Mobile-FPS-Aim-Trainer) | Aim Lab | Gridshot-style trainer for mobile and PC; Godot 4.5, MIT licensed. |
+| [idoraz1/ValTrainer](https://github.com/idoraz1/ValTrainer) | Aim trainer | Windows trainer that imports VALORANT sensitivity, crosshair, and keybinds; Godot C#, GPL-3.0. |
+| [ahmadhayyan/project-aim](https://github.com/ahmadhayyan/project-aim) | Aim trainer | Lightweight trainer that saves your best session; Godot 3, MIT licensed. |
+| [EmilienLeroy/FallingSquare](https://github.com/EmilienLeroy/FallingSquare) | Tap reflexes | Touch random squares before everything explodes; Godot 3, MIT licensed. |

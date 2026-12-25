@@ -2,7 +2,7 @@
 
 Godot repositories inspired by classic Sonic — useful for momentum physics, loop-de-loop movement, and high-speed character controllers.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -20,3 +20,6 @@ Last reviewed: 2026-12-24.
 | [DarkD04/Melody-Framework](https://github.com/DarkD04/Melody-Framework) | Classic Sonic | Godot 4.3 framework with 360-degree movement based on the Sonic Physics Guide; MIT licensed. |
 | [Gemini0/sonic-petal-panic](https://codeberg.org/Gemini0/sonic-petal-panic) | Sonic the Hedgehog | Team-made Sonic fangame for Godot 4.7; hosted on Codeberg, MIT licensed. |
 | [AeriaVelocity/Sonic-ReVe](https://codeberg.org/AeriaVelocity/Sonic-ReVe) | Sonic the Hedgehog | "Sonic: Renewed Velocity", a 2D fangame focused on momentum with an unusual control style; Godot 4.7, hosted on Codeberg, GPL-3.0. |
+| [Techokami/SonicWorldsNext](https://github.com/Techokami/SonicWorldsNext) | Sonic Worlds Delta | Framework and successor to Sonic Worlds Delta for making classic-style Sonic games; Godot 4.3, MIT licensed. |
+| [marmitoTH/GoSonic2D](https://github.com/marmitoTH/GoSonic2D) | Classic Sonic | Godot 3 project with Sonic physics, rings, shields, springs, and monitors. |
+| [Sslaxx/Sonic_Outbreak](https://github.com/Sslaxx/Sonic_Outbreak) | Sonic the Hedgehog | 2D fangame; Godot 3.0, archived. |

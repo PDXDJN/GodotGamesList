@@ -2,7 +2,7 @@
 
 Godot repositories for Road Rash combat racing, Hill Climb, OutRun-style, and endless road games.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -19,3 +19,9 @@ Last reviewed: 2026-12-24.
 | [unfa/SNMD](https://codeberg.org/unfa/SNMD) | Marble racing | "Super Nuclear Marble Deluxe", a single-player physics-based racer; hosted on Codeberg. |
 | [LinuxUserGD/Solus-Sideway](https://codeberg.org/LinuxUserGD/Solus-Sideway) | 2.5D racing | Small 2.5D car racer with checkpoints; Godot 4.5, hosted on Codeberg, MIT licensed. |
 | [silverweed/dr1ft](https://codeberg.org/silverweed/dr1ft) | Initial D | Small driving game with traffic and a high score, made in a few hours; hosted on Codeberg. |
+| [nicolasbize/roadkill](https://github.com/nicolasbize/roadkill) | Road Rash | Pseudo-3D racing and fighting game made for LOWREZJAM 2026; Godot 4.7. |
+| [henriquerochars/neon-drift](https://github.com/henriquerochars/neon-drift) | OutRun-style | Synthwave pseudo-3D racer with five cars and online rooms for eight players; Godot 4.7, MIT-licensed code. |
+| [Miziziziz/Vibracer](https://github.com/Miziziziz/Vibracer) | Racing by touch | Experimental racer played through controller vibration; Godot 3, MIT licensed. |
+| [WheelOfPython/Hill_Climb_in_Godot](https://github.com/WheelOfPython/Hill_Climb_in_Godot) | Hill Climb Racing | Small Godot 3.1 study of the game's 2D physics; MIT licensed. |
+| [IcterusGames/HillRacing43](https://github.com/IcterusGames/HillRacing43) | Hill Climb Racing | Demo of Godot 4.3's Parallax2D; MIT licensed. |
+| [alvariusgames/bearcycle](https://github.com/alvariusgames/bearcycle) | Motorcycle platformer | Basic motorbike physics from a racing platformer released on Steam, not the full game; Godot 3 C#, MIT licensed. |

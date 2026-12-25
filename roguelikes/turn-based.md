@@ -2,7 +2,7 @@
 
 Godot repositories for grid-based, turn-by-turn roguelikes in the tradition of NetHack, Dungeon Crawl Stone Soup, and classic RL games.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 ## Playable Games
 
@@ -19,6 +19,8 @@ Last reviewed: 2026-12-24.
 | [Bozar/the-life-of-a-government-clerk](https://github.com/Bozar/the-life-of-a-government-clerk) | Turn-based roguelike with a wiki and an itch.io release; Godot 4.4, MIT licensed. |
 | [hujizhou35-cmd/pixel-pathfinder](https://github.com/hujizhou35-cmd/pixel-pathfinder) | Turn-based pixel roguelite with route maps, equipment builds, and escalating loops; Godot 4.3, README in Chinese, MIT licensed. |
 | [cyberfilth/Ashgard-Keep](https://github.com/cyberfilth/Ashgard-Keep) | Work-in-progress roguelike in the pre-Godot 3 `engine.cfg` project format; MIT licensed. |
+| [lewiji/SatiRogue](https://github.com/lewiji/SatiRogue) | Turn-based dungeon-crawler RPG in C# with an entity-component system; Godot 3, MIT licensed. |
+| [Bozar/GhostInTheSwamp](https://github.com/Bozar/GhostInTheSwamp) | Coffee-break roguelike with rounds of 5 to 10 minutes; Godot 3, MIT licensed. |
 
 ## Tutorials and Learning References
 
@@ -28,6 +30,7 @@ Last reviewed: 2026-12-24.
 | [SelinaDev/Godot-Roguelike-Tutorial](https://github.com/SelinaDev/Godot-Roguelike-Tutorial) | "Yet Another Roguelike Tutorial" with written blog posts covering setup, entity creation, dungeon generation, FOV, enemies, combat, UI, items/inventory, and save/load. |
 | [YeOldeDM/godot-roguelike-tutorial](https://github.com/YeOldeDM/godot-roguelike-tutorial) | Devlog/tutorial series covering creation of a roguelike in the style of Dungeon Crawl Stone Soup in the Godot engine. |
 | [Bozar/godot-4-roguelike-tutorial](https://github.com/Bozar/godot-4-roguelike-tutorial) | Turn-based roguelike tutorial specifically targeting Godot 4 and GDScript. |
+| [theshaggydev/unto-deepest-depths-prototype](https://github.com/theshaggydev/unto-deepest-depths-prototype) | Early prototype of a turn-based game loop, shared as a learning example; Godot 4.2, MIT licensed. |
 
 ## Algorithms and Components
 

@@ -2,7 +2,7 @@
 
 Godot repositories for Minesweeper, Sudoku, 2048, sliding puzzles, and other deduction-based games.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 ## Minesweeper
 
@@ -16,6 +16,7 @@ Last reviewed: 2026-12-24.
 | [Awfyboy/Minesweeper](https://github.com/Awfyboy/Minesweeper) | Godot 4.3 example of using arrays and recursion for a tile grid; MIT licensed. |
 | [russs123/minesweeper_tut](https://github.com/russs123/minesweeper_tut) | Godot 4.1 tutorial project; MIT licensed. |
 | [Alzager/4D-Minesweeper-Archived](https://github.com/Alzager/4D-Minesweeper-Archived) | Archived four-dimensional Minesweeper; MPL-2.0. |
+| [SleepingColossus/minesweeper](https://github.com/SleepingColossus/minesweeper) | Classic Minesweeper in C# for Godot 3.5, playable in the browser; archived, BSD-3-Clause. |
 
 ## Sudoku
 
@@ -27,6 +28,7 @@ Last reviewed: 2026-12-24.
 | [ba6ul/Sudooku](https://github.com/ba6ul/Sudooku) | Godot 4.6 Sudoku with a puzzle generator, hints, and a mobile-oriented UI; GPL-3.0. |
 | [dudozermaks/gudoku](https://github.com/dudozermaks/gudoku) | Sudoku-solving app with keyboard shortcuts; Godot 4.1, MIT licensed. |
 | [rmarine/Sudoku](https://codeberg.org/rmarine/Sudoku) | GDScript Sudoku with a web scene and unit and integration tests; hosted on Codeberg, MIT licensed. |
+| [vivisuke/GodotSudoku](https://github.com/vivisuke/GodotSudoku) | Sudoku puzzle game for Godot; MIT licensed. |
 
 ## 2048 and Sliding Puzzles
 
@@ -39,6 +41,9 @@ Last reviewed: 2026-12-24.
 | [mistertaftcreates/Godot_2048](https://github.com/mistertaftcreates/Godot_2048) | 2048 | Work-in-progress Godot 3 version. |
 | [bocai-bca/0x800](https://github.com/bocai-bca/0x800) | 2048 | Archived hexadecimal variant; README in Chinese, MIT licensed. |
 | [MaerchenfeeimGarten/2048Newton](https://codeberg.org/MaerchenfeeimGarten/2048Newton) | 2048 | Physics version that merges numbered balls; Godot 2.1, browser build, README in German, hosted on Codeberg, AGPL-3.0. |
+| [space-jellyfish/2048isyou](https://github.com/space-jellyfish/2048isyou) | 2048 / Baba Is You | Unfinished mix of 2048 with other puzzle games and pathfinding; Godot 4.4. |
+| [JonathanSchmalhofer/GodotClassic2048](https://github.com/JonathanSchmalhofer/GodotClassic2048) | 2048 | Classic version with swipe input; Godot 3. |
+| [VincentSchmid/2048_godot](https://github.com/VincentSchmid/2048_godot) | 2048 | Mobile version with unlimited undo; Godot 4.1. |
 
 ## Nonograms and Picross
 

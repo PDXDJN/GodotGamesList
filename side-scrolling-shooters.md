@@ -2,7 +2,7 @@
 
 Godot repositories for Contra-like run-and-gun games, Metal Slug-style projects, Defender-style horizontal shooters, and nearby side-scrolling shoot-'em-up references.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 ## Run-and-Gun and Platform Shooters
 
@@ -25,6 +25,14 @@ Last reviewed: 2026-12-24.
 | [xingyuliu586-tech/steel-breakout-frontline](https://github.com/xingyuliu586-tech/steel-breakout-frontline) | Military run-and-gun | Two-level Godot 4.6 pixel-art demo with mouse aiming and a browser build; README in Chinese. |
 | [wimpysworld/little-spy](https://github.com/wimpysworld/little-spy) | Action platformer | Godot 3 infiltration game about grabbing intelligence and reaching the helicopter; MIT licensed. |
 | [Gemini0/bassline](https://codeberg.org/Gemini0/bassline) | Mega Man | Fangame starring Bass and Copy Robot, moved from Sega Genesis to Godot; hosted on Codeberg, MIT licensed. |
+| [Calinou/platshoot](https://github.com/Calinou/platshoot) | Side-scrolling shooter | "Platshoot", a free 2D shooter with levels and credits to spend; its port to Godot 3.2 is unfinished. |
+| [Ma7moudEGY/cuphead-like-game](https://github.com/Ma7moudEGY/cuphead-like-game) | Cuphead | Godot 4.3 project with locked eight-way aiming, dashes, and a state-machine player. |
+| [kiwijuice56/houndroid](https://github.com/kiwijuice56/houndroid) | Mega Man | Work-in-progress platform shooter for mobile; Godot 3. |
+| [KOBUGE-Games/moon-dragoon](https://github.com/KOBUGE-Games/moon-dragoon) | Low-gravity shooter | "Moon Dragoon", made in two weeks for GitHub Game Off 2020; Godot 3, MIT licensed. |
+| [UVGDClub/OMega_Man](https://github.com/UVGDClub/OMega_Man) | Mega Man | Student club clone with Robot Masters designed by separate teams; Godot 4.5, GPL-3.0. |
+| [Hairic95/Destroy-the-Lizard-Guys](https://github.com/Hairic95/Destroy-the-Lizard-Guys) | Metal Slug | Open-source clone for Godot 3; MIT licensed. |
+| [elenakrittik/Dinos](https://github.com/elenakrittik/Dinos) | Platform shooter | Single-player and multiplayer 2D platform shooter; Godot 3, MIT licensed. |
+| [vikram3/system77-prototype](https://github.com/vikram3/system77-prototype) | Platform shooter | 2D platform-shooter prototype; Godot 4.1, MIT licensed. |
 
 ## Defender-Style and Horizontal Shooters
 
