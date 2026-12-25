@@ -2,7 +2,7 @@
 
 A curated index of open-source Godot projects that remake, clone, pay tribute to, or closely study classic arcade and arcade-adjacent games.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 ## Scope
 
@@ -47,6 +47,7 @@ Not included:
 | [Side-scrolling shooters](side-scrolling-shooters.md) | Contra-like run-and-gun games, Metal Slug-style projects, Defender-style horizontal shooters, and adjacent shmup references. |
 | [Fighting games](fighting-games.md) | Versus fighters, arena/platform fighters, Double Dragon and Mortal Kombat-style projects, beat-'em-ups, and fighting-game tooling. |
 | [Skill and knowledge games](skill-knowledge-games.md) | Trivia, quiz, memory, word puzzles, Minesweeper, Sudoku, Wordle, typing, and reaction-speed games. |
+| [Board and card games](board-card-games.md) | Chess, shogi, solitaire, FreeCell, mahjong, and tic-tac-toe. |
 | [GTA-style and top-down open world](gta-style-open-world.md) | GTA1/GTA2-style Godot projects, GTA III in Godot/Redot (OpenLiberty), GTA1 C++ references (Carnage3D, GTAViewer), and Godot 4 overhead-car and top-down-shooter components. |
 | [Scrolling shoot-'em-ups](scrolling-shmups.md) | R-Type/Gradius horizontal shmups, 1942/Raiden/Touhou vertical shooters, and bullet-hell games and engines. |
 | [Racing games](racing-games.md) | Top-down 2D racing, kart and 3D racing, Road Rash combat racing, Hill Climb, and endless road games. |

@@ -986,6 +986,7 @@ Core loop: answer, remember, match, deduce, type, or react.
 | Reference page | Scope |
 |---|---|
 | [Skill and knowledge games](skill-knowledge-games.md) | Trivia/quiz, memory/pattern, word/typing, logic/sudoku/2048, and reaction/reflex microgames. |
+| [Board and card games](board-card-games.md) | Chess, shogi, solitaire, FreeCell, mahjong, and tic-tac-toe. |
 
 Related archetypes: [Racing Games](#8-racing-games), [Survival / Endurance Games](#16-survival--endurance-games), [Roguelikes and Roguelites](#23-roguelikes-and-roguelites)
 
