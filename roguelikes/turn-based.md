@@ -21,6 +21,7 @@ Last reviewed: 2026-12-25.
 | [cyberfilth/Ashgard-Keep](https://github.com/cyberfilth/Ashgard-Keep) | Work-in-progress roguelike in the pre-Godot 3 `engine.cfg` project format; MIT licensed. |
 | [lewiji/SatiRogue](https://github.com/lewiji/SatiRogue) | Turn-based dungeon-crawler RPG in C# with an entity-component system; Godot 3, MIT licensed. |
 | [Bozar/GhostInTheSwamp](https://github.com/Bozar/GhostInTheSwamp) | Coffee-break roguelike with rounds of 5 to 10 minutes; Godot 3, MIT licensed. |
+| [LibreTen/roguelike](https://codeberg.org/LibreTen/roguelike) | Small roguelike with items, status effects, stairs, and a wait command; Godot 3. |
 
 ## Tutorials and Learning References
 

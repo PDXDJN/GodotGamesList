@@ -21,6 +21,5 @@ Last reviewed: 2026-12-25.
 | [minkieyume/touhou-godot-stg-template](https://github.com/minkieyume/touhou-godot-stg-template) | Touhou | Godot 4.0 template with bosses, spell cards, lasers, and scoring; README in Chinese, MIT licensed. |
 | [ikostan/SkyLockAssault](https://github.com/ikostan/SkyLockAssault) | 1942-style air combat | Fly a P-38 while managing fuel and speed; early browser game for Godot 4.7. |
 | [djglxxii/LastHorizon](https://github.com/djglxxii/LastHorizon) | Roguelite shmup | Defend a planet through faction-themed stages with bosses; Godot 4.6. |
-| [zhangyg2007/FlyingTigers1945](https://github.com/zhangyg2007/FlyingTigers1945) | World War II shmup | "Flying Tigers 1945", a portrait vertical shooter; Godot 4.7, README in Chinese. |
 | [fpaivabr/RiverRaidRemake](https://github.com/fpaivabr/RiverRaidRemake) | River Raid | Remake of the Atari 2600 game; Godot 4.3, README in Portuguese. |
 | [KyzonP/into-the-abyss](https://github.com/KyzonP/into-the-abyss) | River Raid | 20 Games Challenge remake playable on itch.io; Godot 4.5, MIT licensed. |

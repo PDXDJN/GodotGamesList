@@ -17,6 +17,8 @@ Last reviewed: 2026-12-25.
 | [russs123/minesweeper_tut](https://github.com/russs123/minesweeper_tut) | Godot 4.1 tutorial project; MIT licensed. |
 | [Alzager/4D-Minesweeper-Archived](https://github.com/Alzager/4D-Minesweeper-Archived) | Archived four-dimensional Minesweeper; MPL-2.0. |
 | [SleepingColossus/minesweeper](https://github.com/SleepingColossus/minesweeper) | Classic Minesweeper in C# for Godot 3.5, playable in the browser; archived, BSD-3-Clause. |
+| [Krixec/IED-FDroid](https://codeberg.org/Krixec/IED-FDroid) | "(I)mprovised (E)xplosive (D)evice", a 3D Minesweeper for Android on F-Droid; Godot 4.3, MIT licensed. |
+| [lafresita/voltorb-flip-godot](https://codeberg.org/lafresita/voltorb-flip-godot) | Small version of Voltorb Flip, the Minesweeper-like Pokémon minigame; Godot 4.2. |
 
 ## Sudoku
 

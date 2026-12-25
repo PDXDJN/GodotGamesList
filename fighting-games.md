@@ -58,6 +58,8 @@ Last reviewed: 2026-12-25.
 | [zees-games/mg-smash-copter](https://github.com/zees-games/mg-smash-copter) | Party arena | Multiplayer 3D minigame in which a cannon knocks teams off balancing platforms; Godot 4.7, MIT licensed. |
 | [IndieQuest/GodogFightSimple](https://github.com/IndieQuest/GodogFightSimple) | Fighting game | Finished project from a tutorial series on making a simple fighting game; Godot 3. |
 | [bitten-sweet-studio/paper-duel](https://github.com/bitten-sweet-studio/paper-duel) | Bullet-hell duel | Two-player top-down duel in which you keep attaching weapons to your character; Godot Wild Jam 53 entry. |
+| [nameless_capybaras/UFD-V](https://codeberg.org/nameless_capybaras/UFD-V) | Party arena | Early 2D multiplayer prototype aiming for custom rules, maps, characters, and weapons; Godot 4.4, AGPL-3.0. |
+| [stormyyy/pew-pew-io](https://codeberg.org/stormyyy/pew-pew-io) | Counter-Strike | Alpha 2D multiplayer shooter with releases; Godot 4.3, GPL-3.0. |
 
 ## Beat-'Em-Ups and Brawlers
 

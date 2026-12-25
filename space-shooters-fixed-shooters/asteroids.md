@@ -2,7 +2,7 @@
 
 Godot repositories for Asteroids clones and inertia-based space shooters.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -22,3 +22,5 @@ Last reviewed: 2026-12-24.
 | [KaanAlpar/asteroids_tutorial](https://github.com/KaanAlpar/asteroids_tutorial) | Asteroids | Godot 4.0 tutorial project. |
 | [godotrecipes/asteroids_physics](https://github.com/godotrecipes/asteroids_physics) | Asteroids | Companion project for the KidsCanCode tutorial on Asteroids-style RigidBody2D movement; MIT licensed. |
 | [lucasericsson222/AsteroidsMultiplayerNetworking](https://github.com/lucasericsson222/AsteroidsMultiplayerNetworking) | Asteroids | Godot 3 multiplayer variant where players grab asteroids and throw them at each other. |
+| [adamalbu/at-the-edge-of-the-inner-system](https://codeberg.org/adamalbu/at-the-edge-of-the-inner-system) | Asteroid mining | Drill asteroids without crashing and buy ship upgrades between runs; Godot 4.6, MIT licensed. |
+| [CryptoJones/XSpaceWar-AI](https://github.com/CryptoJones/XSpaceWar-AI) | Spacewar! | Networked space fighter with Newtonian physics, AI, and LAN or internet play; Godot 4.6, Apache-2.0. |

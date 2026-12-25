@@ -2,7 +2,7 @@
 
 Godot repositories for Breakout, Arkanoid, and brick-breaking arcade games.
 
-Last reviewed: 2026-12-24.
+Last reviewed: 2026-12-25.
 
 | Repository | Inspired by | Notes |
 |---|---|---|
@@ -21,3 +21,4 @@ Last reviewed: 2026-12-24.
 | [exts/godot3-breakout](https://github.com/exts/godot3-breakout) | Breakout | Breakout written in C# for Godot 3. |
 | [shermy99/06-Juicy-Breakout](https://github.com/shermy99/06-Juicy-Breakout) | Breakout | Exercise project for adding "juice" to a plain brick breaker, based on the "Juice it or Lose it" talk; MIT licensed. |
 | [Hache0099/touhou-pong](https://codeberg.org/Hache0099/touhou-pong) | Touhou: Highly Responsive to Prayers | Small Godot 3 prototype of the first Touhou game's ball-and-tile play; description in Spanish, hosted on Codeberg. |
+| [nikohonu/mind-break-out](https://codeberg.org/nikohonu/mind-break-out) | Breakout | Very small two-script version; Godot 3, GPL-3.0. |

@@ -33,3 +33,4 @@ Last reviewed: 2026-12-25.
 | [eh-jogos/EscapeFromTheCosmicAbyss](https://github.com/eh-jogos/EscapeFromTheCosmicAbyss) | Flappy Bird-style runner | Jetpack escape with dashing, shooting, and story, arcade, and speedrun modes; Godot 4.4. |
 | [fedibaklouti/The-Curse-of-The-Ancients](https://github.com/fedibaklouti/The-Curse-of-The-Ancients) | Runner shooter | Infinite runner and shoot-'em-up set in an Egyptian tomb; Godot 3. |
 | [patryk1303/gd-runner](https://github.com/patryk1303/gd-runner) | Geometry Dash | Early recreation attempt for Godot 3. |
+| [stormyyy/gd-clone](https://codeberg.org/stormyyy/gd-clone) | Geometry Dash | Small clone with several levels and a level select; Godot 4.1, MIT licensed. |

@@ -41,6 +41,9 @@ Last reviewed: 2026-12-25.
 | [imitatehappiness/GDLastOfTheSurvivors](https://github.com/imitatehappiness/GDLastOfTheSurvivors) | Top-down survival game with roguelite upgrades against hordes of monsters. |
 | [KotgeDev/Neuro-Adventures](https://github.com/KotgeDev/Neuro-Adventures) | Survivors-like fangame set in the Neuroverse; Godot 4.4, MIT licensed. |
 | [Valks-Games/AvoidTheEnemies](https://github.com/Valks-Games/AvoidTheEnemies) | Learning project inspired by Vampire Survivors and Halls of Torment; Godot 4.1 C#, archived, MIT licensed. |
+| [paperweights/abyss-gd](https://codeberg.org/paperweights/abyss-gd) | Top-down survivors roguelike with waves, buffs, and items; Godot 4.1. |
+| [paulojbleitao/dungeon-crawler](https://codeberg.org/paulojbleitao/dungeon-crawler) | Dungeon crawler with spell minigames, inspired by old computer RPGs and WarioWare; Godot 4.4. |
+| [B4rc1/spear-dungeon](https://codeberg.org/B4rc1/spear-dungeon) | Top-down combat project with a bow, spear, and sword against zombies; Godot 3. |
 
 ## Deckbuilders and Card Roguelites
 

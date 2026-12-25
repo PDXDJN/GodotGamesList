@@ -33,6 +33,7 @@ Last reviewed: 2026-12-25.
 | [Hairic95/Destroy-the-Lizard-Guys](https://github.com/Hairic95/Destroy-the-Lizard-Guys) | Metal Slug | Open-source clone for Godot 3; MIT licensed. |
 | [elenakrittik/Dinos](https://github.com/elenakrittik/Dinos) | Platform shooter | Single-player and multiplayer 2D platform shooter; Godot 3, MIT licensed. |
 | [vikram3/system77-prototype](https://github.com/vikram3/system77-prototype) | Platform shooter | 2D platform-shooter prototype; Godot 4.1, MIT licensed. |
+| [paulojbleitao/metal-slug-like](https://codeberg.org/paulojbleitao/metal-slug-like) | Metal Slug | Small prototype that adds a parry; Godot 4.3. |
 
 ## Defender-Style and Horizontal Shooters
 

@@ -34,6 +34,7 @@ Last reviewed: 2026-12-25.
 | [mfroemmi/CyberSpeederTX](https://github.com/mfroemmi/CyberSpeederTX) | F-Zero | Futuristic racer with tracks unlocked by completing tasks; Godot 4.1, README in German. |
 | [Firet/3d-racing-game](https://github.com/Firet/3d-racing-game) | 3D racing | Racing game with its own Blender models; Godot 3.5, GPL-3.0. |
 | [mujtaba-io/race-game](https://github.com/mujtaba-io/race-game) | 3D racing | Unfinished racing game; Godot 4.2, CC0-1.0 code with separately licensed assets. |
+| [Juankz/the-last-one-wins-game](https://codeberg.org/Juankz/the-last-one-wins-game) | Reverse racing | The last racer to finish wins; Linux Game Jam 2023 entry, Godot 3.5, MPL-2.0 code. |
 
 ## Tutorial Articles
 

@@ -36,6 +36,7 @@ Last reviewed: 2026-12-25.
 | [siembra1978/tux-typing-plus](https://github.com/siembra1978/tux-typing-plus) | Modern reimagining of the educational classic Tux Typing; Godot 4.7, GPL-2.0. |
 | [erik-lance/Simons-Day](https://github.com/erik-lance/Simons-Day) | Typing game about anxiety with opponents and a free-play mode, made for Honest Jam IV; Godot 3. |
 | [Jade-Origami/Slow-News-Day](https://github.com/Jade-Origami/Slow-News-Day) | Roguelike typing game in which you write newspaper headlines; Godot 4.7, MIT licensed. |
+| [rafameou/typer](https://codeberg.org/rafameou/typer) | Teaches typing with the correct fingers, made as a university project and playable in the browser; Godot 4.7, GPL-3.0. |
 
 ## Flashcards and Knowledge Review
 
@@ -46,3 +47,4 @@ Last reviewed: 2026-12-25.
 | [bkf2020/gamc](https://codeberg.org/bkf2020/gamc) | RPG-style game for practicing AMC math-contest problems; Godot 3, hosted on Codeberg, Apache-2.0. |
 | [git-learning-game/oh-my-git](https://github.com/git-learning-game/oh-my-git) | "Oh My Git!", a card-based game for learning Git with builds for three desktop systems; Godot 3. |
 | [acs/numbers_attack](https://github.com/acs/numbers_attack) | Educational 2D game about numbers with an Android version; Godot 3, Apache-2.0. |
+| [n0toose/Bitwijz](https://codeberg.org/n0toose/Bitwijz) | Timed practice at converting hexadecimal numbers to binary; Godot 3, BSD-3-Clause code. |

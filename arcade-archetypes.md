@@ -157,6 +157,12 @@ Subtypes: single-screen platformer, scrolling platformer, action platformer.
 | [telmotrooper/squash-the-creeps](https://github.com/telmotrooper/squash-the-creeps) | 3D platformer | Play a squid-like creature that squashes enemies, based on Godot's 3D tutorial game; Godot 4.8. |
 | [amorykiet/Fansipan](https://github.com/amorykiet/Fansipan) | Celeste | Low-resolution fangame made solo in three weeks; Godot 4.4. |
 | [o7Moon/mini-celeste](https://github.com/o7Moon/mini-celeste) | Celeste | 64x64 demake made for a demake jam; Godot 3. |
+| [endercat-studios/pog-dog-simulator](https://codeberg.org/endercat-studios/pog-dog-simulator) | 2D platformer | Bosco the dog collects chips and unlocks power-ups and abilities; Godot 3, MIT licensed. |
+| [LibreTen/BlobCube](https://codeberg.org/LibreTen/BlobCube) | Room-rotating platformer | A slime turns whole rooms and finds keys inside a giant cube; Godot 3, GPL-3.0. |
+| [LibreTen/CatsHaveMoreThan9Rewinds](https://codeberg.org/LibreTen/CatsHaveMoreThan9Rewinds) | Rewind platformer | Platformer with a rewind button, a jetpack, and no-gravity areas; Godot 3, GPL-3.0. |
+| [LibreTen/BlobAndFriends](https://codeberg.org/LibreTen/BlobAndFriends) | Puzzle platformer | Platformer with throwing, pressure plates, and caged eggs; Godot 3, GPL-3.0. |
+| [tomkoid/platformer](https://codeberg.org/tomkoid/platformer) | 2D platformer | Simple platformer project; Godot 4.1, MIT licensed. |
+| [tomkoid/brackeys_game_jam_202502](https://codeberg.org/tomkoid/brackeys_game_jam_202502) | Gambling platformer | Brackeys Game Jam project with coins, slot machines, and timed effects; Godot 4.4. |
 
 ## 5. Beat 'Em Ups / Brawlers
 
@@ -260,6 +266,8 @@ Design DNA: checkpoints, time extensions, drifting, cabinet controls.
 | [Zylann/marbles](https://github.com/Zylann/marbles) | Marble racing | Sandbox for building tracks that sheep roll through; made for Isolation Game Jam 2019, Godot 3. |
 | [timower/KwadSim](https://github.com/timower/KwadSim) | Drone racing | Racing and freestyle drone simulator; Godot 3.2, GPL-3.0. |
 | [team-godog/NGJ2023_Godog](https://github.com/team-godog/NGJ2023_Godog) | Sled-dog racing | Sámi-inspired sled-dog adventure from Nordic Game Jam 2023; Godot 4.0, MIT licensed. |
+| [maksu/Moped-Turn-Malfunction](https://codeberg.org/maksu/Moped-Turn-Malfunction) | Hover-moped driving | Keep a faulty flying moped charged by passing through rings; Godot Wild Jam 60 entry, Godot 4.1, MIT licensed. |
+| [AdrianneJupi/InconvenientConveyance](https://codeberg.org/AdrianneJupi/InconvenientConveyance) | Truck delivery | Ludum Dare game about hauling up to three trailers to houses against a timer; Godot 3. |
 
 ## 9. Sports Arcade Games
 
@@ -331,6 +339,8 @@ Design DNA: combos, chains, garbage blocks, escalating tempo.
 | [ligen131/equal_to_p](https://github.com/ligen131/equal_to_p) | Boolean logic puzzle | "Equal to P", a Global Game Jam 2024 project that later got a Steam page; Godot 4.3, GPL-3.0. |
 | [Izook/knotris](https://github.com/Izook/knotris) | Knot-tile puzzle | Tile game for studying knot mosaics, from an undergraduate research project; Godot 3, MIT licensed. |
 | [DanielKilgallon/Tanks-N-Switches](https://github.com/DanielKilgallon/Tanks-N-Switches) | Tank puzzle | Find four switches in every level; Godot 3, playable in the browser. |
+| [rikled/couch-and-cookies](https://codeberg.org/rikled/couch-and-cookies) | Line-drawing physics puzzle | Draw strokes that guide Floppy to the cookies and the couch across 100 levels; Godot 3, AGPL-3.0 code, also on F-Droid. |
+| [Zargio/Meme-reaction](https://codeberg.org/Zargio/Meme-reaction) | Chain Reaction | Small open-source take on the mobile game about exploding molecules; Godot 4.6, AGPL-3.0. |
 
 ## 11. Light-Gun Shooters
 
@@ -495,6 +505,8 @@ Design DNA: simple rules that create deep tactical pressure.
 | [NonsenseNH/CaptchaWare](https://github.com/NonsenseNH/CaptchaWare) | WarioWare-style microgames | Fast game about solving captchas; Godot 4.6, Apache-2.0. |
 | [LucasFASouza/Overforged](https://github.com/LucasFASouza/Overforged) | Overcooked-style | A blacksmith cat forges swords to defend a village; Godot 4.3. |
 | [ogilliland/overcooked-warehouse-game](https://github.com/ogilliland/overcooked-warehouse-game) | Overcooked-style | "Undercooked", a multiplayer party game built in a day; Godot 3. |
+| [MinotaursAtWork/Chainrenders-Game](https://codeberg.org/MinotaursAtWork/Chainrenders-Game) | Turn-based puzzle | Switch between characters and use pressure plates and items, with support for custom levels; Godot Wild Jam 91 origin, Godot 4.6, AGPL-3.0. |
+| [lucien-rowan/Bomb-Quest](https://codeberg.org/lucien-rowan/Bomb-Quest) | Bomb disposal | Defuse bombs over several short levels; Godot 3, GPL-3.0. |
 
 Related archetypes: [Tile-Transform / Avoidance](#27-tile-transform--avoidance), [Qix-Style Area Claim](#29-qix-style-area-claim), [Whac-a-Mole / Reflex-Tap](#30-whac-a-mole--reflex-tap)
 
@@ -535,6 +547,11 @@ Design DNA: high-score chasing, enemy swarms, tight controls.
 | [Kenny-Haworth/Asteroids](https://github.com/Kenny-Haworth/Asteroids) | Asteroids | Includes the classic game plus a modern variant with power-ups. |
 | [AlexNottaBen/Tank-Carnival](https://github.com/AlexNottaBen/Tank-Carnival) | Tank waves | 3D tank battles against waves of enemy tanks; Godot 3, GPL-3.0. |
 | [KasaLahtinen/Hexagon-Shooter](https://github.com/KasaLahtinen/Hexagon-Shooter) | Ring defense | Beat-synced arcade defender with three rings; Godot 4.8, MIT licensed. |
+| [dystopia/dermestes](https://codeberg.org/dystopia/dermestes) | Top-down survival | A starving beetle eats coffins, fights rival insects, and collects cards; Godot 4.6, playable on itch.io. |
+| [stormyyy/nightfall](https://codeberg.org/stormyyy/nightfall) | Survival horror | Top-down 2D survival horror in development; Godot 4.4, MIT licensed. |
+| [vlbeaudoin/egg-td](https://codeberg.org/vlbeaudoin/egg-td) | Tower defense | Godot Wild Jam 28 entry; Godot 3, MIT-licensed code. |
+| [AdrianneJupi/GogodotJam2](https://codeberg.org/AdrianneJupi/GogodotJam2) | Tower defense | "EnergySource", with turrets placed around a river to stop waves of slimes; Godot 3. |
+| [AdrianneJupi/1BitJam](https://codeberg.org/AdrianneJupi/1BitJam) | Lantern shooter | "LightDrought", a jam game about fighting monsters with a gun and a lantern; Godot 3. |
 
 Related archetypes: [Endless Runners](#22-endless-runners), [Roguelikes and Roguelites](#23-roguelikes-and-roguelites), [Skill and Knowledge Games](#21-skill-and-knowledge-games)
 
@@ -655,6 +672,10 @@ Design DNA: elegant rules, brutal difficulty curves, one-more-run pressure.
 | [WesKw/VectorBall](https://github.com/WesKw/VectorBall) | Super Monkey Ball | C# clone for Godot 3. |
 | [etherealxx/cornucobia](https://github.com/etherealxx/cornucobia) | Arcade collecting | A living scarecrow collects corn and fends off pests on Android; Godot 4.3, Apache-2.0. |
 | [ibrews/godot-avp-cascade](https://github.com/ibrews/godot-avp-cascade) | Hand-tracked arcade | "Cascade Countdown", a physics game for Apple Vision Pro; MIT licensed. |
+| [rjust/ReCoil](https://codeberg.org/rjust/ReCoil) | Recoil shooter | Zero-gravity wave shooter in which shotgun recoil is the only way to move; Godot 4.4, GPL-3.0. |
+| [maksu/Bullet_Catcher](https://codeberg.org/maksu/Bullet_Catcher) | Catch-and-throw shooter | Catch enemy bullets with the mouse and throw them back; weekend jam game, Godot 4.1, MIT-licensed code. |
+| [AdrianneJupi/SwordDance](https://codeberg.org/AdrianneJupi/SwordDance) | Sword combo action | Chain hits on bats, skulls, and spiders for score; Godot 3. |
+| [dystopia/final-trial](https://codeberg.org/dystopia/final-trial) | Falling-figure action | Work in progress about the day of judgement, with good and bad figures that jump and bounce; Godot 4.6, MIT licensed. |
 
 Related archetypes: [GTA-Style / Top-Down Open World](#25-gta-style--top-down-open-world), [DOOM-Style FPS / Boomer Shooters](#24-doom-style-fps--boomer-shooters), [Roguelikes and Roguelites](#23-roguelikes-and-roguelites)
 
@@ -689,6 +710,8 @@ Design DNA: fantasy themes, light RPG elements, co-op progression.
 | [yql5213576/Sci-Fi-FPS-game-for-godot-4](https://github.com/yql5213576/Sci-Fi-FPS-game-for-godot-4) | Sci-fi FPS prototype | Larger Godot 4 sci-fi FPS project with futuristic environments, original characters, weapons, combat systems, and several playable scenes; requires Git LFS and is most useful as an FPS gameplay layer. |
 | [AngularAngel/temple-of-the-elements](https://gitlab.com/AngularAngel/temple-of-the-elements) | Dungeon crawler | GitLab-hosted Godot dungeon crawler with assets, scenes, scripts, and project source. |
 | [meditator-games/loot-master](https://gitlab.com/meditator-games/loot-master) | Dungeon crawler | GitLab-hosted 2.5D dungeon crawler made for Godot Wild Jam 2. |
+| [libre-nikki-devs/libre-nikki](https://codeberg.org/libre-nikki-devs/libre-nikki) | Yume Nikki | Collaborative surreal exploration fangame with downloadable builds; Godot 4.7, GPL-3.0 code. |
+| [akatsukilevi/colors_of_afterlife](https://codeberg.org/akatsukilevi/colors_of_afterlife) | 3D adventure | Collect crystal shards to bring the world's colors back; Godot 4.3, MPL-2.0. |
 
 Related archetypes: [Whac-a-Mole / Reflex-Tap](#30-whac-a-mole--reflex-tap), [Redemption / Ticket Games](#18-redemption--ticket-games), [Survival / Endurance Games](#16-survival--endurance-games)
 
@@ -768,6 +791,8 @@ Core loop: rhythm on ladders/scaffolds, vertical positioning, and one-screen res
 | [SnoringCatGames/inner-tube-climber](https://github.com/SnoringCatGames/inner-tube-climber) | Endless climber | Climb endlessly by bouncing off walls; Godot 3, playable in the browser, MIT licensed. |
 | [Forsidia/openclimber](https://github.com/Forsidia/openclimber) | Physics climbing | "OpenClimber v2", a 3D urban climbing game with a physics-driven climbing system; Godot 4.7. |
 | [not-reuty/jumpy](https://github.com/not-reuty/jumpy) | Doodle Jump | Very simple 2D jumping game with a two-scene structure; Godot 3, MIT licensed. |
+| [stormyyy/void-ascender](https://codeberg.org/stormyyy/void-ascender) | Rising-hazard climber | Keep moving up to escape a rising void; Godot 4.4, GPL-3.0. |
+| [AdrianneJupi/FoddianJam](https://codeberg.org/AdrianneJupi/FoddianJam) | Foddian climbing | "Mt.Kyebarod", a jam game with charged moves and an online leaderboard; Godot 3. |
 
 ## 27. Tile-Transform / Avoidance
 
@@ -782,6 +807,8 @@ Core loop: path optimization, tile state management, and obstacle negotiation.
 | [orbitmechanic/hamburger-helper](https://github.com/orbitmechanic/hamburger-helper) | BurgerTime | Godot 4.7 burger-stacking game: walk along ingredients to drop them floor by floor. |
 | [CamComDuck/TapTheDucks](https://github.com/CamComDuck/TapTheDucks) | Tapper | Course project that swaps the bar theme for ducks and fruit; playable on itch.io. |
 | [ondrejsvarny/School_project-Godot_game-Tapper](https://github.com/ondrejsvarny/School_project-Godot_game-Tapper) | Tapper | School project with documentation in Slovak. |
+| [FlynnD273/colour-tiles](https://codeberg.org/FlynnD273/colour-tiles) | Undertale color-tile maze | Generated boards with shareable seeds; Godot 4.4. |
+| [hyhgames/people-poker](https://codeberg.org/hyhgames/people-poker) | Avoidance | Ludum Dare 44 game about tiny people hiding from giant fingers behind cards and drinks; Godot 3. |
 
 ## 28. Tube Shooters
 

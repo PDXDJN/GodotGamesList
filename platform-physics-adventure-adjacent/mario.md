@@ -31,3 +31,4 @@ Last reviewed: 2026-12-25.
 | [Levrault/godot-maximilien-adventure](https://github.com/Levrault/godot-maximilien-adventure) | Super Mario | "Maximilien Adventure", a gentle platformer made for a five-year-old; Godot 3, GPL-3.0. |
 | [Levrault/margot-beatrice-adventure](https://github.com/Levrault/margot-beatrice-adventure) | Super Mario / Celeste | Short, simple platformer made for a five-year-old; Godot 3, GPL-3.0. |
 | [Jacalz/super-chameleon](https://github.com/Jacalz/super-chameleon) | Super Mario | School project about a chameleon with camouflage abilities; Godot 3, archived, GPL-3.0. |
+| [pjhanzlik/pixel-platformer](https://codeberg.org/pjhanzlik/pixel-platformer) | Super Mario Bros. | Recreation built with Kenney assets; Godot 4.1, MIT licensed. |
